@@ -22,16 +22,16 @@ window.YAHYA_APP_CATALOG = [
   {
     id: "noor-al-fajr",
     name: "نور الفجر",
-    version: "v1.3.1",
-    size: "10.6 MB",
+    version: "v1.3.3",
+    size: "11.2 MB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "islamic",
     icon: "assets/icons/noor.svg",
     iconClass: "icon-gold",
-    description: "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع تحميل الأذكار والتشغيل المحلي دون إنترنت.",
-    download: "apps/NoorAlFajr-v1.3.1.apk",
-    external: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases/tag/v1.3.1",
+    description: "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.",
+    download: "apps/NoorAlFajr-v1.3.3.apk",
+    external: "https://ehea1973com-star.github.io/apps/NoorAlFajr-v1.3.3.apk",
     type: "APK"
   },
   {
@@ -179,6 +179,22 @@ window.YAHYA_APP_CATALOG = [
     iconClass: "icon-cyan",
     description: "حاسبة شاملة بخمس واجهات: أساسية، علمية، مبرمج، مالية وحياة، ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة.",
     download: "apps/com.ehyahmza.supercalc-v1.0.apk",
+    type: "APK"
+  },
+  {
+    id: "yahya-apk-editor-pro",
+    name: "محرر APK برو — منافس MT Manager (في طور التطوير)",
+    package: "com.yahya.apkeditor.pro",
+    version: "v9.0.57",
+    size: "3.3 MB",
+    platform: "Android 5.0+",
+    languages: "عربي/English/لغات متعددة",
+    category: "tools",
+    icon: "assets/uploads/com.yahya.apkeditor.pro.png",
+    iconClass: "icon-cyan",
+    description: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق يعرض كل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي/لغات عبر قاموس. في طور التطوير.",
+    download: "apps/com.yahya.apkeditor.pro-v9.0.57.apk?v=20261129-144500",
+    external: "https://ehea1973com-star.github.io/go/mt-manager-competitor/",
     type: "APK"
   }
 ];
