@@ -2,6 +2,8 @@
   var currentApp = null;
   var currentView = null; // 'app' | 'list' | 'notfound'
   var cachedApps = null;
+  var checksumsPromise = null;
+  var renderToken = 0;
 
   function tr(key, fb) {
     try {
@@ -35,6 +37,63 @@
     var bytes = Number(value) || 0;
     if (bytes >= 1024 * 1024) return (bytes / (1024 * 1024)).toFixed(1) + " MB";
     return Math.max(1, Math.round(bytes / 1024)) + " KB";
+  }
+
+  function escapeRegExp(value) {
+    return String(value).replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  function fileVersion(filename) {
+    var match = /[-_]v?(\d+(?:\.\d+)*(?:-[A-Za-z0-9]+)?)\.apk$/i.exec(String(filename || ""));
+    return match ? match[1] : "";
+  }
+
+  function fileBase(filename) {
+    var name = String(filename || "");
+    var version = fileVersion(name);
+    if (!version) return name.replace(/\.apk$/i, "");
+    return name.replace(new RegExp("[-_]v?" + escapeRegExp(version) + "\\.apk$", "i"), "");
+  }
+
+  function versionParts(version) {
+    return String(version || "").replace(/^v/i, "").split(/[.\-]/).map(function (part) {
+      return /^\d+$/.test(part) ? Number(part) : part.toLowerCase();
+    });
+  }
+
+  function compareVersions(left, right) {
+    var a = versionParts(left);
+    var b = versionParts(right);
+    var length = Math.max(a.length, b.length);
+    for (var index = 0; index < length; index += 1) {
+      var x = index < a.length ? a[index] : 0;
+      var y = index < b.length ? b[index] : 0;
+      if (typeof x === "number" && typeof y === "number") {
+        if (x !== y) return x - y;
+      } else {
+        var xs = String(x);
+        var ys = String(y);
+        if (xs !== ys) return xs < ys ? -1 : 1;
+      }
+    }
+    return 0;
+  }
+
+  function dedupeApps(apps) {
+    var byKey = {};
+    var result = [];
+    (apps || []).forEach(function (app) {
+      var key = app.package || app.id || app.name;
+      if (!key) { result.push(app); return; }
+      var existing = byKey[key];
+      if (!existing) { byKey[key] = app; result.push(app); return; }
+      if (compareVersions(app.version, existing.version) > 0) {
+        app.id = existing.id || app.id;
+        result[result.indexOf(existing)] = app;
+        byKey[key] = app;
+      }
+    });
+    return result;
   }
 
   function categoryLabel(category) {
@@ -73,7 +132,7 @@
       return response.json();
     }).catch(function () { return { apps: [] }; }).then(function (manifest) {
       var dynamicApps = (manifest.apps || []).map(normalizeManifestApp);
-      return staticApps.concat(dynamicApps);
+      return dedupeApps(staticApps.concat(dynamicApps));
     });
   }
 
@@ -129,6 +188,96 @@
     }
   }
 
+  function loadChecksumFiles() {
+    if (checksumsPromise) return checksumsPromise;
+    var request;
+    try { request = fetch("apps/SHA256SUMS.txt?t=" + Date.now(), { cache: "no-store" }); } catch (error) { return Promise.resolve([]); }
+    if (!request || typeof request.then !== "function") return Promise.resolve([]);
+    checksumsPromise = request.then(function (response) {
+      return response.ok ? response.text() : "";
+    }).catch(function () {
+      return "";
+    }).then(function (text) {
+      var files = [];
+      String(text || "").split(/\r?\n/).forEach(function (line) {
+        var match = /^\s*[a-f0-9]{64}\s+(\S+\.apk)\s*$/i.exec(line);
+        if (match) files.push(match[1].split("/").pop());
+      });
+      return files;
+    });
+    return checksumsPromise;
+  }
+
+  function renderOlderVersions(app, container, token) {
+    var currentName = String((app && app.download) || "").split("?")[0].split("/").pop();
+    var currentBase = fileBase(currentName);
+    var currentVersion = fileVersion(currentName);
+    if (!currentBase || !currentVersion) return;
+    loadChecksumFiles().then(function (files) {
+      if (token !== renderToken) return;
+      var seen = {};
+      var candidates = [];
+      files.forEach(function (filename) {
+        var version = fileVersion(filename);
+        if (!version || fileBase(filename) !== currentBase) return;
+        if (version === currentVersion || seen[version]) return;
+        seen[version] = true;
+        candidates.push({ filename: filename, version: version });
+      });
+      var checks = candidates.map(function (item) {
+        return fetch("apps/" + encodeURIComponent(item.filename), { method: "HEAD", cache: "no-store" })
+          .then(function (response) { return response.ok ? item : null; })
+          .catch(function () { return null; });
+      });
+      return Promise.all(checks).then(function (results) {
+        if (token !== renderToken) return;
+        var older = results.filter(Boolean);
+        older.sort(function (a, b) { return compareVersions(b.version, a.version); });
+        if (!older.length) return;
+        if (!container.isConnected && !document.body.contains(container)) return;
+        var section = el("section", "download-gate older-versions");
+        var title = el("h2", "older-versions-title", tr("download.olderVersions", "نسخ أقدم"));
+        title.style.margin = "0 0 6px";
+        title.style.fontSize = "16px";
+        section.appendChild(title);
+        var hint = el("p", "muted", tr("download.olderHint", "إصدارات أقدم متوفرة من نفس التطبيق — اضغط على الإصدار المطلوب للتنزيل."));
+        hint.style.margin = "0 0 14px";
+        hint.style.fontSize = "13px";
+        section.appendChild(hint);
+        var list = el("div", "older-versions-list");
+        list.style.display = "grid";
+        list.style.gap = "10px";
+        older.forEach(function (item) {
+          var link = document.createElement("a");
+          link.className = "older-version-item";
+          link.href = "apps/" + encodeURIComponent(item.filename);
+          link.setAttribute("download", item.filename);
+          link.style.display = "flex";
+          link.style.flexWrap = "wrap";
+          link.style.alignItems = "center";
+          link.style.justifyContent = "space-between";
+          link.style.gap = "8px";
+          link.style.padding = "12px 14px";
+          link.style.border = "1px solid var(--line)";
+          link.style.borderRadius = "12px";
+          link.style.color = "var(--text)";
+          link.style.textDecoration = "none";
+          link.appendChild(el("strong", "", tr("download.olderVersion", "إصدار أقدم") + ": v" + item.version));
+          var filename = el("small", "", item.filename);
+          filename.style.color = "var(--muted)";
+          filename.style.wordBreak = "break-all";
+          link.appendChild(filename);
+          list.appendChild(link);
+        });
+        section.appendChild(list);
+        container.appendChild(section);
+        if (/[?&]older=1/.exec(window.location.search || "") && section.scrollIntoView) {
+          section.scrollIntoView({ behavior: "smooth", block: "start" });
+        }
+      });
+    });
+  }
+
   function updateGate() {
     var gate = document.getElementById("downloadGate");
     var button = document.getElementById("downloadButton");
@@ -162,6 +311,8 @@
   }
 
   function renderApp(app) {
+    renderToken += 1;
+    var token = renderToken;
     currentApp = app;
     currentView = "app";
     if (window.YahyaAnalytics) window.YahyaAnalytics.trackAppView(app.id);
@@ -238,6 +389,7 @@
     back.href = "index.html";
     actions.appendChild(back);
     container.appendChild(actions);
+    renderOlderVersions(app, container, token);
 
     var links = el("div", "download-links");
     if (app.external) {

@@ -16,6 +16,51 @@
     system: "نظامي"
   };
 
+  function checksumFilename(line) {
+    var match = /\s(\S+\.apk)\s*$/i.exec(String(line || ""));
+    return match ? match[1] : "";
+  }
+
+  function checksumVersion(line) {
+    var match = /[-_]v?(\d+(?:\.\d+)*(?:-[A-Za-z0-9]+)?)\.apk$/i.exec(checksumFilename(line));
+    return match ? match[1] : "";
+  }
+
+  function versionParts(version) {
+    return String(version || "").replace(/^v/i, "").split(/[.\-]/).map(function (part) {
+      return /^\d+$/.test(part) ? Number(part) : part.toLowerCase();
+    });
+  }
+
+  function compareVersions(left, right) {
+    var a = versionParts(left);
+    var b = versionParts(right);
+    var length = Math.max(a.length, b.length);
+    for (var index = 0; index < length; index += 1) {
+      var x = index < a.length ? a[index] : 0;
+      var y = index < b.length ? b[index] : 0;
+      if (typeof x === "number" && typeof y === "number") {
+        if (x !== y) return x - y;
+      } else {
+        var xs = String(x);
+        var ys = String(y);
+        if (xs !== ys) return xs < ys ? -1 : 1;
+      }
+    }
+    return 0;
+  }
+
+  function checksumCompare(left, right) {
+    var nameA = checksumFilename(left);
+    var nameB = checksumFilename(right);
+    var versionA = checksumVersion(left);
+    var versionB = checksumVersion(right);
+    var baseA = versionA ? nameA.replace(new RegExp("[-_]v?" + versionA.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\.apk$", "i"), "") : nameA;
+    var baseB = versionB ? nameB.replace(new RegExp("[-_]v?" + versionB.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\.apk$", "i"), "") : nameB;
+    var byBase = String(baseA).localeCompare(String(baseB), "ar");
+    if (byBase) return byBase;
+    return compareVersions(versionB, versionA);
+  }
 
   function tr(key, fb) {
     try { if (window.YahyaI18n && typeof window.YahyaI18n.t === "function") { var v = window.YahyaI18n.t(key); if (v) return v; } } catch (e) {}
@@ -329,7 +374,7 @@
       });
     }
     lines.push(hash + "  " + filename);
-    lines.sort();
+    lines.sort(checksumCompare);
     await putFile(
       "apps/SHA256SUMS.txt",
       encodeText(lines.join("\n") + "\n"),
