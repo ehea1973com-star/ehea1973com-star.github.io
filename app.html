@@ -16,7 +16,36 @@
   <script src="assets/site-polish.js?v=20261130-030000" defer></script>
 </head>
 <body>
-  <nav class="page-nav"><a href="index.html">الرئيسية</a><a href="apps.html">التطبيقات</a><a href="explanation.html">الشروحات</a><a href="gallery.html">المعرض</a><a href="download.html">التحميل</a></nav>
+  <header class="top-navbar">
+    <button class="menu-btn" type="button" onclick="toggleMenu('right-menu')" aria-label="القائمة">☰</button>
+    <div class="site-brand">يحيى لتصميم تطبيقات أندرويد</div>
+    <button class="menu-btn" type="button" onclick="toggleMenu('left-menu')" aria-label="الإعدادات">☰</button>
+  </header>
+
+  <nav id="right-menu" class="floating-vertical-menu right-pos">
+    <a href="#home" onclick="closeMenus()">🏠 الرئيسية</a>
+    <a href="#apps" onclick="closeMenus()">📱 التطبيقات</a>
+    <a href="#tutorials" onclick="closeMenus()">🎬 الشروحات</a>
+    <a href="#reverse" onclick="closeMenus()">💻 الهندسة العكسية</a>
+    <a href="#gallery" onclick="closeMenus()">🖼️ المعرض</a>
+    <a href="#contact" onclick="closeMenus()">💬 تواصل معي</a>
+  </nav>
+
+  <aside id="left-menu" class="floating-vertical-menu left-pos">
+    <div class="setting-item">
+      <span>💡 الإضاءة</span>
+      <button type="button" onclick="changeBrightness(-10)">-</button>
+      <span id="brightness-val" data-brightness-level>110%</span>
+      <button type="button" onclick="changeBrightness(10)">+</button>
+    </div>
+    <button class="setting-btn" type="button" onclick="installPWA()">⚙️ تنزيل وتثبيت الموقع</button>
+    <button class="setting-btn" type="button" onclick="openAccount()">👤 حسابي • مالك</button>
+    <button class="setting-btn" type="button" id="themeToggle">🌓 المظهر</button>
+  </aside>
+
+  <div class="header-actions" id="legacyHeaderActions" hidden>
+    <button type="button" data-account-button>حسابي / مالك</button>
+  </div>
   <main class="page-wrap app-detail-page">
     <div id="appDetailLoading" class="app-detail-state">جارٍ تحميل بيانات التطبيق...</div>
     <article id="appDetail" class="play-detail" hidden>
@@ -344,5 +373,9 @@
     load();
   })();
   </script>
+<script src="assets/site-header-shell.js?v=20261130-allpages" defer></script>
+<script src="assets/firebase-config.js?v=20261118-47" defer></script>
+<script src="assets/auth.js?v=20261118-47" defer></script>
+<script src="assets/pwa.js?v=20261118-47" defer></script>
 </body>
 </html>

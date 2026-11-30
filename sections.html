@@ -61,39 +61,35 @@
   </head>
 <body>
   <div class="page-glow" aria-hidden="true"></div>
-  <header class="site-header shell-header" id="header">
-    <button class="top-menu-btn shell-menu-btn menu-left" type="button" id="siteSettingsBtn" aria-expanded="false" aria-controls="siteSettingsPanel" aria-label="الإعدادات والأدوات">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
-    <a class="shell-brand" href="index.html" aria-label="يحيى لتصميم تطبيقات أندرويد">
-      <img src="assets/logo.svg" alt="" width="34" height="34">
-      <strong>يحيى لتصميم تطبيقات أندرويد</strong>
-    </a>
-    <button class="top-menu-btn shell-menu-btn menu-right" type="button" id="siteMenuBtn" aria-expanded="false" aria-controls="siteMenuPanel" aria-label="محتويات الموقع">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-    </button>
+  <header class="top-navbar">
+    <button class="menu-btn" type="button" onclick="toggleMenu('right-menu')" aria-label="القائمة">☰</button>
+    <div class="site-brand">يحيى لتصميم تطبيقات أندرويد</div>
+    <button class="menu-btn" type="button" onclick="toggleMenu('left-menu')" aria-label="الإعدادات">☰</button>
   </header>
 
-  <div class="top-panel shell-dropdown content-dropdown" id="siteMenuPanel" hidden>
-    <div class="dropdown-title">محتويات الموقع</div>
-    <a class="dropdown-item" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg><span>الرئيسية</span></a>
-    <a class="dropdown-item" href="apps.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4Zm10 0h6v6h-6ZM4 14h6v6H4Zm10 0h6v6h-6Z"/></svg><span>التطبيقات</span></a>
-    <a class="dropdown-item" href="explanation.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4Zm3 4h10M7 13h10M7 17h6"/></svg><span>الشروحات</span></a>
-    <a class="dropdown-item" href="reverse-engineering.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 1-7.5 5M12 4v5H7"/></svg><span>الهندسة العكسية</span></a>
-    <a class="dropdown-item" href="gallery.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4Zm2 12 4-5 3 3 3-4 4 6"/></svg><span>المعرض</span></a>
-    <a class="dropdown-item" href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4Zm2-2h12v2H6Zm2 6h8M6 16h8"/></svg><span>تواصل معي</span></a>
-  </div>
+  <nav id="right-menu" class="floating-vertical-menu right-pos">
+    <a href="#home" onclick="closeMenus()">🏠 الرئيسية</a>
+    <a href="#apps" onclick="closeMenus()">📱 التطبيقات</a>
+    <a href="#tutorials" onclick="closeMenus()">🎬 الشروحات</a>
+    <a href="#reverse" onclick="closeMenus()">💻 الهندسة العكسية</a>
+    <a href="#gallery" onclick="closeMenus()">🖼️ المعرض</a>
+    <a href="#contact" onclick="closeMenus()">💬 تواصل معي</a>
+  </nav>
 
-  <div class="top-panel shell-dropdown settings-dropdown" id="siteSettingsPanel" hidden>
-    <div class="dropdown-title">الإعدادات والأدوات</div>
-    <div class="header-actions settings-actions">
-      <button class="theme-toggle" type="button" id="themeToggle" aria-label="التبديل إلى الوضع النهاري" title="الوضع النهاري" aria-pressed="false">
-        <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
-        <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8Z"/></svg>
-        <span>المظهر</span>
-      </button>
-      <button class="btn btn-ghost btn-small account-btn" type="button" data-account-button>حسابي / مالك</button>
+  <aside id="left-menu" class="floating-vertical-menu left-pos">
+    <div class="setting-item">
+      <span>💡 الإضاءة</span>
+      <button type="button" onclick="changeBrightness(-10)">-</button>
+      <span id="brightness-val" data-brightness-level>110%</span>
+      <button type="button" onclick="changeBrightness(10)">+</button>
     </div>
+    <button class="setting-btn" type="button" onclick="installPWA()">⚙️ تنزيل وتثبيت الموقع</button>
+    <button class="setting-btn" type="button" onclick="openAccount()">👤 حسابي • مالك</button>
+    <button class="setting-btn" type="button" id="themeToggle">🌓 المظهر</button>
+  </aside>
+
+  <div class="header-actions" id="legacyHeaderActions" hidden>
+    <button type="button" data-account-button>حسابي / مالك</button>
   </div>
 
     <main id="top">
@@ -110,14 +106,14 @@
       </div>
     </section>
     <section class="section">
-      <div class="section-head"><span class="eyebrow">صفحات مستقلة</span><h2>كل قسم له صفحة خاصة</h2><p>بدل صفحة واحدة طويلة، أصبح كل قسم له رابط مستقل يمكن بحثه ومشاركته وفهرسته.</p></div>
+      <div class="section-head"><span class="eyebrow">صفحات مستقلة</span><h2>كل قسم له صفحة خاصة</h2></div>
       <div class="apps-grid">
         <article class="app-card reveal"><div class="app-body"><h3><a href="apps.html">التطبيقات</a><a href="explanation.html">الشروحات</a></h3><p>تحميل مباشر لكل تطبيق مع الإصدار والحجم وSHA-256.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="reverse-engineering.html">الهندسة العكسية</a></h3><p>تفكيك APK، Arsc، Dex/Smali، إعادة البناء، التوقيع، والتحقق.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="go/mt-manager-competitor/">منافس MT Manager</a></h3><p>منافس MT Manager لتعديل وتوقيع APK — في طور التطوير.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="gallery.html">المعرض</a></h3><p>صور مصنّفة بأقسام مستقلة قابلة للتكبير والتحميل.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="search.html">البحث</a></h3><p>بحث ويب تقني داخل الموقع.</p></div></article>
-        <article class="app-card reveal"><div class="app-body"><h3><a href="clock.html">الساعة</a></h3><p>ساعة سوريا الحية والتاريخ.</p></div></article>
+        <article class="app-card reveal"><div class="app-body"><h3><a href="clock.html">الساعة</a></h3><p>الوقت الحي والتاريخ.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="stats.html">الأرقام</a></h3><p>إحصائيات ونمو المحتوى.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="services.html">الخدمات</a></h3><p>تصميم أندرويد وأدوات تقنية.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="live.html">البث</a></h3><p>فيديوهات وشروحات حية.</p></div></article>
@@ -438,7 +434,7 @@
       <div class="section-head reveal">
         <div>
           <span class="eyebrow" data-i18n="clock.local">الوقت المحلي</span>
-          <h2 data-i18n="section.clock">ساعة سوريا</h2>
+
         </div>
         <span class="muted" data-i18n="clock.live">تتحدّث كل ثانية</span>
       </div>
@@ -477,13 +473,13 @@
       <div class="section-head reveal">
         <div>
           <span class="eyebrow" data-i18n="stats.live">أرقام مباشرة</span>
-          <h2 data-i18n="section.stats">الموقع بالأرقام</h2>
+
         </div>
-        <span class="muted" data-i18n="stats.updateNote">تُحدّث عند فتح الصفحة (قد تتأخر ثوانٍ)</span>
+
       </div>
       <div class="stats-grid site-stats-grid">
         <div class="stat-card">
-          <span data-i18n="stats.visitors">الزوار</span>
+
           <strong data-site-stat="visitors-total">—</strong>
           <small data-i18n="stats.unique">زائر فريد</small>
         </div>
@@ -503,7 +499,7 @@
           <small data-i18n="stats.onApps">على التطبيقات</small>
         </div>
       </div>
-      <p class="stats-note" data-i18n="stats.note">أرقام تقريبية تبدأ من تفعيل العدّاد. الزائر الفريد يُحتسب مرة واحدة لكل متصفح، والمسجلون الجدد فقط.</p>
+
     </section>
 <section class="section web-search-section" id="web-search">
       <div class="section-head reveal">
@@ -676,5 +672,6 @@
   <script src="assets/clock.js?v=20261118-47" defer></script>
   <script src="assets/audio.js?v=20261118-47" defer></script>
   <script src="assets/pwa.js?v=20261118-47" defer></script>
+<script src="assets/site-header-shell.js?v=20261130-allpages" defer></script>
 </body>
 </html>
