@@ -374,6 +374,8 @@
   var emptyState = document.getElementById("appsEmpty");
   var resultCount = document.getElementById("appsResultCount");
   var activeFilter = "all";
+  var APPS_PER_PAGE = 3;
+  var appsPage = 1;
   var appCountBase = 7;
   var currentShareUrl = window.location.href;
   var deepLinkOpened = false;
@@ -420,6 +422,15 @@
 
   function isAssetPath(path) {
     return /^assets\/[A-Za-z0-9._\/-]+$/.test(path) && path.indexOf("..") === -1;
+  }
+
+  function isAppFileName(name) {
+    return /\.(apk|zip|apks|xapk|aab|7z|rar)$/i.test(String(name || "").split("?")[0].trim());
+  }
+
+  function fileTypeLabel(name) {
+    var ext = String(name || "").split("?")[0].split(".").pop().toUpperCase();
+    return /^[A-Z0-9]{2,5}$/.test(ext) ? ext : "APK";
   }
 
   function slugify(value) {
@@ -635,7 +646,7 @@
   function applyFilters() {
     var query = searchInput ? searchInput.value.trim().toLowerCase() : "";
     var cards = getCards();
-    var visible = 0;
+    var matched = [];
 
     cards.forEach(function (card) {
       var title = card.querySelector("h3");
@@ -649,15 +660,28 @@
       ].join(" ").toLowerCase();
       var matches = (activeFilter === "all" || category === activeFilter) &&
         (!query || haystack.indexOf(query) !== -1);
-      card.hidden = !matches;
-      if (matches) {
-        card.classList.add("in-view");
-        visible += 1;
-      }
+      card.hidden = true;
+      if (matches) matched.push(card);
     });
 
-    if (emptyState) emptyState.hidden = visible !== 0;
-    if (resultCount) resultCount.textContent = t("apps.showing","عرض") + " " + visible + " / " + cards.length;
+    var pages = Math.max(1, Math.ceil(matched.length / APPS_PER_PAGE));
+    if (appsPage > pages) appsPage = pages;
+    if (appsPage < 1) appsPage = 1;
+    var start = (appsPage - 1) * APPS_PER_PAGE;
+    var end = Math.min(start + APPS_PER_PAGE, matched.length);
+    for (var i = start; i < end; i += 1) {
+      matched[i].hidden = false;
+      matched[i].classList.add("in-view");
+    }
+
+    var pageInfo = document.getElementById("appsPageInfo");
+    if (pageInfo) pageInfo.textContent = appsPage + " / " + pages;
+    var prevBtn = document.getElementById("appsPrevBtn");
+    var nextBtn = document.getElementById("appsNextBtn");
+    if (prevBtn) prevBtn.disabled = appsPage <= 1;
+    if (nextBtn) nextBtn.disabled = appsPage >= pages;
+    if (emptyState) emptyState.hidden = matched.length !== 0;
+    if (resultCount) resultCount.textContent = t("apps.showing","عرض") + " " + matched.length + " / " + cards.length;
   }
   document.addEventListener("yahya:langchange", function(){ try { applyFilters(); } catch(e){} });
 
@@ -670,8 +694,11 @@
   }
 
   function makePhoneAppCard(app, index) {
-    if (!app || !app.name || !app.filename) return null;
-    if (!/^[A-Za-z0-9._-]+\.apk$/.test(app.filename)) return null;
+    if (!app || !app.name) return null;
+    var filename = String(app.filename || "");
+    var downloadUrl = String(app.download || app.downloadUrl || app.url || "");
+    var isExternal = /^https?:\/\//i.test(downloadUrl) || /^https?:\/\//i.test(filename) || !!app.external;
+    if (!isExternal && !isAppFileName(filename)) return null;
     var shareKey = app.package || app.name;
     if (cardExists(shareKey)) return null;
     var colors = ["icon-cyan", "icon-gold", "icon-violet", "icon-rose", "icon-green", "icon-blue"];
@@ -698,13 +725,13 @@
     body.appendChild(titleRow);
     if (app.description) body.appendChild(appElement("p", "", app.description));
     var meta = appElement("div", "meta");
-    meta.appendChild(appElement("span", "", "APK"));
-    meta.appendChild(appElement("span", "", formatFileSize(app.size)));
+    meta.appendChild(appElement("span", "", isExternal ? (app.type || "رابط خارجي") : fileTypeLabel(app.filename)));
+    meta.appendChild(appElement("span", "", app.size ? formatFileSize(app.size) : (app.sizeLabel || "خارجي")));
     meta.appendChild(appElement("span", "", categoryLabel(category)));
     meta.appendChild(appElement("span", "", "مضاف من الهاتف"));
     body.appendChild(meta);
     var actions = appElement("div", "card-actions");
-    var download = appElement("a", "btn btn-small", "صفحة التحميل");
+    var download = appElement("a", "btn btn-small", "صفحة الAPK");
     download.href = "download.html?app=" + encodeURIComponent(app.package);
     actions.appendChild(download);
     var checksum = appElement("a", "mini-link", "SHA-256");
@@ -913,7 +940,7 @@
         if (!entry) {
           var href = data.downloadHref || "";
           var filename = "";
-          var match = /([^\/?#]+\.apk)(?:[?#]|$)/i.exec(href);
+          var match = /([^\/?#]+\.(apk|zip|apks|xapk|aab|7z|rar))(?:[?#]|$)/i.exec(href);
           if (match) filename = match[1];
           if (!filename && data.package) filename = slugify(data.package) + "-v" + String(data.version || "1.0").replace(/^v/i, "") + ".apk";
           if (!filename) filename = slugify(data.package || data.shareKey || data.name || "app") + ".apk";
@@ -1005,8 +1032,8 @@
     }
     if (modalDownload) {
       modalDownload.href = data.downloadHref || "#";
-      modalDownload.textContent = data.downloadLabel || "تحميل";
-      if (/\.apk($|\?)/i.test(data.downloadHref || "")) modalDownload.setAttribute("download", "");
+      modalDownload.textContent = data.downloadLabel || "APK";
+      if (/\.(apk|zip|apks|xapk|aab|7z|rar)($|\?)/i.test(data.downloadHref || "")) modalDownload.setAttribute("download", "");
       else modalDownload.removeAttribute("download");
     }
     if (modalChecksum) modalChecksum.href = "apps/SHA256SUMS.txt";
@@ -1026,6 +1053,14 @@
     if (lastFocused && lastFocused.focus) lastFocused.focus();
   }
 
+  function cardDownloadId(card) {
+    var link = card.querySelector(".card-actions a.btn[href]");
+    var href = link ? (link.getAttribute("href") || "") : "";
+    var match = /(?:^|\/)download\.html\?app=([^&#]+)/i.exec(href);
+    if (!match) return card.getAttribute("data-package") || card.getAttribute("data-share-key") || "";
+    try { return decodeURIComponent(match[1]); } catch (error) { return match[1]; }
+  }
+
   function openDeepLink() {
     if (deepLinkOpened || !window.URLSearchParams) return;
     var key = new URLSearchParams(window.location.search).get("app");
@@ -1036,8 +1071,14 @@
     var cards = getCards();
     for (var index = 0; index < cards.length; index += 1) {
       if (cards[index].getAttribute("data-share-key") === key) {
-        openModal(cards[index]);
+        var id = cards[index].getAttribute("data-download-id") || cardDownloadId(cards[index]);
         deepLinkOpened = true;
+        if (id) {
+          if (window.YahyaSmartDownload && window.YahyaSmartDownload.open) window.YahyaSmartDownload.open(id);
+          else window.location.href = "download.html?app=" + encodeURIComponent(id);
+        } else {
+          openModal(cards[index]);
+        }
         return;
       }
     }
@@ -1104,20 +1145,29 @@
     appsGrid.addEventListener("click", function (event) {
       var card = event.target.closest ? event.target.closest(".app-card") : null;
       if (!card) return;
-      var interactive = event.target.closest("a,button");
-      if (interactive && !interactive.hasAttribute("data-app-details")) return;
+      if (event.target.closest && event.target.closest("a,button")) return;
+      var id = card.getAttribute("data-download-id") || cardDownloadId(card);
+      if (!id) return;
       event.preventDefault();
-      openModal(card);
+      if (window.YahyaAnalytics && window.YahyaAnalytics.trackAppClick) {
+        window.YahyaAnalytics.trackAppClick(id);
+      }
+      if (window.YahyaSmartDownload && window.YahyaSmartDownload.open) window.YahyaSmartDownload.open(id);
+      else window.location.href = "download.html?app=" + encodeURIComponent(id);
     });
   }
 
   if (searchInput) {
-    searchInput.addEventListener("input", applyFilters);
+    searchInput.addEventListener("input", function () {
+      appsPage = 1;
+      applyFilters();
+    });
   }
 
   Array.prototype.forEach.call(filterButtons, function (button) {
     button.addEventListener("click", function () {
       activeFilter = button.getAttribute("data-filter") || "all";
+      appsPage = 1;
       Array.prototype.forEach.call(filterButtons, function (other) {
         var active = other === button;
         other.classList.toggle("active", active);
@@ -1126,6 +1176,21 @@
       applyFilters();
     });
   });
+
+  var appsPrevBtn = document.getElementById("appsPrevBtn");
+  var appsNextBtn = document.getElementById("appsNextBtn");
+  if (appsPrevBtn) {
+    appsPrevBtn.addEventListener("click", function () {
+      appsPage -= 1;
+      applyFilters();
+    });
+  }
+  if (appsNextBtn) {
+    appsNextBtn.addEventListener("click", function () {
+      appsPage += 1;
+      applyFilters();
+    });
+  }
 
   Array.prototype.forEach.call(getCards(), prepareCard);
   applyFilters();
@@ -1225,6 +1290,7 @@
   function isExcludedImg(img){
     if (!img) return true;
     if (img.hasAttribute("data-no-zoom")) return true;
+    if (img.closest && img.closest(".apps-grid .app-card")) return true;
     if (img.closest && img.closest(".brand, .nav-toggle, .modal-close, .footer-brand, .modal-actions")) return true;
     return false;
   }

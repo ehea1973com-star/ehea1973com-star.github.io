@@ -9,7 +9,7 @@
   }
   var host = document.getElementById("sectionHost");
   if (!part || !host) return;
-  fetch("index.html", { cache: "no-store" }).then(function (r) {
+  fetch("sections.html", { cache: "no-store" }).then(function (r) {
     return r.text();
   }).then(function (html) {
     var doc = new DOMParser().parseFromString(html, "text/html");

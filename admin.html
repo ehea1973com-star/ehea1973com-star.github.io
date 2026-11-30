@@ -12,12 +12,12 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="apple-mobile-web-app-title" content="Yahya Tech">
   <script src="assets/theme.js?v=20261118-46"></script>
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
-  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/app-192.png">
-  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
-  <link rel="stylesheet" href="assets/style.css?v=20261118-46">
-  <link rel="stylesheet" href="assets/admin.css?v=20261118-46">
+  <link rel="manifest" href="manifest.webmanifest?v=20261124-03">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg?v=20261124-03">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/icons/app-192.png?v=20261124-03">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=20261124-03">
+  <link rel="stylesheet" href="assets/style.css?v=20261130-revertfix">
+  <link rel="stylesheet" href="assets/admin.css?v=20261124-06">
   <script src="assets/site-time.js?v=20261130-060000" defer></script>
 <link rel="stylesheet" href="assets/site-polish.css?v=20261130-050000">
   <script defer src="assets/site-polish.js?v=20261130-030000"></script>
@@ -36,7 +36,7 @@
           <div class="panel-cards">
             <a class="panel-card" href="index.html#top"><strong data-i18n="nav.home">الرئيسية</strong><span>Yahya Tech</span></a>
             <a class="panel-card" href="index.html#apps"><strong data-i18n="nav.apps">التطبيقات</strong><span data-i18n="card.apps">مكتبة التطبيقات</span></a>
-            <a class="panel-card" href="index.html#library"><strong data-i18n="nav.library">المعرض والمكتبة</strong><span data-i18n="section.library">صور ومخططات</span></a>
+            <a class="panel-card" href="gallery.html"><strong data-i18n="nav.library">المعرض والمكتبة</strong><span data-i18n="section.library">صور ومخططات</span></a>
             <a class="panel-card" href="index.html#contact"><strong data-i18n="nav.contact">تواصل</strong><span data-i18n="section.contact">تواصل معي</span></a>
             <a class="panel-card" href="download.html"><strong data-i18n="card.download">صفحة التحميل</strong><span>APK</span></a>
             <a class="panel-card" href="settings.html"><strong data-i18n="card.settings">إعدادات الموقع</strong><span data-i18n="nav.settings">الإعدادات</span></a>
@@ -166,6 +166,80 @@
         <p class="stats-note">يبدأ العدّ من لحظة تفعيل النظام. الزائر الفريد يُحتسب مرة واحدة لكل متصفح/يوم، والمسجلون الجدد فقط. الأرقام تقريبية لأنها تعتمد على عدّاد خارجي بسيط.</p>
       </div>
 
+      <div class="admin-card notification-card">
+        <span class="eyebrow">مركز الإشعارات</span>
+        <h1>إشعارات التفاعل</h1>
+        <p class="muted">تظهر هنا تعليقات الزوار المسجلين وتفاعلاتهم. عند فتح لوحة المالك مع السماح بإشعارات المتصفح ستصل إشعارات فورية أثناء فتح الصفحة.</p>
+        <div class="notification-toolbar">
+          <button class="btn btn-small" type="button" id="notificationEnableBtn">تفعيل إشعارات المتصفح</button>
+          <button class="btn btn-ghost btn-small" type="button" id="notificationRefreshBtn">تحديث الإشعارات</button>
+          <span class="muted" id="ownerNotificationsStatus">—</span>
+        </div>
+        <div class="notification-list" id="ownerNotifications"></div>
+      </div>
+
+      <div class="admin-card ad-card">
+        <span class="eyebrow">إعلانات الموقع</span>
+        <h1>أضف إعلانًا ويظهر لكل الزوار</h1>
+        <p class="muted">أضف إعلانًا برابط أو صورة أو فيديو. يمكنك تحديد الحجم، ووقت البداية والنهاية، ومدة ظهور الإعلان لكل زائر.</p>
+        <form id="adForm" class="admin-form" novalidate>
+          <div class="ad-form-grid">
+            <div class="field">
+              <label for="adTitle">عنوان الإعلان</label>
+              <input id="adTitle" type="text" maxlength="120" placeholder="مثال: متجر يحيى للإكسسوارات">
+            </div>
+            <div class="field">
+              <label for="adType">نوع الإعلان</label>
+              <select id="adType">
+                <option value="link">رابط فقط</option>
+                <option value="image">صورة</option>
+                <option value="video">فيديو</option>
+              </select>
+            </div>
+            <div class="field field-wide">
+              <label for="adDescription">وصف مختصر</label>
+              <input id="adDescription" type="text" maxlength="300" placeholder="نص قصير يظهر مع الإعلان">
+            </div>
+            <div class="field field-wide">
+              <label for="adMediaUrl">رابط الصورة أو الفيديو</label>
+              <input id="adMediaUrl" type="url" placeholder="https://...">
+            </div>
+            <div class="field field-wide">
+              <label for="adLinkUrl">رابط النقر عند الزائر</label>
+              <input id="adLinkUrl" type="url" placeholder="https://...">
+            </div>
+            <div class="field">
+              <label for="adSize">حجم الإعلان</label>
+              <select id="adSize">
+                <option value="small">صغير</option>
+                <option value="medium" selected>متوسط</option>
+                <option value="large">كبير</option>
+                <option value="wide">عريض</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="adDuration">مدة الظهور بالثوانٍ (0 = دائم)</label>
+              <input id="adDuration" type="number" min="0" value="0">
+            </div>
+            <div class="field">
+              <label for="adStart">وقت البداية</label>
+              <input id="adStart" type="datetime-local">
+            </div>
+            <div class="field">
+              <label for="adEnd">وقت النهاية</label>
+              <input id="adEnd" type="datetime-local">
+            </div>
+            <div class="field field-wide">
+              <label><input id="adActive" type="checkbox" checked> مفعّل</label>
+            </div>
+          </div>
+          <button class="btn btn-small" type="submit">إضافة الإعلان</button>
+          <button class="btn btn-ghost btn-small" type="button" id="adRefreshBtn">تحديث القائمة</button>
+          <p class="admin-status" id="adFormStatus" hidden></p>
+        </form>
+        <div class="ad-admin-list" id="adAdminList"></div>
+      </div>
+
       <div class="admin-card upload-card">
         <span class="eyebrow">لوحة المطور</span>
         <h1>رفع تطبيق من الهاتف</h1>
@@ -214,15 +288,21 @@
           </div>
 
           <div class="field">
-            <label for="apkFile">ملف APK</label>
-            <input id="apkFile" name="apkFile" type="file" accept=".apk,application/vnd.android.package-archive" required>
-            <small>الحد الحالي 25 MB. للملفات الأكبر استخدم GitHub Releases.</small>
+            <label for="apkFile">ملف التطبيق (APK أو مضغوط) - اختياري إذا وضعت رابطًا خارجيًا</label>
+            <input id="apkFile" name="apkFile" type="file" accept=".apk,.zip,.apks,.xapk,.aab,.7z,.rar,application/vnd.android.package-archive,application/zip,application/x-zip-compressed,application/octet-stream">
+            <small>يدعم APK وملفات ZIP/APKS/XAPK/AAB/7Z/RAR حتى 100 MB. للملفات الكبيرة جدًا استخدم رابطًا خارجيًا أدناه.</small>
+          </div>
+
+          <div class="field field-wide">
+            <label for="externalUrl">رابط تحميل خارجي (اختياري - للملفات الكبيرة)</label>
+            <input id="externalUrl" name="externalUrl" type="url" dir="ltr" placeholder="https://github.com/.../releases/download/.../app.apk">
+            <small>إذا كان الملف كبيرًا أو فشل رفعه من المتصفح، ارفعه إلى GitHub Releases/رابط مباشر وضع الرابط هنا. سيظهر زر التحميل في الموقع لهذا الرابط.</small>
           </div>
 
           <div class="field field-wide">
             <label for="iconFile">أيقونة التطبيق (اختياري)</label>
             <input id="iconFile" name="iconFile" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
-            <small>صورة مربعة PNG أو SVG. إن لم تختر أيقونة، تُستخدم أيقونة عامة.</small>
+            <small>صورة مربعة PNG أو SVG. إن لم تختر أيقونة الآن، يمكنك إضافتها أو تغييرها لاحقًا بعد النشر من قسم «تعديل بعد النشر» أدناه.</small>
           </div>
 
           <div class="field field-wide">
@@ -266,8 +346,8 @@
 
       <div class="admin-card edit-card" id="editPublishedCard">
         <span class="eyebrow">تعديل بعد النشر</span>
-        <h1>تعديل تطبيق منشور</h1>
-        <p class="muted">غيّر الأيقونة والوصف لأي تطبيق منشور (من القائمة). الحفظ يحتاج GitHub Token أعلاه بصلاحية <strong>Contents: Read and write</strong>.</p>
+        <h1>إضافة/تعديل أيقونة التطبيق بعد النشر</h1>
+        <p class="muted">أضف أو غيّر الأيقونة والوصف لأي تطبيق منشور في أي وقت — حتى لو نسيته عند الرفع أو بعد نشر التطبيق. اختر التطبيق من القائمة، ارفع أيقونة جديدة (اختياري) واحفظ. الحفظ يحتاج GitHub Token أعلاه بصلاحية <strong>Contents: Read and write</strong> وقد يستغرق ظهوره دقيقة أو اثنتين بعد نشر GitHub Pages.</p>
         <div class="admin-form" id="editAppForm">
           <div class="field field-wide">
             <label for="editAppSelect">اختر التطبيق</label>
@@ -283,7 +363,7 @@
           <div class="field">
             <label for="editIconFile">أيقونة جديدة (اختياري)</label>
             <input id="editIconFile" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
-            <small>PNG أو JPG أو WEBP أو SVG حتى 1 MB.</small>
+            <small>PNG أو JPG أو WEBP أو SVG حتى 1 MB. اتركه فارغًا إذا أردت تعديل الوصف فقط.</small>
           </div>
           <div class="field field-wide">
             <label for="editDescription">الوصف</label>
@@ -310,7 +390,7 @@
         <ul>
           <li><a href="index.html#top">الرئيسية</a></li>
           <li><a href="index.html#apps">التطبيقات</a></li>
-          <li><a href="index.html#library">الشروحات والمكتبة</a></li>
+          <li><a href="gallery.html">الشروحات والمكتبة</a></li>
           <li><a href="index.html#contact">تواصل معي</a></li>
           <li><a href="download.html">صفحة التحميل</a></li>
           <li><a href="settings.html">الإعدادات</a></li>
@@ -336,13 +416,15 @@
   <script src="assets/analytics.js?v=20261118-46" defer></script>
   <script src="assets/auth.js?v=20261118-46" defer></script>
   <script src="assets/catalog.js?v=20261118-46" defer></script>
-  <script src="assets/admin.js?v=20261118-46" defer></script>
+  <script src="assets/admin.js?v=20261121-02" defer></script>
   <script src="assets/dashboard.js?v=20261118-46" defer></script>
+  <script src="assets/site-notifications.js?v=20261124-06" defer></script>
+  <script src="assets/ads.js?v=20261124-06" defer></script>
   <script src="assets/pwa.js?v=20261118-46" defer></script>
   <nav class="bottom-nav" aria-label="التنقل السفلي">
     <a href="index.html#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.8V20h14V9.8"/></svg><span>الرئيسية</span></a>
     <a href="index.html#apps"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span>التطبيقات</span></a>
-    <a href="index.html#library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13A2.5 2.5 0 0 1 6.5 3z"/><path d="M8 7h8"/></svg><span>الشروحات</span></a>
+    <a href="gallery.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13A2.5 2.5 0 0 1 6.5 3z"/><path d="M8 7h8"/></svg><span>الشروحات</span></a>
     <a href="index.html#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 3z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg><span>تواصل معي</span></a>
   </nav>
 

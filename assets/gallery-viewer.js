@@ -1,14 +1,6 @@
 (function () {
   var CATEGORIES = [
-    { id: "cat-girls", name: "صور بنات", prefix: "cat-girls-", count: 100 },
-    { id: "cat-stadiums", name: "ملاعب كرة قدم", prefix: "cat-stadiums-", count: 100 },
-    { id: "cat-cars", name: "سيارات", prefix: "cat-cars-", count: 100 },
-    { id: "cat-celeb-foreign", name: "مشاهير أجانب", prefix: "cat-celeb-foreign-", count: 100 },
-    { id: "cat-celeb-arab", name: "مشاهير عرب", prefix: "cat-celeb-arab-", count: 100 },
-    { id: "cat-nature", name: "مناظر طبيعية", prefix: "cat-nature-", count: 60 },
-    { id: "cat-players", name: "لاعبو كرة قدم", prefix: "cat-players-", count: 60 },
-    { id: "cat-gaming", name: "ألعاب وجيمينج", prefix: "cat-gaming-", count: 60 },
-    { id: "cat-cities", name: "مدن وعمارة", prefix: "cat-cities-", count: 60 }
+    { id: "cat-girls", name: "صور بنات", prefix: "cat-girls-", count: 100 }
   ];
 
   function el(tag, className, text) {

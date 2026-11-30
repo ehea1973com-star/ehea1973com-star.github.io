@@ -35,7 +35,7 @@
   <meta name="twitter:title" content="يحيى لتصميم تطبيقات أندرويد وشروحات للهندسة العكسية">
   <meta name="twitter:description" content="تطبيقات أندرويد، منافس MT Manager منافس MT Manager، هندسة عكسية، تفكيك وتوقيع APK.">
   <meta name="twitter:image" content="https://ehea1973com-star.github.io/assets/icons/app-512.png">
-  <link rel="stylesheet" href="assets/style.css?v=20261124-06">
+  <link rel="stylesheet" href="assets/style.css?v=20261130-revertfix">
   <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
   <script type="application/ld+json">
   {
@@ -177,16 +177,6 @@
         <article class="app-card reveal"><div class="app-body"><h3><a href="about.html">عنّي</a></h3><p>نبذة يحيى الحمزة ورؤية الموقع.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="contact.html">تواصل</a></h3><p>قنوات التواصل والدعم.</p></div></article>
         <article class="app-card reveal"><div class="app-body"><h3><a href="reactions.html">التعليقات</a></h3><p>إعجابات وتعليقات وإيموجيات.</p></div></article>
-      </div>
-    </section>
-    <section class="section" id="library">
-      <div class="section-head"><span class="eyebrow">معرض الصور</span><h2>قسم المعرض المستقل</h2><p>صفحة واحدة للأقسام كلها: اضغط دخول للمعرض، وتصفح الصور بالتكبير والتحميل، ثم ارجع بنقرة واحدة.</p></div>
-      <div class="apps-grid">
-        <article class="app-card reveal"><div class="app-body"><h3>المعرض ومكتبة الصور</h3><p>تسعة أقسام صور، زر دخول واضح، وزر رجوع للخروج من التجربة.</p></div></article>
-      </div>
-      <div class="download-actions">
-        <a class="btn" href="gallery.html">ادخل المعرض</a>
-        <a class="btn btn-ghost" href="gallery.html#cat-nature">عرض الطبيعة</a>
       </div>
     </section>
   <section class="section" id="apps">
@@ -334,6 +324,11 @@
         </article>
       </div>
       <p class="apps-empty" id="appsEmpty" hidden data-i18n="apps.empty">لا توجد تطبيقات مطابقة لبحثك. جرّب كلمة أخرى أو اختر «الكل».</p>
+      <div class="apps-pagination" id="appsPagination" role="navigation" aria-label="صفحات التطبيقات" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:14px 0">
+        <button class="btn btn-ghost btn-small" type="button" id="appsPrevBtn">‹ السابق</button>
+        <span class="apps-page-info" id="appsPageInfo" aria-live="polite">1 / 1</span>
+        <button class="btn btn-ghost btn-small" type="button" id="appsNextBtn">التالي ›</button>
+      </div>
       <p class="note reveal"><span data-i18n="apps.noteLabel">ملاحظة:</span> بعض التطبيقات قد تطلب صلاحيات حساسة مثل USB أو الميكروفون أو الموقع حسب وظيفتها. لا تُثبّت أي APK من مصدر غير موثوق. يمكنك التحقق من الملفات عبر <a href="apps/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">بصمات SHA-256</a>.</p>
     </section>
 <section class="section" id="services">
@@ -606,7 +601,7 @@
         <ul>
           <li><a href="#top">الرئيسية</a></li>
           <li><a href="#apps">التطبيقات</a></li>
-          <li><a href="#library">الشروحات والمكتبة</a></li>
+          <li><a href="gallery.html">الشروحات والمكتبة</a></li>
           <li><a href="#contact">تواصل معي</a></li>
           <li><a href="download.html">صفحة التحميل</a></li>
           <li><a href="settings.html">الإعدادات</a></li>
@@ -714,7 +709,7 @@
   <nav class="bottom-nav" aria-label="التنقل السفلي">
     <a href="#top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.8V20h14V9.8"/></svg><span>الرئيسية</span></a>
     <a href="#apps"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="1.5"/><rect x="13" y="3" width="8" height="8" rx="1.5"/><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/></svg><span>التطبيقات</span></a>
-    <a href="#library"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13A2.5 2.5 0 0 1 6.5 3z"/><path d="M8 7h8"/></svg><span>الشروحات</span></a>
+    <a href="gallery.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 3H20v18H6.5A2.5 2.5 0 0 1 4 18.5v-13A2.5 2.5 0 0 1 6.5 3z"/><path d="M8 7h8"/></svg><span>الشروحات</span></a>
     <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 3z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg><span>تواصل معي</span></a>
   </nav>
 
@@ -735,7 +730,7 @@
   <script src="assets/ads.js?v=20261124-06" defer></script>
   <script src="assets/catalog.js?v=20261126-091437" defer></script>
   <script src="assets/smart-download.js?v=20261129-220000" defer></script>
-  <script src="assets/script.js?v=20261124-07" defer></script>
+  <script src="assets/script.js?v=20261130-revertfix" defer></script>
   <script src="assets/clock.js?v=20261118-47" defer></script>
   <script src="assets/audio.js?v=20261118-47" defer></script>
   <script src="assets/pwa.js?v=20261118-47" defer></script>
