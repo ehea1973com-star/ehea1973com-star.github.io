@@ -1304,6 +1304,36 @@
     });
   });
 
+  var serviceTargets = {
+    "تطبيقات أندرويد": "apps.html",
+    "تشخيص أعطال الهواتف": "services.html",
+    "USB / OTG / Fastboot": "services.html",
+    "واجهات وتجربة استخدام": "services.html"
+  };
+  function serviceTarget(card) {
+    var heading = card.querySelector("h3");
+    var title = heading ? heading.textContent.replace(/\s+/g, " ").trim() : "";
+    return serviceTargets[title] || "services.html";
+  }
+  document.addEventListener("click", function (event) {
+    var card = event.target.closest ? event.target.closest(".service-card") : null;
+    if (!card) return;
+    if (event.target.closest && event.target.closest("a,button")) return;
+    window.location.href = serviceTarget(card);
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.key !== "Enter" && event.key !== " ") return;
+    var card = event.target.closest ? event.target.closest(".service-card") : null;
+    if (!card) return;
+    event.preventDefault();
+    window.location.href = serviceTarget(card);
+  });
+  Array.prototype.forEach.call(document.querySelectorAll(".service-card"), function (card) {
+    card.setAttribute("role", "link");
+    card.setAttribute("tabindex", "0");
+    card.style.cursor = "pointer";
+  });
+
   if (searchInput) {
     searchInput.addEventListener("input", applyFilters);
   }
