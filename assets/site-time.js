@@ -58,19 +58,24 @@
     }, 1800);
   }
 
+  function openExternal(url) {
+    var tab = window.open(url, "_blank", "noopener,noreferrer");
+    if (!tab) window.location.href = url;
+  }
+
   function navigate(input) {
     var query = input ? input.value.replace(/^\s+|\s+$/g, "") : "";
     if (!query) return;
     if (/^ehea1973com-star\.github\.io\/?$/i.test(query)) {
       window.location.href = BASE + "index.html";
     } else if (/^https?:\/\//i.test(query)) {
-      window.location.href = query;
+      openExternal(query);
     } else if (/^(?:www\.|[^\s]+\.[^\s]+)/i.test(query)) {
-      window.location.href = "https://" + query;
+      openExternal("https://" + query);
     } else if (/^site:/i.test(query)) {
       window.location.href = BASE + "search.html?q=" + encodeURIComponent(query.slice(5));
     } else {
-      window.location.href = "https://www.google.com/search?q=" + encodeURIComponent(query);
+      openExternal("https://www.google.com/search?q=" + encodeURIComponent(query));
     }
   }
 
@@ -86,7 +91,7 @@
   }
 
   function openGoogle() {
-    window.location.href = "https://www.google.com";
+    openExternal("https://www.google.com");
   }
 
   function copyCurrentUrl() {
@@ -128,7 +133,7 @@
     header.innerHTML = '<a href="' + BASE + 'index.html" class="nav-btn" title="الرئيسية">🏠</a>' +
       '<div class="omnibox-pill">' +
       '<span class="lock-icon">🔒</span>' +
-      '<input type="text" id="siteOmnibox" value="ehea1973com-star.github.io" placeholder="ابحث في جوجل أو اكتب رابطاً..." onkeypress="handleOmnibox(event)">' +
+      '<input type="text" id="siteOmnibox" value="ehea1973com-star.github.io" placeholder="ابحث في جوجل أو اكتب رابطاً لتبويب جديد..." onkeypress="handleOmnibox(event)">' +
       '<button class="search-action" onclick="searchSite()" title="بحث في جوجل">🔍</button>' +
       '</div>' +
       '<button class="nav-btn" onclick="openGoogle()" title="جوجل">🌐</button>' +
