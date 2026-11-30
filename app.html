@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>تفاصيل التطبيق | Yahya Tech</title>
-  <meta name="description" content="صفحة تفاصيل التطبيق: الوصف، الإصدار، التحميل المباشر، والإصدارات الأقدم مع SHA-256.">
+  <meta name="description" content="صفحة تفاصيل التطبيق: الوصف، اللقطات، الإصدار، التحميل المباشر، والإصدارات الأقدم مع SHA-256.">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://ehea1973com-star.github.io/app.html">
   <script src="assets/theme.js?v=20261118-47"></script>
   <link rel="stylesheet" href="assets/style.css?v=20261130-realphotos">
   <link rel="stylesheet" href="assets/pages.css?v=20261129">
-  <link rel="stylesheet" href="assets/site-polish.css?v=20261130-allgrids">
-  <script src="assets/i18n.js?v=20261118-47" defer></script>
+  <link rel="stylesheet" href="assets/site-polish.css?v=20261130-fast">
+  <script src="assets/i18n.js?v=20261130-shell" defer></script>
   <script src="assets/site-time.js?v=20261130-060000" defer></script>
   <script src="assets/site-polish.js?v=20261130-030000" defer></script>
 </head>
@@ -19,33 +19,63 @@
   <nav class="page-nav"><a href="index.html">الرئيسية</a><a href="apps.html">التطبيقات</a><a href="explanation.html">الشروحات</a><a href="gallery.html">المعرض</a><a href="download.html">التحميل</a></nav>
   <main class="page-wrap app-detail-page">
     <div id="appDetailLoading" class="app-detail-state">جارٍ تحميل بيانات التطبيق...</div>
-    <section id="appDetail" class="app-detail" hidden>
-      <div class="app-detail-head">
-        <div id="detailIcon" class="app-icon icon-cyan"><img src="assets/icons/system.svg" alt="" width="44" height="44"></div>
-        <div>
-          <h1 id="detailName"></h1>
-          <span id="detailVersion" class="version"></span>
-          <p id="detailMeta" class="app-detail-meta"></p>
+    <article id="appDetail" class="play-detail" hidden>
+      <header class="play-hero">
+        <div class="play-hero-main">
+          <div id="detailIcon" class="app-icon icon-cyan"><img src="assets/icons/system.svg" alt="" width="96" height="96"></div>
+          <div class="play-hero-copy">
+            <span class="eyebrow">تطبيق أندرويد</span>
+            <h1 id="detailName"></h1>
+            <p class="play-developer">يحيى الحمزة</p>
+            <p id="detailSummary" class="play-summary"></p>
+          </div>
         </div>
-      </div>
-      <p id="detailDescription" class="app-detail-desc"></p>
-      <div class="app-detail-actions">
-        <a id="detailDownload" class="btn" href="#">تحميل النسخة الحديثة</a>
-        <a id="detailChecksum" class="mini-link" href="apps/SHA256SUMS.txt" target="_blank" rel="noopener">SHA-256</a>
-        <a class="mini-link" href="apps.html">رجوع إلى التطبيقات</a>
-      </div>
-      <h2>إصدارات أقدم</h2>
-      <div id="olderVersions" class="older-versions"></div>
-    </section>
+        <div class="play-hero-actions">
+          <a id="detailDownload" class="btn play-download" href="#">تحميل APK</a>
+          <a class="btn btn-ghost" href="apps.html">كل التطبيقات</a>
+        </div>
+      </header>
+
+      <div id="detailInfoBar" class="play-info-bar"></div>
+
+      <section class="play-section" id="shotsSection">
+        <div class="play-section-head">
+          <h2>لقطات الشاشة</h2>
+          <div class="play-shots-nav">
+            <button class="btn btn-ghost btn-small" type="button" id="shotsPrev" aria-label="الصورة السابقة">‹</button>
+            <button class="btn btn-ghost btn-small" type="button" id="shotsNext" aria-label="الصورة التالية"> ›</button>
+          </div>
+        </div>
+        <div id="detailScreenshots" class="play-shots"></div>
+      </section>
+
+      <section class="play-section">
+        <h2>عن هذا التطبيق</h2>
+        <p id="detailDescription" class="play-description"></p>
+        <ul id="detailFeatures" class="play-features"></ul>
+      </section>
+
+      <section class="play-section">
+        <div class="play-section-head">
+          <h2>الإصدارات السابقة / النسخ الأقدم</h2>
+          <span id="releaseCount" class="play-release-count"></span>
+        </div>
+        <div id="olderVersions" class="release-list"></div>
+      </section>
+
+      <footer class="play-sha-note">
+        <strong>بصمة الأمان SHA-256:</strong> تحقق من البصمة قبل التثبيت من
+        <a href="apps/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">ملف البصمات الرسمي</a>.
+      </footer>
+    </article>
     <div id="appDetailError" class="app-detail-state" hidden>التطبيق غير موجود. <a href="apps.html">ارجع إلى التطبيقات</a></div>
   </main>
-  <script src="assets/catalog.js?v=20261130-allgrids"></script>
+  <script src="assets/catalog.js?v=20261130-playcards"></script>
   <script>
   (function () {
     var loading = document.getElementById("appDetailLoading");
     var panel = document.getElementById("appDetail");
     var errorBox = document.getElementById("appDetailError");
-    var older = document.getElementById("olderVersions");
     var requestedId = "";
 
     try {
@@ -54,6 +84,75 @@
       var match = /[?&]app=([^&]+)/.exec(window.location.search);
       if (match) {
         try { requestedId = decodeURIComponent(match[1]); } catch (decodeError) { requestedId = match[1]; }
+      }
+    }
+
+    function el(tag, className, text) {
+      var node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined && text !== null) node.textContent = String(text);
+      return node;
+    }
+
+    function normalize(value) {
+      return String(value || "").toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g, "");
+    }
+
+    function fileNameOf(value) {
+      return String(value || "").split("?")[0].split("#")[0].split("/").pop();
+    }
+
+    function versionFrom(value) {
+      var name = fileNameOf(value).replace(/\.(apk|zip|apks|xapk|aab|7z|rar)$/i, "").replace(/-fixed$/i, "").replace(/-release$/i, "");
+      var match = /-v([0-9][^-]*)/i.exec(name);
+      return match ? match[1] : "";
+    }
+
+    function formatSize(value) {
+      if (typeof value === "string" && value) return value;
+      var bytes = Number(value) || 0;
+      if (bytes >= 1048576) return (bytes / 1048576).toFixed(1) + " MB";
+      return Math.max(1, Math.round(bytes / 1024)) + " KB";
+    }
+
+    function aliases(app) {
+      var values = [
+        app.id, app.package, app.name, app.filename, app.download, app.downloadUrl,
+        app.url, fileNameOf(app.download), fileNameOf(app.filename), fileNameOf(app.downloadUrl)
+      ];
+      var out = [];
+      var seen = {};
+      values.forEach(function (value) {
+        var key = normalize(value);
+        if (key && key !== "releases" && !seen[key]) { seen[key] = true; out.push(key); }
+      });
+      return out;
+    }
+
+    function resolveApp(apps, key) {
+      var target = normalize(key);
+      var index;
+      for (index = 0; index < apps.length; index += 1) {
+        if (aliases(apps[index]).indexOf(target) !== -1) return apps[index];
+      }
+      for (index = 0; index < apps.length; index += 1) {
+        var keys = aliases(apps[index]);
+        for (var i = 0; i < keys.length; i += 1) {
+          if (target.indexOf(keys[i]) === 0 || keys[i].indexOf(target) === 0) return apps[index];
+        }
+      }
+      return null;
+    }
+
+    function setDownload(anchor, url) {
+      var href = String(url || "");
+      anchor.href = href || "#";
+      if (/^https?:\/\//i.test(href)) {
+        anchor.target = "_blank";
+        anchor.rel = "noopener noreferrer";
+        anchor.removeAttribute("download");
+      } else {
+        anchor.setAttribute("download", "");
       }
     }
 
@@ -68,147 +167,181 @@
       return;
     }
 
-    function normalize(value) {
-      return String(value || "").toLowerCase().replace(/[^a-z0-9\u0600-\u06ff]+/g, "");
-    }
-
-    function fileNameOf(app) {
-      var source = String(app.filename || app.download || app.downloadUrl || app.url || "");
-      if (!source) return "";
-      return source.split("?")[0].split("#")[0].split("/").pop();
-    }
-
-    function baseName(file) {
-      return String(file || "").replace(/\.(apk|zip|apks|xapk|aab|7z|rar)$/i, "").replace(/-v[0-9][^\s]*$/i, "");
-    }
-
-    function versionFrom(file) {
-      var match = /-v([0-9][^\s]*)/i.exec(String(file || ""));
-      return match ? match[1] : "";
-    }
-
-    function aliases(app) {
-      var values = [app.id, app.package, app.name, app.filename, app.download, app.downloadUrl, app.url, fileNameOf(app), baseName(fileNameOf(app))];
-      var out = [];
-      var seen = {};
-      values.forEach(function (value) {
-        var key = normalize(value);
-        if (key && !seen[key]) {
-          seen[key] = true;
-          out.push(key);
-        }
-      });
-      return out;
-    }
-
-    function resolveApp(apps) {
-      var key = normalize(requestedId);
-      var index;
-      for (index = 0; index < apps.length; index += 1) {
-        var keys = aliases(apps[index]);
-        if (keys.indexOf(key) !== -1) return apps[index];
-      }
-      for (index = 0; index < apps.length; index += 1) {
-        var alternate = aliases(apps[index]);
-        for (var i = 0; i < alternate.length; i += 1) {
-          if (key.indexOf(alternate[i]) === 0 || alternate[i].indexOf(key) === 0) return apps[index];
-        }
-      }
-      return null;
-    }
-
-    function downloadUrl(app) {
-      var value = String(app.download || app.downloadUrl || app.url || app.filename || "");
-      if (!value) return "";
-      if (/^https?:\/\//i.test(value)) return value;
-      return "apps/" + value.split("/").pop();
-    }
-
-    function render(app, shaText) {
+    function render(app) {
+      if (!app) { showError(); return; }
       if (loading) loading.hidden = true;
       if (errorBox) errorBox.hidden = true;
       if (panel) panel.hidden = false;
 
+      var version = String(app.version || versionFrom(app.download || app.filename) || "1.0").replace(/^v/i, "");
+      var sha = app.sha256 || "";
       var name = app.name || app.id || "تطبيق";
-      var version = String(app.version || versionFrom(fileNameOf(app)) || "1.0").replace(/^v/i, "");
-      var file = fileNameOf(app);
+
       document.getElementById("detailName").textContent = name;
-      document.getElementById("detailVersion").textContent = "الإصدار " + version;
+      document.getElementById("detailSummary").textContent = (app.description || "").slice(0, 180);
       document.getElementById("detailDescription").textContent = app.description || "لا يوجد وصف متاح لهذا التطبيق.";
-      document.getElementById("detailMeta").textContent = [app.size, app.platform, app.type].filter(Boolean).join(" • ");
 
       var iconBox = document.getElementById("detailIcon");
       var iconImg = iconBox ? iconBox.querySelector("img") : null;
       if (iconImg) iconImg.src = app.icon || "assets/icons/system.svg";
 
-      var link = document.getElementById("detailDownload");
-      link.href = downloadUrl(app) || "apps/";
-      link.textContent = "تحميل النسخة الحديثة" + (file ? " — " + file : "");
-      if (/^https?:\/\//i.test(link.href)) {
-        link.target = "_blank";
-        link.rel = "noopener";
-        link.removeAttribute("download");
-      } else {
-        link.setAttribute("download", "");
-      }
+      var downloadLink = document.getElementById("detailDownload");
+      setDownload(downloadLink, app.download || app.filename);
 
-      if (!older) return;
-      older.textContent = "";
+      var infoBar = document.getElementById("detailInfoBar");
+      infoBar.textContent = "";
+      var info = [
+        ["الإصدار", "v" + version],
+        ["الحجم", app.size || "—"],
+        ["توافق النظام", app.platform || "Android 5.0+"],
+        ["اللغة", app.languages || "عربي"],
+        ["السعر", app.price || "مجاني"]
+      ];
+      info.forEach(function (item) {
+        var box = el("div", "play-info-item");
+        box.appendChild(el("span", "play-info-label", item[0]));
+        box.appendChild(el("strong", "", item[1]));
+        infoBar.appendChild(box);
+      });
+      var shaBox = el("button", "play-info-item play-info-copy", "");
+      shaBox.type = "button";
+      shaBox.appendChild(el("span", "play-info-label", "بصمة الأمان SHA-256"));
+      shaBox.appendChild(el("strong", "", sha ? sha.slice(0, 18) + "…" : "غير متوفرة"));
+      shaBox.addEventListener("click", function () {
+        if (!sha || !navigator.clipboard) return;
+        navigator.clipboard.writeText(sha).then(function () { shaBox.querySelector("strong").textContent = "تم النسخ ✓"; });
+      });
+      infoBar.appendChild(shaBox);
+
+      var shotsTrack = document.getElementById("detailScreenshots");
+      var shotsSection = document.getElementById("shotsSection");
+      shotsTrack.textContent = "";
+      var shots = Array.isArray(app.screenshots) ? app.screenshots.filter(Boolean) : [];
+      if (!shots.length) shotsSection.hidden = true;
+      else {
+        shotsSection.hidden = false;
+        shots.forEach(function (src) {
+          var figure = el("figure", "play-shot");
+          var image = document.createElement("img");
+          image.src = src;
+          image.alt = name;
+          image.loading = "lazy";
+          image.decoding = "async";
+          figure.appendChild(image);
+          shotsTrack.appendChild(figure);
+        });
+      }
+      document.getElementById("shotsPrev").addEventListener("click", function () {
+        shotsTrack.scrollBy({ left: -320, behavior: "smooth" });
+      });
+      document.getElementById("shotsNext").addEventListener("click", function () {
+        shotsTrack.scrollBy({ left: 320, behavior: "smooth" });
+      });
+
+      var featuresList = document.getElementById("detailFeatures");
+      featuresList.textContent = "";
+      (app.features || []).forEach(function (feature) {
+        featuresList.appendChild(el("li", "", feature));
+      });
+      if (!featuresList.children.length) featuresList.hidden = true;
+
+      var releases = Array.isArray(app.releases) && app.releases.length ? app.releases.slice() : [{
+        version: version,
+        date: app.updatedAt || "",
+        size: app.size || "",
+        url: app.download,
+        sha256: sha
+      }];
+      var list = document.getElementById("olderVersions");
+      list.textContent = "";
+      document.getElementById("releaseCount").textContent = releases.length + " إصدار";
+      releases.forEach(function (release, index) {
+        var item = el("div", "release-item");
+        var head = el("div", "release-head");
+        head.appendChild(el("strong", "", "v" + String(release.version || "1.0").replace(/^v/i, "")));
+        if (index === 0) head.appendChild(el("span", "release-current", "الحالية"));
+        head.appendChild(el("span", "release-date", release.date || "التاريخ غير مسجل"));
+        head.appendChild(el("span", "release-size", release.size || "—"));
+        item.appendChild(head);
+        var anchor = el("a", "btn btn-small", "تحميل مباشر");
+        setDownload(anchor, release.url || release.file);
+        item.appendChild(anchor);
+        if (release.sha256) item.appendChild(el("code", "release-hash", "SHA-256: " + release.sha256));
+        list.appendChild(item);
+      });
+    }
+
+    function legacyApp(app, shaText) {
+      var version = String(app.version || versionFrom(app.download || app.filename) || "1.0").replace(/^v/i, "");
+      var file = fileNameOf(app.download || app.filename);
       var keys = aliases(app);
-      var lines = String(shaText || "").split(/\r?\n/);
-      var count = 0;
-      lines.forEach(function (line) {
+      var sha = app.sha256 || "";
+      var releases = [];
+      String(shaText || "").split(/\r?\n/).forEach(function (line) {
         var row = /^([a-f0-9]{64})\s+(.+)$/i.exec(line.trim());
         if (!row) return;
-        var hash = row[1];
         var oldFile = row[2].trim();
-        if (oldFile === file) return;
-        var oldKey = normalize(baseName(oldFile));
-        var matches = false;
-        keys.forEach(function (key) {
-          if (oldKey === key || oldKey.indexOf(key) === 0 || key.indexOf(oldKey) === 0) matches = true;
-        });
+        if (fileNameOf(oldFile) === file) {
+          sha = sha || row[1];
+          return;
+        }
+        var oldKey = normalize(fileNameOf(oldFile).replace(/\.(apk|zip|apks|xapk|aab|7z|rar)$/i, ""));
+        var matches = keys.some(function (key) { return oldKey === key || oldKey.indexOf(key) === 0 || key.indexOf(oldKey) === 0; });
         if (!matches) return;
-        count += 1;
-        var box = document.createElement("div");
-        box.className = "older-version";
-        var anchor = document.createElement("a");
-        anchor.href = "apps/" + encodeURI(oldFile);
-        anchor.textContent = "v" + (versionFrom(oldFile) || "أقدم") + " — " + oldFile;
-        anchor.setAttribute("download", "");
-        var hashLine = document.createElement("span");
-        hashLine.className = "hash";
-        hashLine.textContent = "SHA-256: " + hash;
-        box.appendChild(anchor);
-        box.appendChild(hashLine);
-        older.appendChild(box);
+        releases.push({
+          version: versionFrom(oldFile) || "أقدم",
+          date: "",
+          size: "—",
+          url: "apps/" + oldFile,
+          sha256: row[1]
+        });
       });
-      if (!count) older.textContent = "لا توجد إصدارات أقدم مسجلة لهذا التطبيق.";
+      releases.unshift({ version: version, date: "", size: formatSize(app.size), url: app.download || app.filename, sha256: sha });
+      return {
+        id: app.id,
+        name: app.name,
+        version: version,
+        size: formatSize(app.size),
+        platform: app.platform || "Android 5.0+",
+        languages: app.languages || "عربي",
+        price: app.activation && app.activation.price ? app.activation.price + "$" : "مجاني",
+        icon: app.icon || "assets/icons/system.svg",
+        description: app.description || "",
+        features: [],
+        screenshots: (app.screenshots || []).filter(function (src) { return /^(assets|apps)\//.test(src); }),
+        download: app.download || app.filename,
+        sha256: sha,
+        updatedAt: app.updatedAt || "",
+        releases: releases
+      };
     }
 
-    var apps = [];
+    function load() {
+      var dataRequest = fetch("data/apps.json?t=" + Date.now(), { cache: "no-store" })
+        .then(function (response) { return response.ok ? response.json() : null; })
+        .catch(function () { return null; });
+      var shaRequest = fetch("apps/SHA256SUMS.txt", { cache: "no-store" })
+        .then(function (response) { return response.ok ? response.text() : ""; })
+        .catch(function () { return ""; });
+      var manifestRequest = fetch("apps/manifest.json", { cache: "no-store" })
+        .then(function (response) { return response.ok ? response.json() : null; })
+        .catch(function () { return null; });
 
-    function addCatalog() {
-      if (Array.isArray(window.YAHYA_APP_CATALOG)) apps = apps.concat(window.YAHYA_APP_CATALOG);
-      if (window.YAHYA_APP_CATALOG && Array.isArray(window.YAHYA_APP_CATALOG.apps)) apps = apps.concat(window.YAHYA_APP_CATALOG.apps);
+      Promise.all([dataRequest, shaRequest, manifestRequest]).then(function (results) {
+        var dataApp = results[0] && Array.isArray(results[0].apps) ? resolveApp(results[0].apps, requestedId) : null;
+        if (dataApp) { render(dataApp); return; }
+        var legacy = [];
+        if (Array.isArray(window.YAHYA_APP_CATALOG)) legacy = legacy.concat(window.YAHYA_APP_CATALOG);
+        var manifest = results[2];
+        if (Array.isArray(manifest)) legacy = legacy.concat(manifest);
+        else if (manifest && Array.isArray(manifest.apps)) legacy = legacy.concat(manifest.apps);
+        var found = resolveApp(legacy, requestedId);
+        if (found) render(legacyApp(found, results[1]));
+        else showError();
+      });
     }
 
-    function finish(shaText) {
-      addCatalog();
-      var app = resolveApp(apps);
-      if (!app) showError();
-      else render(app, shaText);
-    }
-
-    fetch("apps/manifest.json", { cache: "no-store" })
-      .then(function (response) { return response.json(); })
-      .then(function (data) {
-        if (Array.isArray(data)) apps = apps.concat(data);
-        else if (data && Array.isArray(data.apps)) apps = apps.concat(data.apps);
-        return fetch("apps/SHA256SUMS.txt", { cache: "no-store" }).then(function (response) { return response.text(); }).catch(function () { return ""; });
-      })
-      .then(finish)
-      .catch(function () { finish(""); });
+    load();
   })();
   </script>
 </body>

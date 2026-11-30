@@ -1,14 +1,6 @@
 (function () {
   var CATEGORIES = [
-    { id: "cat-girls", name: "صور بنات", tags: "portrait,woman,fashion", lock: "girls", count: 100 },
-    { id: "cat-celeb-arab", name: "مشاهير عرب", tags: "portrait,man,artist", lock: "arab-celebrities", count: 100 },
-    { id: "cat-celeb-foreign", name: "مشاهير أجانب", tags: "celebrity,actor,portrait", lock: "celebrities", count: 100 },
-    { id: "cat-cars", name: "سيارات", tags: "supercar,car,vehicle", lock: "cars", count: 100 },
-    { id: "cat-nature", name: "طبيعة", tags: "nature,landscape,mountain", lock: "nature", count: 60 },
-    { id: "cat-cities", name: "مدن", tags: "city,architecture,building", lock: "cities", count: 60 },
-    { id: "cat-gaming", name: "ألعاب", tags: "gaming,esports,videogame", lock: "gaming", count: 60 },
-    { id: "cat-players", name: "لاعبون", tags: "soccer,football,player", lock: "players", count: 60 },
-    { id: "cat-stadiums", name: "ملاعب", tags: "stadium,football,soccer", lock: "stadiums", count: 100 }
+    { id: "cat-all", name: "معرض الصور", tags: "gallery,photo", lock: "yahya-gallery", count: 100 }
   ];
 
   function el(tag, className, text) {
@@ -19,16 +11,10 @@
   }
 
   function imageSource(category, index) {
-    if (category.id === "cat-girls") {
-      return "https://randomuser.me/api/portraits/women/" + ((index - 1) % 100) + ".jpg";
-    }
     return "https://picsum.photos/seed/" + category.lock + "-" + index + "/640/480";
   }
 
   function imageFallback(category, index) {
-    if (category.id === "cat-girls") {
-      return "https://i.pravatar.cc/600?img=" + (((index - 1) % 70) + 1);
-    }
     return "https://loremflickr.com/640/480/" + category.tags + "?lock=" + category.lock + "-" + index;
   }
 
@@ -37,9 +23,9 @@
     section.id = category.id;
     section.setAttribute("data-gallery-cat", category.id);
     section.setAttribute("data-gallery-name", category.name);
-    section.appendChild(el("span", "eyebrow", "قسم صور"));
+    section.appendChild(el("span", "eyebrow", "معرض الصور"));
     section.appendChild(el("h2", "", category.name));
-    section.appendChild(el("p", "", "قسم " + category.name + " — " + category.count + " صورة. اضغط على أي صورة للتكبير أو التحميل."));
+    section.appendChild(el("p", "", category.name + " — " + category.count + " صورة. اضغط على أي صورة للتكبير أو التحميل."));
 
     var inline = el("div", "gallery-inline-view");
     inline.hidden = true;
@@ -66,11 +52,11 @@
         if (this.src !== fallback) this.src = fallback;
       };
       figure.appendChild(image);
-      figure.appendChild(el("figcaption", "", category.name));
+      figure.appendChild(el("figcaption", "", "معرض الصور"));
       grid.appendChild(figure);
     }
     section.appendChild(grid);
-    section.appendChild(el("p", "gallery-end-note", "نهاية قسم " + category.name + "."));
+    section.appendChild(el("p", "gallery-end-note", "نهاية معرض الصور."));
     return section;
   }
 

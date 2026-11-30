@@ -1,0 +1,819 @@
+const appsData = [
+  {
+    id: "com.gmail.heagoo.apkeditor.pro",
+    name: "محرر التطبيقات",
+    version: "v4.2",
+    size: "5.7 MB",
+    icon: "assets/uploads/com.yahya.apkeditor.pro.jpg",
+    shortDesc: "تحرير التطبيقات عربي إنكليزي   ",
+    fullDesc: "تحرير التطبيقات عربي إنكليزي   \nمحرر APK\n\nالمميزات:\n- تحرير التطبيقات عربي إنكليزي\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda",
+    downloadUrl: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+    category: "tools",
+    package: "com.gmail.heagoo.apkeditor.pro",
+    sha256: "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "com.yahya.universalcopy",
+    name: "ناسخ شامل",
+    version: "v1.9.1",
+    size: "43.3 MB",
+    icon: "assets/uploads/com.yahya.app629650.png",
+    shortDesc: "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
+    fullDesc: "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي\n\nالمميزات:\n- نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
+    downloadUrl: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+    category: "tools",
+    package: "com.yahya.universalcopy",
+    sha256: "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "yahya-apk-editor-pro",
+    name: "محرر APK برو — منافس MT Manager",
+    version: "v9.0.58",
+    size: "3.3 MB",
+    icon: "assets/uploads/com.yahya.apkeditor.pro.jpg",
+    shortDesc: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير",
+    fullDesc: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد\n\nالمميزات:\n- محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali\n- بحث عميق لكل المصفوفات\n- توقيع سريع V1/V2/V3\n- إصلاح تثبيت صامت\n- تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/لغات متعددة\n\nالسعر: مجاني\n\nSHA-256: fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
+    downloadUrl: "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
+    category: "tools",
+    package: "com.yahya.apkeditor.pro",
+    sha256: "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
+    oldVersions: [
+      { ver: "v9.0.57", date: "2026-11-29", size: "3.3 MB", url: "apps/com.yahya.apkeditor.pro-v9.0.57.apk", sha256: "53cc42e765ca0ee9708e6c650e8f069c1c160cb4b1c30d2c29ab7c82714481af" },
+      { ver: "v8.9", date: "2026-11-30", size: "1.7 MB", url: "apps/com.yahya.apkeditor.pro-v8.9.apk", sha256: "07fc1e6042dcfb415eb77189574666d868c76617e3b9831c7cfc5da3569ee143" },
+      { ver: "v8.8", date: "2026-11-30", size: "1.7 MB", url: "apps/com.yahya.apkeditor.pro-v8.8.apk", sha256: "eb33776ce59d8c7f2ab670d7af9e532ae5f97ede1597d32d77dc68e617142ddf" },
+      { ver: "v8.7", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v8.7.apk", sha256: "630c2f2458b1b4d930fd7af5f56a859b09c25c21af6a88b43c9e7e117f14009f" },
+      { ver: "v8.6", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v8.6.apk", sha256: "717635f60c07c1a972aba7330124652b30cb2eaf377ba3288f48520647b88673" },
+      { ver: "v8.5", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v8.5.apk", sha256: "66eeb0d91d82b33d82bcfd31d7a560f6e302bc76765dab0fdf35b7b1351b908d" },
+      { ver: "v8.4", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v8.4.apk", sha256: "e218b43f262ca0fd002f51011da5e1daea1182584f692d34705d259ae91c5477" },
+      { ver: "v8.3", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v8.3.apk", sha256: "dc99f40fab1881c77273ee66dc4d601f57739fa78c2b78248d56d466696db063" },
+      { ver: "v8.2", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v8.2.apk", sha256: "59249be9343569d34fc7b200c5b6d1783fee4f9849366a926a45e3f8f2350213" },
+      { ver: "v8.1", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v8.1.apk", sha256: "2227c844a65d0f690fb4f9b5ffa2c180585d0cfed4ccd9fa74c117e0f6e24260" },
+      { ver: "v8.0", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v8.0.apk", sha256: "6c609b6d5aa84b5816eacbc2c88e9814d24c0f6d5f6d8af91aaa7a1aa36dc1dc" },
+      { ver: "v7.9", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.9.apk", sha256: "b26bd116457bcf3dc7dee692f6049d09b8992a0954ed925c8a362facde4f65e4" },
+      { ver: "v7.8", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.8.apk", sha256: "42f74933fb12063fe7bf5b3ef8970fde6b404db3e003a7d81f886184f9e2e79c" },
+      { ver: "v7.7", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.7.apk", sha256: "9bcdfe3d20b7285e8730586ae358de8fceb951cf5abbe6870692a5615b218371" },
+      { ver: "v7.6", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.6.apk", sha256: "05c5ead2ec168b348f5f4d8e0fae40a0179a1e6345d1fa1f1a1bf64e95c894ae" },
+      { ver: "v7.5", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.5.apk", sha256: "e7560547e34f4134f9aa19c7d8295abe465efa118162c6d43f90573d1e9c9f89" },
+      { ver: "v7.4", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.4.apk", sha256: "90f0bfd2485074e4ae79bcd272c8d06e742358082a19988b57cdc5960d98efb0" },
+      { ver: "v7.3", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.3.apk", sha256: "54940b5077168347b9bd7ef1065be0eba35e12a3bbe54a3f238ed291a2c4a1e3" },
+      { ver: "v7.2", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.2.apk", sha256: "2d60a7b466dc8dd8238b163d5b328258ca3f163f4c77e6891dbb488be5eef545" },
+      { ver: "v7.1", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.1.apk", sha256: "a41ab40a9621a731d838eee54f14be1b5c777d271dd92dcae4aab9fc57c29445" },
+      { ver: "v7.0", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v7.0.apk", sha256: "dfcc18861a7d8a3775865ce06b562772c8378ec8a5694211296e9c86ecb20e53" },
+      { ver: "v6.9", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.9.apk", sha256: "596db1bf3186284b4d850eecf2d9f21e80104790c80e331fa729f260c55321df" },
+      { ver: "v6.8", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.8.apk", sha256: "7e837b38d87f57bb04844914839696ead778e87271309dfc1d517fba1986c638" },
+      { ver: "v6.7", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.7.apk", sha256: "94d632958d3e3231074d18a37deb78698b09c553f3987d39eb42ebf040c837ee" },
+      { ver: "v6.6", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.6.apk", sha256: "c0f9c75bae337292cacc39de1dbbd098587b0a483953cfae6ec474eac0999198" },
+      { ver: "v6.5", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.5.apk", sha256: "4b723f1d4fdd3f866f5d303fc9d514ca53dbb479577d44bc3b3217c13c80f504" },
+      { ver: "v6.4", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.4.apk", sha256: "1b271bd3654a299860ad21004e97971a2065719b1eb4b3832d19f62007915255" },
+      { ver: "v6.3", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.3.apk", sha256: "a0efe026d0cc700fa8dfe2f0d29bff3d3325c4c6e8f317227210b587787d1dde" },
+      { ver: "v6.2", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.2.apk", sha256: "aa1c2bedf651fea8df2806dd5e35b013c29450ae6526bb39e7e4d0bc1255db3e" },
+      { ver: "v6.1", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.1.apk", sha256: "49bf1d60a800ada194f070091cce9b9e130552b1e626157e8fc68749f4d0e1ae" },
+      { ver: "v6.0", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v6.0.apk", sha256: "5c143444e717d5a75acbd0d9a744b46fa41dc1171c7eb31c09ce9066ef2f0f94" },
+      { ver: "v5.9", date: "2026-11-30", size: "3.3 MB", url: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases", sha256: "8886e8796ef9144bf82d2e43087661586139934b4a0ab2578f6955f6c3b2c170" },
+      { ver: "v5.8", date: "2026-11-30", size: "3.3 MB", url: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases", sha256: "d22a210365f9b90d3028d9535b7a5aca905de33447ad17e40bc6b829e68ceb79" },
+      { ver: "v5.7", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v5.7.apk", sha256: "c07c90e542f03743a9427799a0f354327d49eaba3fa257305aabd792f53bd902" },
+      { ver: "v5.6", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v5.6.apk", sha256: "cd82725aa2c4ae81198fc6cc96960cd078ff183476788b597258a6c56dc2a1cd" },
+      { ver: "v5.5", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v5.5.apk", sha256: "eadc703f2e8e27a06086a70653b1d7eb82bd372053cca12d6e522a1474fc0129" },
+      { ver: "v1.0", date: "2026-11-29", size: "3.3 MB", url: "apps/com.yahya.apkeditor.pro-latest.apk", sha256: "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7" }
+    ]
+  },
+  {
+    id: "com.yahya.app912681",
+    name: "كاميرا",
+    version: "v1.1",
+    size: "48 KB",
+    icon: "assets/icons/system.svg",
+    shortDesc: "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
+    fullDesc: "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.\n\nالمميزات:\n- كاميرا بأزرار أيقونية\n- تصوير وتسجيل فيديو\n- تركيز باللمس\n- فلاتر ومحرر صور وفيديو\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
+    downloadUrl: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+    category: "tools",
+    package: "com.yahya.app912681",
+    sha256: "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "com.yahya.app358657",
+    name: "آلة حاسبة",
+    version: "v1.0",
+    size: "3.3 MB",
+    icon: "assets/uploads/com.yahya.app358657.jpg",
+    shortDesc: "آلة حاسبة معتبرة خفيفة جميلة",
+    fullDesc: "آلة حاسبة معتبرة خفيفة جميلة\n\nالمميزات:\n- آلة حاسبة معتبرة خفيفة جميلة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
+    downloadUrl: "apps/com.yahya.app358657-v1.0.apk",
+    category: "tools",
+    package: "com.yahya.app358657",
+    sha256: "b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "com.yahya.app932375",
+    name: "كيبورد برتقالي",
+    version: "v1.0",
+    size: "14.2 MB",
+    icon: "assets/uploads/com.yahya.app932375.jpg",
+    shortDesc: "كيبورد  برتقالي👑👑👑👑👑",
+    fullDesc: "كيبورد  برتقالي👑👑👑👑👑\n\nالمميزات:\n- كيبورد  برتقالي👑👑👑👑👑\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e",
+    downloadUrl: "apps/com.yahya.app932375-v1.0.apk",
+    category: "tools",
+    package: "com.yahya.app932375",
+    sha256: "33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "com.yahya.app482165",
+    name: "متصفح كروم  2",
+    version: "v1.0",
+    size: "3.3 MB",
+    icon: "assets/uploads/com.yahya.app482165.jpg",
+    shortDesc: "متصفح  كروم  2",
+    fullDesc: "متصفح  كروم  2\n\nالمميزات:\n- متصفح  كروم  2\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: be148c369a42c8432ac441af126505fe34a8df77dc71214d8055031299e3415c",
+    downloadUrl: "apps/com.yahya.app482165-v1.0.apk",
+    category: "tools",
+    package: "com.yahya.app482165",
+    sha256: "be148c369a42c8432ac441af126505fe34a8df77dc71214d8055031299e3415c",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "com.yahya.app243086",
+    name: "كاشف الدوال",
+    version: "v1.0",
+    size: "24 KB",
+    icon: "assets/uploads/com.yahya.app243086.jpg",
+    shortDesc: "يكشف لك مكان الدوال للتطبيقات",
+    fullDesc: "يكشف لك مكان الدوال للتطبيقات\n\nالمميزات:\n- يكشف لك مكان الدوال للتطبيقات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026",
+    downloadUrl: "apps/com.yahya.app243086-v1.0.apk",
+    category: "tools",
+    package: "com.yahya.app243086",
+    sha256: "0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "yahya-royal-keyboard",
+    name: "كيبورد يحيى الملكي",
+    version: "v6.1",
+    size: "14.2 MB",
+    icon: "assets/uploads/com.yahya.royalkeyboard.png",
+    shortDesc: "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅",
+    fullDesc: "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمميزات:\n- كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمنصة: Android 6.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e",
+    downloadUrl: "apps/com.yahya.royalkeyboard-v6.1.apk",
+    category: "tools",
+    package: "com.yahya.royalkeyboard",
+    sha256: "aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e",
+    oldVersions: [
+      { ver: "v4.1", date: "2026-11-18", size: "14.2 MB", url: "apps/com.yahya.royalkeyboard-v4.1.apk", sha256: "79ebc539203bde244eceb96c26d99b906db7f28a24987d6b79f08b64da8059d9" }
+    ]
+  },
+  {
+    id: "com.yahya.app324196",
+    name: "vip n ehya",
+    version: "v1.0",
+    size: "14.5 MB",
+    icon: "assets/uploads/com.yahya.app324196.png",
+    shortDesc: "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق",
+    fullDesc: "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق\n\nالمميزات:\n- VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58",
+    downloadUrl: "apps/com.yahya.app324196-v1.0.apk",
+    category: "tools",
+    package: "com.yahya.app324196",
+    sha256: "4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "com.yahya.khayal",
+    name: "خيال",
+    version: "v0.7.2",
+    size: "21.8 MB",
+    icon: "assets/icons/system.svg",
+    shortDesc: "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي",
+    fullDesc: "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي\n\nالمميزات:\n- يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608",
+    downloadUrl: "apps/com.yahya.khayal-v0.7.2.apk",
+    category: "tools",
+    package: "com.yahya.khayal",
+    sha256: "76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "app-copier-629650",
+    name: "ناسخ التطبيقات",
+    version: "v1.0",
+    size: "153 KB",
+    icon: "assets/uploads/com.yahya.app629650.png",
+    shortDesc: "ينسخ ويشارك التطبيقات ويثبت APK",
+    fullDesc: "ينسخ ويشارك التطبيقات ويثبت APK\n\nالمميزات:\n- ينسخ ويشارك التطبيقات ويثبت APK\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: c14e8297ebe071277fed32f34c0bfd0a82353735c788e74bfd71d4fbeb3ec454",
+    downloadUrl: "apps/com.yahya.app629650-v1.0.apk",
+    category: "tools",
+    package: "com.yahya.app629650",
+    sha256: "c14e8297ebe071277fed32f34c0bfd0a82353735c788e74bfd71d4fbeb3ec454",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "noor-al-fajr",
+    name: "نور الفجر",
+    version: "v1.3.4",
+    size: "10.2 MB",
+    icon: "assets/icons/noor.svg",
+    shortDesc: "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.",
+    fullDesc: "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.\n\nالمميزات:\n- تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة\n- مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها\n\nالمنصة: Android 4.4+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: ca449bfdec6f573850a8613833c93576892f7eeec8c7a977f3425e0c3c9c2a24",
+    downloadUrl: "apps/NoorAlFajr-v1.3.4.apk",
+    category: "islamic",
+    package: "com.yahya.app755963",
+    sha256: "ca449bfdec6f573850a8613833c93576892f7eeec8c7a977f3425e0c3c9c2a24",
+    oldVersions: [
+      { ver: "v1.3.3", date: "2026-11-24", size: "10.6 MB", url: "apps/NoorAlFajr-v1.3.3.apk", sha256: "c68a66dde6d85eaa50a26b24c3a5d09dbb7a7dbc0c109120ce46d534b8b307c0" },
+      { ver: "v1.3.2", date: "2026-11-24", size: "10.6 MB", url: "apps/NoorAlFajr-v1.3.2.apk", sha256: "c428d8b80e10e6d99a70efa1b8093e4f7fed12fd298c56a7a2ffbdcbf8c0e135" },
+      { ver: "v1.3.1", date: "2026-11-17", size: "10.6 MB", url: "apps/NoorAlFajr-v1.3.1.apk", sha256: "702d048bfb939d103c0054d651afdf84b0bdcd54ff988ac76461d0c0ae49f291" }
+    ]
+  },
+  {
+    id: "yahya-manager-2",
+    name: "Yahya Manager 2",
+    version: "v2.0.0",
+    size: "3.9 MB",
+    icon: "assets/icons/manager.svg",
+    shortDesc: "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
+    fullDesc: "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.\n\nالمميزات:\n- أدوات إدارة وتشخيص متقدمة للأجهزة\n- مع واجهة تقنية موجهة للمستخدم المتقدم\n\nالمنصة: Android 8.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
+    downloadUrl: "apps/YahyaManager2-v2.0.0-release.apk",
+    category: "tools",
+    package: "Yahya Manager 2",
+    sha256: "fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "yahya-repairlive",
+    name: "Yahya RepairLive",
+    version: "v1.6.1",
+    size: "13.4 MB",
+    icon: "assets/icons/repair.svg",
+    shortDesc: "تطبيق إصلاح وبث مباشر مستقل، مع محادثة داخل الفيديو وتحسينات اتصال TURN.",
+    fullDesc: "تطبيق إصلاح وبث مباشر مستقل، مع محادثة داخل الفيديو وتحسينات اتصال TURN.\n\nالمميزات:\n- تطبيق إصلاح وبث مباشر مستقل\n- مع محادثة داخل الفيديو وتحسينات اتصال TURN\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني",
+    downloadUrl: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases/download/v1.6.1/Yahya-1.6.1.apk",
+    category: "tools",
+    package: "Yahya RepairLive",
+    sha256: "",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "yahya-shield",
+    name: "Yahya Shield",
+    version: "v2.0",
+    size: "7.2 MB",
+    icon: "assets/icons/shield.svg",
+    shortDesc: "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
+    fullDesc: "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.\n\nالمميزات:\n- درع حماية شامل: فحص الروابط عبر VirusTotal\n- موسوعة أعطال أوفلاين\n- دليل تفاعلي\n- وسبعة أيقونات للشاشة الرئيسية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
+    downloadUrl: "apps/YahyaShield-v2.0-system.apk",
+    category: "security",
+    package: "Yahya Shield",
+    sha256: "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "yahya-account-help",
+    name: "Yahya Account Help",
+    version: "v2.0",
+    size: "7.2 MB",
+    icon: "assets/icons/account.svg",
+    shortDesc: "دليل استعادة وحماية الحسابات: خطوات استعادة منظمة، قائمة تحقق للمصادقة الثنائية، نصائح أمان، دليل أوفلاين.",
+    fullDesc: "دليل استعادة وحماية الحسابات: خطوات استعادة منظمة، قائمة تحقق للمصادقة الثنائية، نصائح أمان، دليل أوفلاين.\n\nالمميزات:\n- دليل استعادة وحماية الحسابات: خطوات استعادة منظمة\n- قائمة تحقق للمصادقة الثنائية\n- نصائح أمان\n- دليل أوفلاين\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: 8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7",
+    downloadUrl: "apps/YahyaAccountHelp-v2.0-system.apk",
+    category: "security",
+    package: "Yahya Account Help",
+    sha256: "8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "ehya-apk-bridge",
+    name: "خزنة APK يحيى حمزة",
+    version: "v1.0",
+    size: "165 KB",
+    icon: "assets/icons/system.svg",
+    shortDesc: "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256، وجسر تبادل عبر GitHub (inbox/outbox) مع تثبيت بعد الموافقة.",
+    fullDesc: "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256، وجسر تبادل عبر GitHub (inbox/outbox) مع تثبيت بعد الموافقة.\n\nالمميزات:\n- خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256\n- وجسر تبادل عبر GitHub (inbox/outbox) مع تثبيت بعد الموافقة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 18105300c352021937f5c3d2b1609658da6d632df8e2d7f30cb788f5095e6b99",
+    downloadUrl: "apps/com.ehyahmza.apkbridge-v1.0.apk",
+    category: "tools",
+    package: "com.ehyahmza.apkbridge",
+    sha256: "18105300c352021937f5c3d2b1609658da6d632df8e2d7f30cb788f5095e6b99",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "ehya-super-calc",
+    name: "حاسبة يحيى برو",
+    version: "v1.0",
+    size: "65 KB",
+    icon: "assets/uploads/com.ehyahmza.supercalc.png",
+    shortDesc: "حاسبة شاملة بخمس واجهات: أساسية، علمية، مبرمج، مالية وحياة، ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة.",
+    fullDesc: "حاسبة شاملة بخمس واجهات: أساسية، علمية، مبرمج، مالية وحياة، ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة.\n\nالمميزات:\n- حاسبة شاملة بخمس واجهات: أساسية\n- مالية وحياة\n- ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: 79f1cf369427c01be2dcbbafb9a2d95163e3a456ea2dd98c2587991ce231683b",
+    downloadUrl: "apps/com.ehyahmza.supercalc-v1.0.apk",
+    category: "tools",
+    package: "com.ehyahmza.supercalc",
+    sha256: "79f1cf369427c01be2dcbbafb9a2d95163e3a456ea2dd98c2587991ce231683b",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "com.yahya.studio",
+    name: "استوديو يحيى",
+    version: "v1.0.66",
+    size: "1.3 MB",
+    icon: "assets/icons/system.svg",
+    shortDesc: "استوديو يحيى: محرر فيديو وصور وصوت، قوالب جاهزة، ضاغط فيديو، ثيمات خشبية وبلورية، وحفظ مباشر في المعرض.",
+    fullDesc: "استوديو يحيى: محرر فيديو وصور وصوت، قوالب جاهزة، ضاغط فيديو، ثيمات خشبية وبلورية، وحفظ مباشر في المعرض.\n\nالمميزات:\n- استوديو يحيى: محرر فيديو وصور وصوت\n- قوالب جاهزة\n- ضاغط فيديو\n- ثيمات خشبية وبلورية\n- وحفظ مباشر في المعرض\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",
+    downloadUrl: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+    category: "tools",
+    package: "com.yahya.studio",
+    sha256: "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "smart-phone-detective",
+    name: "Smart Phone Detective",
+    version: "v1.3.1",
+    size: "117 KB",
+    icon: "assets/icons/detective.svg",
+    shortDesc: "أداة تشخيص هواتف أوفلاين: USB/OTG، الحساسات، الصوت، Fastboot، وموسوعة 31 عطلًا بمخططات داخلية تفاعلية.",
+    fullDesc: "أداة تشخيص هواتف أوفلاين: USB/OTG، الحساسات، الصوت، Fastboot، وموسوعة 31 عطلًا بمخططات داخلية تفاعلية.\n\nالمميزات:\n- أداة تشخيص هواتف أوفلاين: USB/OTG\n- وموسوعة 31 عطلًا بمخططات داخلية تفاعلية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: 25$\n\nSHA-256: 346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa",
+    downloadUrl: "apps/SmartPhoneDetective-v1.3.1.apk",
+    category: "diagnostics",
+    package: "smart-phone-detective",
+    sha256: "346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa",
+    oldVersions: [
+      { ver: "v1.3.0", date: "2026-11-17", size: "109 KB", url: "apps/SmartPhoneDetective-v1.3.0.apk", sha256: "a64a74907cfba15272fc2ee32a10644e151b1aef050afdff081f98b33b423527" }
+    ]
+  },
+  {
+    id: "yahya-games-topup",
+    name: "Yahya Games Topup",
+    version: "v2.0",
+    size: "7.3 MB",
+    icon: "assets/icons/games.svg",
+    shortDesc: "تطبيق شحن الألعاب بواجهة عربية واضحة، رابط واتساب مباشر، دليل أوفلاين، خلفيات، ومضاهاة بصمة اختيارية مع سبعة لانشرات.",
+    fullDesc: "تطبيق شحن الألعاب بواجهة عربية واضحة، رابط واتساب مباشر، دليل أوفلاين، خلفيات، ومضاهاة بصمة اختيارية مع سبعة لانشرات.\n\nالمميزات:\n- تطبيق شحن الألعاب بواجهة عربية واضحة\n- رابط واتساب مباشر\n- دليل أوفلاين\n- ومضاهاة بصمة اختيارية مع سبعة لانشرات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: 3c3f600d73ffd69c006b5d5c237f72a998e4d058a0a25b575623f81e829341a2",
+    downloadUrl: "apps/YahyaGamesTopup-v2.0-system.apk",
+    category: "games",
+    package: "yahya-games-topup",
+    sha256: "3c3f600d73ffd69c006b5d5c237f72a998e4d058a0a25b575623f81e829341a2",
+    oldVersions: [
+    ]
+  },
+  {
+    id: "yahya-system-module",
+    name: "Yahya System Module",
+    version: "v2.0",
+    size: "22 MB",
+    icon: "assets/icons/system.svg",
+    shortDesc: "وحدة Magisk لتثبيت التطبيقات الثلاثة في /system/priv-app مع صلاحيات صحيحة ودليل تحديث. مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا.",
+    fullDesc: "وحدة Magisk لتثبيت التطبيقات الثلاثة في /system/priv-app مع صلاحيات صحيحة ودليل تحديث. مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا.\n\nالمميزات:\n- وحدة Magisk لتثبيت التطبيقات الثلاثة في /system/priv-app مع صلاحيات صحيحة ودليل تحديث\n- مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا\n\nالمنصة: Magisk\n\nاللغات: 3 تطبيقات\n\nالسعر: مجاني\n\nSHA-256: b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
+    downloadUrl: "apps/YahyaApps-System-v2.0-Magisk.zip",
+    category: "system",
+    package: "yahya-system-module",
+    sha256: "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
+    oldVersions: [
+    ]
+  }
+];
+window.appsData = appsData;
+const explanationsData = [
+  {
+    id: "basics",
+    title: "أساسيات ملف APK",
+    category: "الهندسة العكسية",
+    summary: "ما الذي بداخل حزمة APK وكيف تقرأ بنيتها قبل أي تعديل؟",
+    paragraphs: ["ملف APK هو أرشيف ZIP يحتوي على AndroidManifest.xml للإعلانات والصلاحيات، وclasses.dex للكود، وresources.arsc لجدول الموارد، وres وassets للملفات، وlib للمكتبات الأصلية، وMETA-INF للتوقيع."],
+    steps: ["افتح الحزمة كأرشيف ZIP.","اقرأ AndroidManifest.xml للاسم والإصدار والصلاحيات.","حدد ملفات DEX والموارد والمكتبات الأصلية.","سجّل الشهادة والإصدار قبل أي تغيير."],
+    code: [],
+    notes: ["لا تعدّل الحزمة الأصلية؛ اعمل على نسخة.","احتفظ ببصمة SHA-256 قبل التعديل."],
+    relatedApps: ["yahya-apk-editor-pro"]
+  },
+  {
+    id: "static",
+    title: "التحليل الساكن",
+    category: "الهندسة العكسية",
+    summary: "قراءة manifest والموارد والكود والنصوص والتوقيع دون تشغيل التطبيق.",
+    paragraphs: ["التحليل الساكن يعطي صورة كاملة عن الحزمة قبل تشغيلها: الاسم، الإصدار، minSdk/targetSdk، النشاطات، الخدمات، الصلاحيات، أسماء الموارد، النصوص، الروابط، ومفاتيح API."],
+    steps: ["اقرأ الـ manifest.","فك الموارد واقرأ القيم والترجمات.","فك DEX إلى Smali أو pseudo-code عبر jadx.","ابحث في النصوص والروابط ورسائل الخطأ.","افحص التوقيع وشهادته."],
+    code: [],
+    notes: ["استخدم التحليل الساكن قبل أي تعديل.","لا تعتمد على نتيجة بحث واحدة؛ اربط القيمة بكل مراجعها."],
+    relatedApps: ["yahya-apk-editor-pro"]
+  },
+  {
+    id: "dynamic",
+    title: "التحليل الديناميكي",
+    category: "الهندسة العكسية",
+    summary: "مراقبة السلوك أثناء التشغيل عبر logcat والشبكة والملفات والصلاحيات.",
+    paragraphs: ["التحليل الديناميكي يكشف ما لا يظهر في.files الثابتة: المسارات الفعلية، الاستثناءات، طلبات الشبكة، ووقت ظهور النشاطات والخدمات."],
+    steps: ["شغّل التطبيق في بيئة اختبار معزولة.","راقب logcat أثناء التفاعل.","راقب الشبكة والملفات والصلاحيات.","قارن السلوك قبل التعديل وبعده."],
+    code: ["adb logcat"],
+    notes: ["استخدم أجهزة اختبار فقط.","احصل على إذن مالك التطبيق قبل التحليل."],
+    relatedApps: ["smart-phone-detective","yahya-apk-editor-pro"]
+  },
+  {
+    id: "resources",
+    title: "تحرير الموارد والترجمة",
+    category: "الهندسة العكسية",
+    summary: "تعديل resources.arsc وXML مع الحفاظ على المراجع والـ placeholders.",
+    paragraphs: ["تعديل resources.arsc يتطلب فهم أنواع الموارد: string، array، style، color، dimension، layout، وdrawable. تغيير اسم مورد أو قيمته قد يكسر المراجع إذا لم تُحدَّث كل المواضع."],
+    steps: ["عدّل سلاسل النصوص مع الحفاظ على التنسيق والـ placeholders.","اعرض كل المصفوفات المرتبطة بالمفتاح.","أضف لغة عبر قاموس خارجي دون إعادة بناء المشروع.","اضبط اتجاه RTL/LTR لكل لغة."],
+    code: [],
+    notes: ["غيّر الكلمات فقط ولا تغيّر تنسيق السلسلة.","تحقق من كل ملفات XML المرتبطة بالمورد."],
+    relatedApps: ["yahya-apk-editor-pro"]
+  },
+  {
+    id: "smali",
+    title: "تحرير Dex وSmali",
+    category: "الهندسة العكسية",
+    summary: "تعديل تعليمات Smali عند غياب الكود المصدري ثم إعادة البناء والتوقيع.",
+    paragraphs: ["عند غياب الكود المصدري يمكن تعديل تعليمات Smali مباشرة: تغيير شرط، تعديل قيمة ثابتة، تعطيل فحص، أو استبدال دالة. أي خطأ في السجلات أو الأنواع يمنع التثبيت أو يسبب إغلاقاً صامتاً."],
+    steps: ["اقرأ السجلات والأساليب والحقول والأنواع.","تتبع مرجع الدالة من الشاشة إلى الكود.","عدّل تعليمات if وconst وinvoke بحذر.","أعد البناء وتحقق من صحة DEX قبل التوقيع."],
+    code: [],
+    notes: ["عدّل أصغر جزء ممكن.","لا تجرّد الأساليب أو الأنواع دون فهمها."],
+    relatedApps: ["yahya-apk-editor-pro"]
+  },
+  {
+    id: "rebuild",
+    title: "إعادة البناء والتوقيع",
+    category: "الهندسة العكسية",
+    summary: "محاذاة APK واختيار V1/V2/V3 ثم التحقق من الشهادة.",
+    paragraphs: ["بعد التعديل تُعاد حزمة APK مع محاذاة resources.arsc وملفات .so، ثم تُوقّع. التوقيع V1 يغطي ملفات ZIP، وV2 يغطي الحزمة كاملة، وV3 يدعم rotating keys."],
+    steps: ["محاذاة resources.arsc على 4 بايتات.","محاذاة ملفات .so على 4096 بايت.","توقيع V1/V2/V3 حسب minSdk.","التحقق من الشهادة قبل رفع الحزمة أو تثبيتها."],
+    code: [],
+    notes: ["إزالة التوقيع القديم بطريقة خاطئة تنتج حزمة غير قابلة للتركيب.","تحقق من الحزمة بعد التوقيع وليس قبلُه فقط."],
+    relatedApps: ["yahya-apk-editor-pro"]
+  },
+  {
+    id: "workflow",
+    title: "خريطة عمل كاملة",
+    category: "الهندسة العكسية",
+    summary: "من فحص الحزمة الأصلية حتى تثبيت النسخة المعدّلة.",
+    paragraphs: ["سلسلة عمل قصيرة تمنع أكثر الأخطاء شيوعاً أثناء تعديل APK."],
+    steps: ["افحص الحزمة الأصلية وسجّل الاسم والإصدار والشهادة.","افك الموارد واقرأ الـ manifest.","حدد الهدف: نص، لون، حجم، شرط، أو دالة.","ابحث عميقاً عن المرجع في Arsc وXML وDex.","عدّل أصغر جزء ممكن.","أعد البناء مع المحاذاة الصحيحة.","وقّع بالشهادة الصحيحة.","تحقق من الحزمة ثم امسح الإصدار القديم وثبّت الجديد."],
+    code: [],
+    notes: ["لا تتخطَّ خطوة التحقق.","امسح الإصدار القديم عند اختلاف الشهادة."],
+    relatedApps: ["yahya-apk-editor-pro"]
+  },
+  {
+    id: "tools",
+    title: "أدوات منافس MT Manager",
+    category: "الهندسة العكسية",
+    summary: "مستكشف ملفات ومحرر Arsc وDex/Smali وبحث عميق وتوقيع سريع.",
+    paragraphs: ["منافس MT Manager يجمع مستكشف ملفات، محرر Arsc، محرر Dex/Smali، بحثاً عميقاً عن النصوص والموارد، توقيعاً سريعاً، وترجمة متعددة اللغات. صُمم ليكون منافساً عملياً لـ MT Manager بواجهة عربية كاملة."],
+    steps: ["افتح الحزمة داخل التطبيق.","ابحث عميقاً عن النص أو المورد.","عدّل القيمة من المحرر المناسب.","وقّع الحزمة وصدّرها."],
+    code: [],
+    notes: ["التطبيق في طور التطوير.","استخدم النسخة الحديثة لتفادي أخطاء الإصدارات القديمة."],
+    relatedApps: ["yahya-apk-editor-pro"]
+  },
+  {
+    id: "ethics",
+    title: "الحدود القانونية والأخلاقية",
+    category: "الهندسة العكسية",
+    summary: "متى يُسمح بتحليل APK ومتى يجب التوقف؟",
+    paragraphs: ["استخدم هذه الشروحات فقط على تطبيقات تملكها أو حصلت على إذن صريح لتحليلها. لا تستخدمها لتجاوز الحماية، أو سرعة البيانات، أو توزيع نسخ معدّلة تنتهك حقوق أصحابها."],
+    steps: ["تأكد أنك تملك التطبيق أو لديك إذن صريح.","لا تجاوز الحماية أو أنظمة الدفع.","لا توزّع نسخة معدّلة خارج نطاق الإذن."],
+    code: [],
+    notes: ["الاستخدام الشخصي المصرّح به فقط.","احترم شروط أصحاب التطبيقات."],
+    relatedApps: []
+  },
+  {
+    id: "faq",
+    title: "أسئلة شائعة في الهندسة العكسية",
+    category: "الهندسة العكسية",
+    summary: "لماذا لا يثبّت APK؟ ولماذا تظهر نصوص غريبة؟ وكيف أجد كل المصفوفات؟",
+    paragraphs: ["لماذا لا يثبّت APK بعد التوقيع؟ غالباً بسبب توقيع قديم غير مزال، أو محاذاة خاطئة، أو حزمة تالفة أثناء إعادة الضغط.","لماذا تظهر نصوص غريبة بعد التعديل؟ لأن تنسيق السلسلة أو الـ placeholders تغير. انسخ التنسيق الأصلي وعدّل الكلمات فقط.","كيف أجد كل المصفوفات المرتبطة بمفتاح؟ استخدم البحث العميق في منافس MT Manager؛ يعرض كل إدخالات ResourceEntry المطابقة ويفتح كل ملفات XML المرتبطة."],
+    steps: ["تحقق من الشهادة ومن صحة الحزمة قبل التثبيت.","انسخ تنسيق السلسلة الأصلي قبل الترجمة.","استخدم البحث العميق بدل بحث نصي بسيط."],
+    code: [],
+    notes: ["أخطاء التثبيت أكثرها من التوقيع أو المحاذاة.","أخطاء النصوص أكثرها من تغيير الـ placeholders."],
+    relatedApps: ["yahya-apk-editor-pro"]
+  },
+  {
+    id: "before-install",
+    title: "قبل تثبيت APK",
+    category: "نصائح تقنية",
+    summary: "فحص بصمة SHA-256 وتفعيل مصدر التثبيت والتأكد من موثوقية الملف.",
+    paragraphs: ["تحقق من بصمة SHA-256، وفعّل التثبيت من المصدر عند الحاجة، وتأكد أن التطبيق من مصدر موثوق."],
+    steps: ["نزّل الملف من مصدره الرسمي.","قارن بصمة SHA-256 مع apps/SHA256SUMS.txt.","فعّل التثبيت من المصدر للمصدر الذي تثق به فقط.","راجع الصلاحيات قبل الضغط على تثبيت."],
+    code: ["sha256sum file.apk"],
+    notes: ["لا تثبّت ملفاً مختلف البصمة.","احتفظ بالنسخة القديمة قبل التحديث إن كانت مهمة."],
+    relatedApps: []
+  },
+  {
+    id: "after-update",
+    title: "بعد رفع التطبيق",
+    category: "نصائح تقنية",
+    summary: "ماذا تفعل إذا لم يظهر التحديث فوراً على GitHub Pages؟",
+    paragraphs: ["قد يحتاج GitHub Pages دقائق للنشر. امسح الكاش من صفحة الإعدادات إذا لم يظهر التحديث."],
+    steps: ["انتظر دقائق قليلة بعد الدفع.","افتح الرابط بقيمة استعلام جديدة مثل ?verify=commit.","امسح الكاش من settings.html.","أعد فتح صفحة التحميل."],
+    code: [],
+    notes: ["الملف قد يكون تحدّث على GitHub قبل Pages.","استخدم رقم الإصدار للتأكد من النسخة الحالية."],
+    relatedApps: []
+  },
+  {
+    id: "sha256-check",
+    title: "تحقق SHA-256",
+    category: "أكواد مفيدة",
+    summary: "أمر Linux وPowerShell لحساب بصمة الملف ومقارنتها بالمنشورة.",
+    paragraphs: ["بصمة SHA-256 تؤكد أن الملف لم يتغير بعد النشر."],
+    steps: ["شغّل الأمر المناسب لنظامك.","قارن الناتج مع apps/SHA256SUMS.txt.","لا تثبّت إن اختلفت البصمة."],
+    code: ["sha256sum file.apk","Get-FileHash .\\file.apk -Algorithm SHA256"],
+    notes: ["استخدم نفس اسم الملف المنشور.","الاختلاف يعيد التنزيل من المصدر الرسمي."],
+    relatedApps: []
+  },
+  {
+    id: "adb-install",
+    title: "ADB تثبيت",
+    category: "أكواد مفيدة",
+    summary: "تثبيت APK عبر adb والتحقق من الأجهزة المتصلة.",
+    paragraphs: ["adb install -r يعيد تثبيت الحزمة مع الحفاظ على البيانات إن أمكن."],
+    steps: ["وصّل الجهاز وفعّل USB debugging.","تحقق من adb devices.","شغّل adb install -r file.apk.","راجع نتيجة التثبيت على الجهاز."],
+    code: ["adb devices","adb install -r file.apk"],
+    notes: ["اختلاف الشهادة يمنع -r ويتطلب إزالة الإصدار القديم.","استخدم جهاز اختبار عند تجربة نسخة معدّلة."],
+    relatedApps: []
+  },
+  {
+    id: "tech-icons",
+    title: "دليل أيقونات التشخيص",
+    category: "نصائح تقنية",
+    summary: "ماذا تعني أيقونات الشحن وUSB والشاشة والأمان؟",
+    paragraphs: ["شحن: حالة البطارية ومصدر الطاقة. USB: وضع الاتصال وOTG وFastboot. شاشة: السطوع واللمس والدقة. أمان: الصلاحيات والتوقيع ومصدر التطبيق."],
+    steps: ["افتح أداة التشخيص المناسبة.","طابق الأيقونة مع القسم المذكور.","اقرأ النتيجة قبل تغيير أي إعداد."],
+    code: [],
+    notes: ["لا تغيّر إعدادات النظام من شاشة غير مفهومة.","استعد الإعداد الأصلي بعد الاختبار."],
+    relatedApps: ["smart-phone-detective"]
+  }
+];
+window.explanationsData = explanationsData;
+const galleryData = [
+  { src: "https://picsum.photos/seed/yahya-gallery-1/640/480", title: "معرض الصور 1" },
+  { src: "https://picsum.photos/seed/yahya-gallery-2/640/480", title: "معرض الصور 2" },
+  { src: "https://picsum.photos/seed/yahya-gallery-3/640/480", title: "معرض الصور 3" },
+  { src: "https://picsum.photos/seed/yahya-gallery-4/640/480", title: "معرض الصور 4" },
+  { src: "https://picsum.photos/seed/yahya-gallery-5/640/480", title: "معرض الصور 5" },
+  { src: "https://picsum.photos/seed/yahya-gallery-6/640/480", title: "معرض الصور 6" },
+  { src: "https://picsum.photos/seed/yahya-gallery-7/640/480", title: "معرض الصور 7" },
+  { src: "https://picsum.photos/seed/yahya-gallery-8/640/480", title: "معرض الصور 8" },
+  { src: "https://picsum.photos/seed/yahya-gallery-9/640/480", title: "معرض الصور 9" },
+  { src: "https://picsum.photos/seed/yahya-gallery-10/640/480", title: "معرض الصور 10" },
+  { src: "https://picsum.photos/seed/yahya-gallery-11/640/480", title: "معرض الصور 11" },
+  { src: "https://picsum.photos/seed/yahya-gallery-12/640/480", title: "معرض الصور 12" },
+  { src: "https://picsum.photos/seed/yahya-gallery-13/640/480", title: "معرض الصور 13" },
+  { src: "https://picsum.photos/seed/yahya-gallery-14/640/480", title: "معرض الصور 14" },
+  { src: "https://picsum.photos/seed/yahya-gallery-15/640/480", title: "معرض الصور 15" },
+  { src: "https://picsum.photos/seed/yahya-gallery-16/640/480", title: "معرض الصور 16" },
+  { src: "https://picsum.photos/seed/yahya-gallery-17/640/480", title: "معرض الصور 17" },
+  { src: "https://picsum.photos/seed/yahya-gallery-18/640/480", title: "معرض الصور 18" },
+  { src: "https://picsum.photos/seed/yahya-gallery-19/640/480", title: "معرض الصور 19" },
+  { src: "https://picsum.photos/seed/yahya-gallery-20/640/480", title: "معرض الصور 20" },
+  { src: "https://picsum.photos/seed/yahya-gallery-21/640/480", title: "معرض الصور 21" },
+  { src: "https://picsum.photos/seed/yahya-gallery-22/640/480", title: "معرض الصور 22" },
+  { src: "https://picsum.photos/seed/yahya-gallery-23/640/480", title: "معرض الصور 23" },
+  { src: "https://picsum.photos/seed/yahya-gallery-24/640/480", title: "معرض الصور 24" },
+  { src: "https://picsum.photos/seed/yahya-gallery-25/640/480", title: "معرض الصور 25" },
+  { src: "https://picsum.photos/seed/yahya-gallery-26/640/480", title: "معرض الصور 26" },
+  { src: "https://picsum.photos/seed/yahya-gallery-27/640/480", title: "معرض الصور 27" },
+  { src: "https://picsum.photos/seed/yahya-gallery-28/640/480", title: "معرض الصور 28" },
+  { src: "https://picsum.photos/seed/yahya-gallery-29/640/480", title: "معرض الصور 29" },
+  { src: "https://picsum.photos/seed/yahya-gallery-30/640/480", title: "معرض الصور 30" },
+  { src: "https://picsum.photos/seed/yahya-gallery-31/640/480", title: "معرض الصور 31" },
+  { src: "https://picsum.photos/seed/yahya-gallery-32/640/480", title: "معرض الصور 32" },
+  { src: "https://picsum.photos/seed/yahya-gallery-33/640/480", title: "معرض الصور 33" },
+  { src: "https://picsum.photos/seed/yahya-gallery-34/640/480", title: "معرض الصور 34" },
+  { src: "https://picsum.photos/seed/yahya-gallery-35/640/480", title: "معرض الصور 35" },
+  { src: "https://picsum.photos/seed/yahya-gallery-36/640/480", title: "معرض الصور 36" },
+  { src: "https://picsum.photos/seed/yahya-gallery-37/640/480", title: "معرض الصور 37" },
+  { src: "https://picsum.photos/seed/yahya-gallery-38/640/480", title: "معرض الصور 38" },
+  { src: "https://picsum.photos/seed/yahya-gallery-39/640/480", title: "معرض الصور 39" },
+  { src: "https://picsum.photos/seed/yahya-gallery-40/640/480", title: "معرض الصور 40" },
+  { src: "https://picsum.photos/seed/yahya-gallery-41/640/480", title: "معرض الصور 41" },
+  { src: "https://picsum.photos/seed/yahya-gallery-42/640/480", title: "معرض الصور 42" },
+  { src: "https://picsum.photos/seed/yahya-gallery-43/640/480", title: "معرض الصور 43" },
+  { src: "https://picsum.photos/seed/yahya-gallery-44/640/480", title: "معرض الصور 44" },
+  { src: "https://picsum.photos/seed/yahya-gallery-45/640/480", title: "معرض الصور 45" },
+  { src: "https://picsum.photos/seed/yahya-gallery-46/640/480", title: "معرض الصور 46" },
+  { src: "https://picsum.photos/seed/yahya-gallery-47/640/480", title: "معرض الصور 47" },
+  { src: "https://picsum.photos/seed/yahya-gallery-48/640/480", title: "معرض الصور 48" },
+  { src: "https://picsum.photos/seed/yahya-gallery-49/640/480", title: "معرض الصور 49" },
+  { src: "https://picsum.photos/seed/yahya-gallery-50/640/480", title: "معرض الصور 50" },
+  { src: "https://picsum.photos/seed/yahya-gallery-51/640/480", title: "معرض الصور 51" },
+  { src: "https://picsum.photos/seed/yahya-gallery-52/640/480", title: "معرض الصور 52" },
+  { src: "https://picsum.photos/seed/yahya-gallery-53/640/480", title: "معرض الصور 53" },
+  { src: "https://picsum.photos/seed/yahya-gallery-54/640/480", title: "معرض الصور 54" },
+  { src: "https://picsum.photos/seed/yahya-gallery-55/640/480", title: "معرض الصور 55" },
+  { src: "https://picsum.photos/seed/yahya-gallery-56/640/480", title: "معرض الصور 56" },
+  { src: "https://picsum.photos/seed/yahya-gallery-57/640/480", title: "معرض الصور 57" },
+  { src: "https://picsum.photos/seed/yahya-gallery-58/640/480", title: "معرض الصور 58" },
+  { src: "https://picsum.photos/seed/yahya-gallery-59/640/480", title: "معرض الصور 59" },
+  { src: "https://picsum.photos/seed/yahya-gallery-60/640/480", title: "معرض الصور 60" },
+  { src: "https://picsum.photos/seed/yahya-gallery-61/640/480", title: "معرض الصور 61" },
+  { src: "https://picsum.photos/seed/yahya-gallery-62/640/480", title: "معرض الصور 62" },
+  { src: "https://picsum.photos/seed/yahya-gallery-63/640/480", title: "معرض الصور 63" },
+  { src: "https://picsum.photos/seed/yahya-gallery-64/640/480", title: "معرض الصور 64" },
+  { src: "https://picsum.photos/seed/yahya-gallery-65/640/480", title: "معرض الصور 65" },
+  { src: "https://picsum.photos/seed/yahya-gallery-66/640/480", title: "معرض الصور 66" },
+  { src: "https://picsum.photos/seed/yahya-gallery-67/640/480", title: "معرض الصور 67" },
+  { src: "https://picsum.photos/seed/yahya-gallery-68/640/480", title: "معرض الصور 68" },
+  { src: "https://picsum.photos/seed/yahya-gallery-69/640/480", title: "معرض الصور 69" },
+  { src: "https://picsum.photos/seed/yahya-gallery-70/640/480", title: "معرض الصور 70" },
+  { src: "https://picsum.photos/seed/yahya-gallery-71/640/480", title: "معرض الصور 71" },
+  { src: "https://picsum.photos/seed/yahya-gallery-72/640/480", title: "معرض الصور 72" },
+  { src: "https://picsum.photos/seed/yahya-gallery-73/640/480", title: "معرض الصور 73" },
+  { src: "https://picsum.photos/seed/yahya-gallery-74/640/480", title: "معرض الصور 74" },
+  { src: "https://picsum.photos/seed/yahya-gallery-75/640/480", title: "معرض الصور 75" },
+  { src: "https://picsum.photos/seed/yahya-gallery-76/640/480", title: "معرض الصور 76" },
+  { src: "https://picsum.photos/seed/yahya-gallery-77/640/480", title: "معرض الصور 77" },
+  { src: "https://picsum.photos/seed/yahya-gallery-78/640/480", title: "معرض الصور 78" },
+  { src: "https://picsum.photos/seed/yahya-gallery-79/640/480", title: "معرض الصور 79" },
+  { src: "https://picsum.photos/seed/yahya-gallery-80/640/480", title: "معرض الصور 80" },
+  { src: "https://picsum.photos/seed/yahya-gallery-81/640/480", title: "معرض الصور 81" },
+  { src: "https://picsum.photos/seed/yahya-gallery-82/640/480", title: "معرض الصور 82" },
+  { src: "https://picsum.photos/seed/yahya-gallery-83/640/480", title: "معرض الصور 83" },
+  { src: "https://picsum.photos/seed/yahya-gallery-84/640/480", title: "معرض الصور 84" },
+  { src: "https://picsum.photos/seed/yahya-gallery-85/640/480", title: "معرض الصور 85" },
+  { src: "https://picsum.photos/seed/yahya-gallery-86/640/480", title: "معرض الصور 86" },
+  { src: "https://picsum.photos/seed/yahya-gallery-87/640/480", title: "معرض الصور 87" },
+  { src: "https://picsum.photos/seed/yahya-gallery-88/640/480", title: "معرض الصور 88" },
+  { src: "https://picsum.photos/seed/yahya-gallery-89/640/480", title: "معرض الصور 89" },
+  { src: "https://picsum.photos/seed/yahya-gallery-90/640/480", title: "معرض الصور 90" },
+  { src: "https://picsum.photos/seed/yahya-gallery-91/640/480", title: "معرض الصور 91" },
+  { src: "https://picsum.photos/seed/yahya-gallery-92/640/480", title: "معرض الصور 92" },
+  { src: "https://picsum.photos/seed/yahya-gallery-93/640/480", title: "معرض الصور 93" },
+  { src: "https://picsum.photos/seed/yahya-gallery-94/640/480", title: "معرض الصور 94" },
+  { src: "https://picsum.photos/seed/yahya-gallery-95/640/480", title: "معرض الصور 95" },
+  { src: "https://picsum.photos/seed/yahya-gallery-96/640/480", title: "معرض الصور 96" },
+  { src: "https://picsum.photos/seed/yahya-gallery-97/640/480", title: "معرض الصور 97" },
+  { src: "https://picsum.photos/seed/yahya-gallery-98/640/480", title: "معرض الصور 98" },
+  { src: "https://picsum.photos/seed/yahya-gallery-99/640/480", title: "معرض الصور 99" },
+  { src: "https://picsum.photos/seed/yahya-gallery-100/640/480", title: "معرض الصور 100" }
+];
+window.galleryData = galleryData;
+function htmlEscape(value) {
+  return String(value == null ? "" : value)
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;")
+    .replace(/'/g, "&#39;");
+}
+
+function nl2br(value) {
+  return htmlEscape(value).replace(/\n/g, "<br>");
+}
+
+function toggleMenu(id) {
+  var target = document.getElementById(id);
+  if (!target) return;
+  var isOpen = target.classList.contains("active");
+  closeMenus();
+  if (!isOpen) target.classList.add("active");
+}
+
+function closeMenus() {
+  var menus = document.querySelectorAll(".floating-vertical-menu");
+  for (var i = 0; i < menus.length; i += 1) menus[i].classList.remove("active");
+}
+
+document.addEventListener("click", function (event) {
+  if (!event.target || !event.target.closest) return;
+  if (event.target.closest(".floating-vertical-menu") || event.target.closest(".menu-btn")) return;
+  closeMenus();
+});
+
+document.addEventListener("keydown", function (event) {
+  if (event.key === "Escape" || event.key === "Esc") {
+    closeMenus();
+    closeAppDetails();
+  }
+});
+
+function changeBrightness(delta) {
+  var down = document.querySelector("#legacyHeaderActions [data-brightness-down]");
+  var up = document.querySelector("#legacyHeaderActions [data-brightness-up]");
+  if (delta < 0 && down && !down.disabled) down.click();
+  if (delta > 0 && up && !up.disabled) up.click();
+  var val = document.getElementById("brightness-val");
+  var currentLabel = document.querySelector("#legacyHeaderActions [data-brightness-level]");
+  if (val && currentLabel) val.textContent = currentLabel.textContent;
+}
+
+function installPWA() {
+  var button = document.getElementById("pwaInstall");
+  if (button) {
+    button.hidden = false;
+    button.click();
+    button.hidden = true;
+    return;
+  }
+  var modal = document.getElementById("installModal");
+  if (modal) {
+    modal.hidden = false;
+    return;
+  }
+  window.location.href = "manifest.webmanifest";
+}
+
+function openAccount() {
+  var button = document.querySelector("[data-account-button]");
+  if (button) {
+    button.click();
+    return;
+  }
+  window.location.href = "settings.html";
+}
+
+function renderApps() {
+  var grid = document.getElementById("apps-grid");
+  if (!grid || typeof appsData === "undefined") return;
+  grid.setAttribute("data-custom-render", "true");
+  grid.innerHTML = appsData.map(function (app) {
+    var category = app.category || "tools";
+    var meta = (app.version ? app.version + " • " : "") + (app.size || "");
+    var icon = app.icon || "assets/logo.svg";
+    var key = app.package || app.id;
+    return '<div class="app-card" data-category="' + htmlEscape(category) + '" data-app-id="' + htmlEscape(app.id) + '" data-package="' + htmlEscape(key) + '" data-share-key="' + htmlEscape(key) + '">' +
+      '<div><img src="' + htmlEscape(icon) + '" alt="' + htmlEscape(app.name) + '">' +
+      '<h3>' + htmlEscape(app.name) + '</h3>' +
+      '<div class="app-meta">' + htmlEscape(meta) + '</div>' +
+      '<p class="app-desc">' + htmlEscape(app.shortDesc || "") + '</p></div>' +
+      '<div><a href="' + htmlEscape(app.downloadUrl || "#") + '" class="btn-download">تحميل APK</a>' +
+      '<button type="button" class="btn-versions" onclick="openAppDetails(\'' + htmlEscape(app.id) + '\')">النسخ الأقدم والتفاصيل</button></div></div>';
+  }).join("");
+}
+
+function renderExtras() {
+  var tutorials = document.getElementById("tutorials-grid");
+  if (tutorials && typeof explanationsData !== "undefined") {
+    tutorials.innerHTML = explanationsData.map(function (item) {
+      return '<a class="content-card" href="explanation.html?explanation=' + encodeURIComponent(item.id) + '">' +
+        '<strong>' + htmlEscape(item.title) + '</strong>' +
+        '<span>' + htmlEscape(item.summary) + '</span>' +
+        '<small>' + htmlEscape(item.category) + '</small></a>';
+    }).join("");
+  }
+  var reverse = document.getElementById("reverse-grid");
+  if (reverse && typeof explanationsData !== "undefined") {
+    var reverseItems = explanationsData.filter(function (item) { return item.category === "الهندسة العكسية"; });
+    reverse.innerHTML = reverseItems.map(function (item) {
+      return '<a class="content-card" href="explanation.html?explanation=' + encodeURIComponent(item.id) + '">' +
+        '<strong>' + htmlEscape(item.title) + '</strong>' +
+        '<span>' + htmlEscape(item.summary) + '</span>' +
+        '<small>شرح عملي</small></a>';
+    }).join("");
+  }
+  var gallery = document.getElementById("gallery-grid");
+  if (gallery && typeof galleryData !== "undefined") {
+    var preview = galleryData.slice(0, 12);
+    gallery.innerHTML = preview.map(function (image) {
+      return '<figure class="gallery-data-item"><img src="' + htmlEscape(image.src) + '" alt="' + htmlEscape(image.title) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>' + htmlEscape(image.title) + '</figcaption></figure>';
+    }).join("") + '<p class="gallery-more"><a class="text-link" href="gallery.html">عرض كل الصور في المعرض</a></p>';
+  }
+}
+
+function openAppDetails(id) {
+  var app = null;
+  for (var i = 0; i < appsData.length; i += 1) {
+    if (appsData[i].id === id) { app = appsData[i]; break; }
+  }
+  if (!app) return;
+  var modal = document.getElementById("appDetailsModal");
+  var content = document.getElementById("appDetailsContent");
+  if (!modal || !content) return;
+  var rows = "";
+  if (app.oldVersions && app.oldVersions.length) {
+    rows = '<table class="versions-table"><thead><tr><th>الإصدار</th><th>التاريخ</th><th>الحجم</th><th>BCAQ</th></tr></thead><tbody>' +
+      app.oldVersions.map(function (version) {
+        return '<tr><td>' + htmlEscape(version.ver) + '</td><td>' + htmlEscape(version.date || "غير مسجل") + '</td><td>' + htmlEscape(version.size || "—") + '</td><td><a href="' + htmlEscape(version.url || "#") + '" target="_blank" rel="noopener">تحميل</a>' + (version.sha256 ? '<small dir="ltr">' + htmlEscape(version.sha256) + '</small>' : "") + '</td></tr>';
+      }).join("") + '</tbody></table>';
+  } else {
+    rows = '<p class="muted">لا توجد نسخ أقدم مسجلة لهذا التطبيق.</p>';
+  }
+  content.innerHTML = '<div class="details-head"><img src="' + htmlEscape(app.icon || "assets/logo.svg") + '" alt="' + htmlEscape(app.name) + '"><div><h2>' + htmlEscape(app.name) + '</h2><p>' + htmlEscape(app.version + " • " + app.size) + '</p></div></div>' +
+    '<p class="details-full">' + nl2br(app.fullDesc || app.shortDesc || "") + '</p>' +
+    '<a class="btn-download" href="' + htmlEscape(app.downloadUrl || "#") + '" target="_blank" rel="noopener">تحميل الإصدار الحالي</a>' +
+    (app.sha256 ? '<p class="details-sha" dir="ltr">SHA-256: ' + htmlEscape(app.sha256) + '</p>' : "") +
+    '<h3>النسخ الأقدم</h3>' + rows;
+  modal.hidden = false;
+  document.body.classList.add("modal-open");
+}
+
+function closeAppDetails() {
+  var modal = document.getElementById("appDetailsModal");
+  if (!modal) return;
+  modal.hidden = true;
+  document.body.classList.remove("modal-open");
+}
+
+renderApps();
+renderExtras();

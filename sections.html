@@ -56,98 +56,45 @@
   }
   </script>
   <script src="assets/site-time.js?v=20261130-060000" defer></script>
-<link rel="stylesheet" href="assets/site-polish.css?v=20261130-allgrids">
+<link rel="stylesheet" href="assets/site-polish.css?v=20261130-fast">
   <script defer src="assets/site-polish.js?v=20261130-030000"></script>
   </head>
 <body>
   <div class="page-glow" aria-hidden="true"></div>
-  <header class="site-header" id="header">
-    <div class="top-menu-group right">
-      <button class="top-menu-btn" type="button" id="siteMenuBtn" aria-expanded="false" aria-controls="siteMenuPanel">
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-        <span class="btn-label" data-i18n="menu.main">القائمة</span>
-      </button>
-      <div class="top-panel panel-right" id="siteMenuPanel" hidden>
-        <div class="panel-section">
-          <h3 data-i18n="menu.sections">الأقسام - صفحات مستقلة</h3>
-          <div class="panel-cards">
-            <a class="panel-card" href="index.html"><strong>الرئيسية</strong><span>يحيى لتصميم تطبيقات أندرويد</span></a>
-            <a class="panel-card" href="apps.html"><strong>التطبيقات</strong><span>مكتبة تحميل APK</span></a>
-            <a class="panel-card" href="reverse-engineering.html"><strong>الهندسة العكسية</strong><span>شروحات وأدوات تفكيك وتحليل</span></a>
-            <a class="panel-card" href="go/mt-manager-competitor/"><strong>منافس MT Manager</strong><span>منافس MT Manager — في طور التطوير</span></a>
-            <a class="panel-card" href="search.html"><strong>بحث</strong><span>بحث ويب داخل الموقع</span></a>
-            <a class="panel-card" href="gallery.html"><strong>المعرض</strong><span>مكتبة صور مصنّفة</span></a>
-            <a class="panel-card" href="stats.html"><strong>الأرقام</strong><span>إحصائيات الموقع</span></a>
-            <a class="panel-card" href="clock.html"><strong>الساعة</strong><span>ساعة سوريا</span></a>
-            <a class="panel-card" href="services.html"><strong>الخدمات</strong><span>تطوير وأدوات</span></a>
-            <a class="panel-card" href="live.html"><strong>البث</strong><span>آخر الفيديوهات</span></a>
-            <a class="panel-card" href="about.html"><strong>عنّي</strong><span>نبذة يحيى الحمزة</span></a>
-            <a class="panel-card" href="contact.html"><strong>تواصل</strong><span>تواصل ودعم</span></a>
-            <a class="panel-card" href="reactions.html"><strong>التعليقات والإعجابات</strong><span>تفاعل مجتمعي</span></a>
-            <a class="panel-card" href="support.html"><strong>الدعم</strong><span>ادعم التطوير</span></a>
-          </div>
-        </div>
-        <div class="panel-section">
-          <h3 data-i18n="menu.quick">روابط سريعة</h3>
-          <div class="panel-cards">
-            <a class="panel-card" href="download.html"><strong data-i18n="card.download">صفحة التحميل</strong><span>APK / SHA-256</span></a>
-            <a class="panel-card" href="settings.html"><strong data-i18n="card.settings">إعدادات الموقع</strong><span data-i18n="settings.cache">مسح الكاش وتحديث الموقع</span></a>
-            <a class="panel-card" href="admin.html"><strong data-i18n="card.admin">لوحة المالك</strong><span data-i18n="nav.admin">لوحة المالك</span></a>
-          </div>
-        </div>
-      </div>
-    </div>
-
-     <a class="brand" href="index.html" aria-label="يحيى لتصميم تطبيقات أندرويد">
-      <img src="assets/logo.svg" alt="" width="42" height="42">
-      <span class="brand-text">
-        <strong>يحيى لتصميم تطبيقات أندرويد</strong>
-        <small>شروحات للهندسة العكسية</small>
-      </span>
+  <header class="site-header shell-header" id="header">
+    <button class="top-menu-btn shell-menu-btn menu-left" type="button" id="siteSettingsBtn" aria-expanded="false" aria-controls="siteSettingsPanel" aria-label="الإعدادات والأدوات">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <a class="shell-brand" href="index.html" aria-label="يحيى لتصميم تطبيقات أندرويد">
+      <img src="assets/logo.svg" alt="" width="34" height="34">
+      <strong>يحيى لتصميم تطبيقات أندرويد</strong>
     </a>
+    <button class="top-menu-btn shell-menu-btn menu-right" type="button" id="siteMenuBtn" aria-expanded="false" aria-controls="siteMenuPanel" aria-label="محتويات الموقع">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </header>
 
-    <nav class="nav" aria-label="التنقل" data-i18n-aria="nav.navigation">
-      <a href="apps.html">التطبيقات</a><a href="explanation.html">الشروحات</a>
-      <a href="reverse-engineering.html">الهندسة العكسية</a>
-      <a href="gallery.html">المعرض</a>
-      <a href="search.html">البحث</a>
-      <a href="reactions.html">التعليقات</a>
-      <a href="stats.html">الأرقام</a>
-      <a href="services.html">الخدمات</a>
-      <a href="live.html">البث</a>
-      <a href="about.html">عنّي</a>
-      <a href="contact.html">تواصل</a>
-      <a href="go/mt-manager-competitor/">منافس MT Manager</a>
-    </nav>
+  <div class="top-panel shell-dropdown content-dropdown" id="siteMenuPanel" hidden>
+    <div class="dropdown-title">محتويات الموقع</div>
+    <a class="dropdown-item" href="index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"/></svg><span>الرئيسية</span></a>
+    <a class="dropdown-item" href="apps.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h6v6H4Zm10 0h6v6h-6ZM4 14h6v6H4Zm10 0h6v6h-6Z"/></svg><span>التطبيقات</span></a>
+    <a class="dropdown-item" href="explanation.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4Zm3 4h10M7 13h10M7 17h6"/></svg><span>الشروحات</span></a>
+    <a class="dropdown-item" href="reverse-engineering.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4a8 8 0 1 1-7.5 5M12 4v5H7"/></svg><span>الهندسة العكسية</span></a>
+    <a class="dropdown-item" href="gallery.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4Zm2 12 4-5 3 3 3-4 4 6"/></svg><span>المعرض</span></a>
+    <a class="dropdown-item" href="contact.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4Zm2-2h12v2H6Zm2 6h8M6 16h8"/></svg><span>تواصل معي</span></a>
+  </div>
 
-    <div class="header-actions">
-      <div class="top-menu-group left">
-        <button class="top-menu-btn" type="button" id="siteSettingsBtn" aria-expanded="false" aria-controls="siteSettingsPanel">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1 1 0 0 0 .2 1.1l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1 1 0 0 0-1.1-.2 1 1 0 0 0-.6.9V20a2 2 0 1 1-4 0v-.1a1 1 0 0 0-.7-.9 1 1 0 0 0-1.1.2l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1 1 0 0 0 .2-1.1 1 1 0 0 0-.9-.6H4a2 2 0 1 1 0-4h.1a1 1 0 0 0 .9-.7 1 1 0 0 0-.2-1.1l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1 1 0 0 0 1.1.2h.1a1 1 0 0 0 .6-.9V4a2 2 0 1 1 4 0v.1a1 1 0 0 0 .6.9 1 1 0 0 0 1.1-.2l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1 1 0 0 0-.2 1.1v.1a1 1 0 0 0 .9.6H20a2 2 0 1 1 0 4h-.1a1 1 0 0 0-.9.6z"/></svg>
-          <span class="btn-label" data-i18n="menu.settings">الإعدادات واللغات</span>
-        </button>
-        <div class="top-panel panel-left" id="siteSettingsPanel" hidden>
-          <div class="panel-section">
-            <h3 data-i18n="menu.language">اللغة</h3>
-            <div class="lang-grid" data-lang-options></div>
-          </div>
-          <div class="panel-section">
-            <h3 data-i18n="menu.settings">الإعدادات</h3>
-            <div class="panel-cards">
-              <a class="panel-card" href="settings.html"><strong data-i18n="settings.title">إعدادات الموقع</strong><span data-i18n="settings.cache">مسح الكاش وتحديث الموقع</span></a>
-              <a class="panel-card" href="admin.html"><strong data-i18n="nav.admin">لوحة المالك</strong><span>GitHub Token ورفع</span></a>
-            </div>
-          </div>
-        </div>
-      </div>
+  <div class="top-panel shell-dropdown settings-dropdown" id="siteSettingsPanel" hidden>
+    <div class="dropdown-title">الإعدادات والأدوات</div>
+    <div class="header-actions settings-actions">
       <button class="theme-toggle" type="button" id="themeToggle" aria-label="التبديل إلى الوضع النهاري" title="الوضع النهاري" aria-pressed="false">
         <svg class="theme-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.66 6.34l1.41-1.41"/></svg>
         <svg class="theme-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A8.5 8.5 0 1 1 11.2 3a6.5 6.5 0 0 0 9.8 9.8Z"/></svg>
+        <span>المظهر</span>
       </button>
-      <button class="btn btn-ghost btn-small" type="button" data-account-button data-i18n="action.login">تسجيل الدخول</button>
-      <a class="btn btn-small" href="apps.html" data-i18n="action.downloadApps">تحميل التطبيقات</a>
+      <button class="btn btn-ghost btn-small account-btn" type="button" data-account-button>حسابي / مالك</button>
     </div>
-  </header>
+  </div>
 
     <main id="top">
     <section class="hero section">
@@ -324,11 +271,6 @@
         </article>
       </div>
       <p class="apps-empty" id="appsEmpty" hidden data-i18n="apps.empty">لا توجد تطبيقات مطابقة لبحثك. جرّب كلمة أخرى أو اختر «الكل».</p>
-      <div class="apps-pagination" id="appsPagination" role="navigation" aria-label="صفحات التطبيقات" style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:center;margin:14px 0">
-        <button class="btn btn-ghost btn-small" type="button" id="appsPrevBtn">‹ السابق</button>
-        <span class="apps-page-info" id="appsPageInfo" aria-live="polite">1 / 1</span>
-        <button class="btn btn-ghost btn-small" type="button" id="appsNextBtn">التالي ›</button>
-      </div>
       <p class="note reveal"><span data-i18n="apps.noteLabel">ملاحظة:</span> بعض التطبيقات قد تطلب صلاحيات حساسة مثل USB أو الميكروفون أو الموقع حسب وظيفتها. لا تُثبّت أي APK من مصدر غير موثوق. يمكنك التحقق من الملفات عبر <a href="apps/SHA256SUMS.txt" target="_blank" rel="noopener noreferrer">بصمات SHA-256</a>.</p>
     </section>
 <section class="section" id="services">
@@ -721,7 +663,7 @@
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
-  <script src="assets/i18n.js?v=20261118-47" defer></script>
+  <script src="assets/i18n.js?v=20261130-shell" defer></script>
   <script src="assets/analytics.js?v=20261118-47" defer></script>
   <script src="assets/firebase-config.js?v=20261118-47" defer></script>
   <script src="assets/auth.js?v=20261118-47" defer></script>
@@ -730,7 +672,7 @@
   <script src="assets/ads.js?v=20261124-06" defer></script>
   <script src="assets/catalog.js?v=20261130-allgrids" defer></script>
   <script src="assets/smart-download.js?v=20261129-220000" defer></script>
-  <script src="assets/script.js?v=20261130-revertfix" defer></script>
+  <script src="assets/script.js?v=20261130-fast" defer></script>
   <script src="assets/clock.js?v=20261118-47" defer></script>
   <script src="assets/audio.js?v=20261118-47" defer></script>
   <script src="assets/pwa.js?v=20261118-47" defer></script>

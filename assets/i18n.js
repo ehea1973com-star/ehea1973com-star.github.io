@@ -343,15 +343,15 @@
       panel.style.position = "fixed";
       panel.style.top = Math.max(56, r.bottom + 8) + "px";
       if (panelId === "siteMenuPanel") {
-        panel.style.insetInlineStart = "8px";
-        panel.style.insetInlineEnd = "auto";
-        panel.style.left = "8px";
-        panel.style.right = "auto";
-      } else {
         panel.style.insetInlineEnd = "8px";
         panel.style.insetInlineStart = "auto";
         panel.style.right = "8px";
         panel.style.left = "auto";
+      } else {
+        panel.style.insetInlineStart = "8px";
+        panel.style.insetInlineEnd = "auto";
+        panel.style.left = "8px";
+        panel.style.right = "auto";
       }
     }
     for (var j = 0; j < pairs.length; j++) {

@@ -374,9 +374,8 @@
   var emptyState = document.getElementById("appsEmpty");
   var resultCount = document.getElementById("appsResultCount");
   var activeFilter = "all";
-  var APPS_PER_PAGE = 8;
-  var appsPage = 1;
   var appCountBase = 7;
+  var appsDataLoaded = false;
   var currentShareUrl = window.location.href;
   var deepLinkOpened = false;
   var currentModalCard = null;
@@ -655,45 +654,172 @@
     return appsGrid ? Array.prototype.slice.call(appsGrid.querySelectorAll(".app-card")) : [];
   }
 
+  function cardHaystack(card) {
+    var title = card.querySelector("h3");
+    var description = card.querySelector(".app-desc") || card.querySelector(".app-body p:not(.install-hint):not(.app-meta-line)");
+    var meta = card.querySelector(".app-meta-line");
+    var category = card.getAttribute("data-category") || "tools";
+    return [
+      title ? title.textContent : "",
+      description ? description.textContent : "",
+      meta ? meta.textContent : "",
+      card.getAttribute("data-package") || "",
+      categoryLabel(category)
+    ].join(" ").toLowerCase();
+  }
+
+  function appDetailUrl(id) {
+    return "app.html?app=" + encodeURIComponent(id);
+  }
+
+  function buildDataAppCard(app) {
+    var card = appElement("article", "app-card play-card");
+    card.setAttribute("data-app-id", app.id);
+    card.setAttribute("data-category", app.category || "tools");
+    card.setAttribute("data-package", app.package || "");
+    card.setAttribute("data-share-key", app.name || app.id);
+    var shots = Array.isArray(app.screenshots) ? app.screenshots.filter(isAssetPath) : [];
+    if (shots.length) card.setAttribute("data-screenshots", shots.join("|"));
+
+    var icon = appElement("div", "app-icon " + (app.iconClass || "icon-cyan"));
+    var image = document.createElement("img");
+    image.src = app.icon || "assets/icons/system.svg";
+    image.alt = "";
+    image.width = 64;
+    image.height = 64;
+    image.loading = "lazy";
+    image.decoding = "async";
+    icon.appendChild(image);
+
+    var body = appElement("div", "app-body");
+    var titleRow = appElement("div", "app-title-row");
+    var heading = appElement("h3");
+    var titleLink = appElement("a", "", app.name || app.id);
+    titleLink.href = appDetailUrl(app.id);
+    heading.appendChild(titleLink);
+    titleRow.appendChild(heading);
+    body.appendChild(titleRow);
+
+    var metaLine = appElement("p", "app-meta-line");
+    var metaParts = [
+      "v" + String(app.version || "1.0").replace(/^v/i, ""),
+      app.size || "",
+      app.categoryLabel || categoryLabel(app.category),
+      app.price || "مجاني"
+    ].filter(Boolean);
+    metaParts.forEach(function (part, index) {
+      if (index) metaLine.appendChild(appElement("span", "meta-dot", "•"));
+      metaLine.appendChild(appElement("span", "", part));
+    });
+    body.appendChild(metaLine);
+    body.appendChild(appElement("p", "app-desc", app.description || ""));
+
+    var actions = appElement("div", "card-actions");
+    var downloadLink = appElement("a", "btn btn-small", t("action.downloadApk", "تحميل APK"));
+    downloadLink.href = app.download || ("apps/" + app.id + ".apk");
+    downloadLink.setAttribute("data-i18n", "action.downloadApk");
+    var detailsLink = appElement("a", "mini-link app-details", t("apps.detailOlder", "التفاصيل والنسخ الأقدم"));
+    detailsLink.href = appDetailUrl(app.id);
+    actions.appendChild(downloadLink);
+    actions.appendChild(detailsLink);
+    body.appendChild(actions);
+
+    card.appendChild(icon);
+    card.appendChild(body);
+    return card;
+  }
+
+  function renderAppsData(data) {
+    if (!appsGrid || !data || !Array.isArray(data.apps)) return;
+    var labels = data.categories || {};
+    var groups = {};
+    data.apps.forEach(function (app) {
+      var key = app.category || "tools";
+      if (!groups[key]) groups[key] = [];
+      groups[key].push(app);
+    });
+    appsGrid.innerHTML = "";
+    var order = ["tools", "islamic", "security", "games", "diagnostics", "system"];
+    Object.keys(groups).forEach(function (key) { if (order.indexOf(key) === -1) order.push(key); });
+    order.forEach(function (key) {
+      if (!groups[key] || !groups[key].length) return;
+      var section = appElement("section", "apps-section");
+      section.setAttribute("data-section-category", key);
+      var head = appElement("div", "apps-section-head");
+      head.appendChild(appElement("h3", "", labels[key] || categoryLabel(key)));
+      var toggle = appElement("button", "apps-section-toggle", t("apps.showAll", "عرض الكل"));
+      toggle.type = "button";
+      toggle.addEventListener("click", function () {
+        var expanded = section.getAttribute("data-expanded") === "true";
+        section.setAttribute("data-expanded", expanded ? "false" : "true");
+        toggle.textContent = expanded ? t("apps.showAll", "عرض الكل") : t("apps.showLess", "عرض أقل");
+      });
+      head.appendChild(toggle);
+      section.appendChild(head);
+      var row = appElement("div", "apps-row");
+      groups[key].forEach(function (app) { row.appendChild(buildDataAppCard(app)); });
+      section.appendChild(row);
+      appsGrid.appendChild(section);
+    });
+    appsGrid.setAttribute("data-data-rendered", "true");
+    appsDataLoaded = true;
+    var counter = document.querySelector("[data-app-count]");
+    if (counter) counter.textContent = String(data.apps.length);
+  }
+
+  function loadAppsData() {
+    if (!appsGrid || !window.fetch || appsGrid.getAttribute("data-custom-render") === "true") return;
+    fetch("data/apps.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (response) { return response.ok ? response.json() : null; })
+      .then(function (data) {
+        if (!data) return;
+        renderAppsData(data);
+        applyFilters();
+      })
+      .catch(function () {});
+  }
+
   function applyFilters() {
     var query = searchInput ? searchInput.value.trim().toLowerCase() : "";
     var cards = getCards();
-    var matched = [];
+    var sections = appsGrid ? Array.prototype.slice.call(appsGrid.querySelectorAll(".apps-section")) : [];
+    var visible = 0;
 
     cards.forEach(function (card) {
-      var title = card.querySelector("h3");
-      var description = card.querySelector(".app-body p:not(.install-hint)");
-      var category = card.getAttribute("data-category") || "tools";
-      var haystack = [
-        title ? title.textContent : "",
-        description ? description.textContent : "",
-        card.getAttribute("data-package") || "",
-        categoryLabel(category)
-      ].join(" ").toLowerCase();
-      var matches = (activeFilter === "all" || category === activeFilter) &&
-        (!query || haystack.indexOf(query) !== -1);
       card.hidden = true;
-      if (matches) matched.push(card);
+      card.classList.remove("in-view");
     });
 
-    var pages = Math.max(1, Math.ceil(matched.length / APPS_PER_PAGE));
-    if (appsPage > pages) appsPage = pages;
-    if (appsPage < 1) appsPage = 1;
-    var start = (appsPage - 1) * APPS_PER_PAGE;
-    var end = Math.min(start + APPS_PER_PAGE, matched.length);
-    for (var i = start; i < end; i += 1) {
-      matched[i].hidden = false;
-      matched[i].classList.add("in-view");
+    if (sections.length) {
+      sections.forEach(function (section) {
+        var sectionKey = section.getAttribute("data-section-category") || "all";
+        var sectionAllowed = activeFilter === "all" || sectionKey === activeFilter;
+        var sectionVisible = 0;
+        Array.prototype.slice.call(section.querySelectorAll(".app-card")).forEach(function (card) {
+          var haystack = cardHaystack(card);
+          var matches = sectionAllowed && (!query || haystack.indexOf(query) !== -1);
+          if (!matches) return;
+          card.hidden = false;
+          card.classList.add("in-view");
+          sectionVisible += 1;
+          visible += 1;
+        });
+        section.hidden = sectionVisible === 0;
+      });
+    } else {
+      cards.forEach(function (card) {
+        var category = card.getAttribute("data-category") || "tools";
+        var matches = (activeFilter === "all" || category === activeFilter) &&
+          (!query || cardHaystack(card).indexOf(query) !== -1);
+        if (!matches) return;
+        card.hidden = false;
+        card.classList.add("in-view");
+        visible += 1;
+      });
     }
 
-    var pageInfo = document.getElementById("appsPageInfo");
-    if (pageInfo) pageInfo.textContent = appsPage + " / " + pages;
-    var prevBtn = document.getElementById("appsPrevBtn");
-    var nextBtn = document.getElementById("appsNextBtn");
-    if (prevBtn) prevBtn.disabled = appsPage <= 1;
-    if (nextBtn) nextBtn.disabled = appsPage >= pages;
-    if (emptyState) emptyState.hidden = matched.length !== 0;
-    if (resultCount) resultCount.textContent = t("apps.showing","عرض") + " " + matched.length + " / " + cards.length;
+    if (emptyState) emptyState.hidden = visible !== 0;
+    if (resultCount) resultCount.textContent = t("apps.showing", "عرض") + " " + visible + " / " + cards.length;
   }
   document.addEventListener("yahya:langchange", function(){ try { applyFilters(); } catch(e){} });
 
@@ -1170,16 +1296,12 @@
   }
 
   if (searchInput) {
-    searchInput.addEventListener("input", function () {
-      appsPage = 1;
-      applyFilters();
-    });
+    searchInput.addEventListener("input", applyFilters);
   }
 
   Array.prototype.forEach.call(filterButtons, function (button) {
     button.addEventListener("click", function () {
       activeFilter = button.getAttribute("data-filter") || "all";
-      appsPage = 1;
       Array.prototype.forEach.call(filterButtons, function (other) {
         var active = other === button;
         other.classList.toggle("active", active);
@@ -1189,30 +1311,16 @@
     });
   });
 
-  var appsPrevBtn = document.getElementById("appsPrevBtn");
-  var appsNextBtn = document.getElementById("appsNextBtn");
-  if (appsPrevBtn) {
-    appsPrevBtn.addEventListener("click", function () {
-      appsPage -= 1;
-      applyFilters();
-    });
-  }
-  if (appsNextBtn) {
-    appsNextBtn.addEventListener("click", function () {
-      appsPage += 1;
-      applyFilters();
-    });
-  }
-
   Array.prototype.forEach.call(getCards(), prepareCard);
   applyFilters();
   openDeepLink();
+  loadAppsData();
 
   if (appsGrid && window.fetch) {
     fetch("apps/manifest.json?t=" + Date.now(), { cache: "no-store" })
       .then(function (response) { return response.ok ? response.json() : null; })
       .then(function (data) {
-        if (!data) return;
+        if (!data || appsDataLoaded || appsGrid.getAttribute("data-data-rendered") === "true" || appsGrid.getAttribute("data-custom-render") === "true") return;
         var apps = Array.isArray(data) ? data : data.apps;
         if (!Array.isArray(apps)) return;
         var added = 0;
