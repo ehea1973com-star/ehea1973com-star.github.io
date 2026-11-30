@@ -1,6 +1,14 @@
 (function () {
   var CATEGORIES = [
-    { id: "cat-girls", name: "صور بنات", prefix: "cat-girls-", count: 100 }
+    { id: "cat-girls", name: "صور بنات", tags: "portrait,woman,fashion", lock: "girls", count: 100 },
+    { id: "cat-celeb-arab", name: "مشاهير عرب", tags: "portrait,man,artist", lock: "arab-celebrities", count: 100 },
+    { id: "cat-celeb-foreign", name: "مشاهير أجانب", tags: "celebrity,actor,portrait", lock: "celebrities", count: 100 },
+    { id: "cat-cars", name: "سيارات", tags: "supercar,car,vehicle", lock: "cars", count: 100 },
+    { id: "cat-nature", name: "طبيعة", tags: "nature,landscape,mountain", lock: "nature", count: 60 },
+    { id: "cat-cities", name: "مدن", tags: "city,architecture,building", lock: "cities", count: 60 },
+    { id: "cat-gaming", name: "ألعاب", tags: "gaming,esports,videogame", lock: "gaming", count: 60 },
+    { id: "cat-players", name: "لاعبون", tags: "soccer,football,player", lock: "players", count: 60 },
+    { id: "cat-stadiums", name: "ملاعب", tags: "stadium,football,soccer", lock: "stadiums", count: 100 }
   ];
 
   function el(tag, className, text) {
@@ -35,13 +43,18 @@
 
     var grid = el("div", "gallery-grid");
     for (var index = 1; index <= category.count; index += 1) {
-      var src = "assets/gallery/cats/" + category.prefix + pad(index) + ".svg";
+      var src = "https://loremflickr.com/640/480/" + category.tags + "?lock=" + category.lock + "-" + index;
+      var fallback = "https://picsum.photos/seed/" + category.lock + "-" + index + "/640/480";
       var figure = el("figure", "gallery-item");
       var image = document.createElement("img");
       image.src = src;
-      image.alt = category.name;
+      image.alt = category.name + " " + index;
       image.loading = "lazy";
       image.decoding = "async";
+      image.referrerPolicy = "no-referrer";
+      image.onerror = function () {
+        if (this.src !== fallback) this.src = fallback;
+      };
       figure.appendChild(image);
       figure.appendChild(el("figcaption", "", category.name));
       grid.appendChild(figure);
