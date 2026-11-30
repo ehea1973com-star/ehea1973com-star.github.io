@@ -1306,9 +1306,9 @@
 
   var serviceTargets = {
     "تطبيقات أندرويد": "apps.html",
-    "تشخيص أعطال الهواتف": "services.html",
-    "USB / OTG / Fastboot": "services.html",
-    "واجهات وتجربة استخدام": "services.html"
+    "تشخيص أعطال الهواتف": "phone-diagnostics.html",
+    "USB / OTG / Fastboot": "usb-fastboot.html",
+    "واجهات وتجربة استخدام": "ui-design.html"
   };
   function serviceTarget(card) {
     var heading = card.querySelector("h3");
