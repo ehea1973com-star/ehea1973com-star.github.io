@@ -18,8 +18,18 @@
     return node;
   }
 
-  function pad(number) {
-    return String(number).length < 3 ? ("00" + number).slice(-3) : String(number);
+  function imageSource(category, index) {
+    if (category.id === "cat-girls") {
+      return "https://randomuser.me/api/portraits/women/" + ((index - 1) % 100) + ".jpg";
+    }
+    return "https://picsum.photos/seed/" + category.lock + "-" + index + "/640/480";
+  }
+
+  function imageFallback(category, index) {
+    if (category.id === "cat-girls") {
+      return "https://i.pravatar.cc/600?img=" + (((index - 1) % 70) + 1);
+    }
+    return "https://loremflickr.com/640/480/" + category.tags + "?lock=" + category.lock + "-" + index;
   }
 
   function buildCategory(category) {
@@ -43,8 +53,8 @@
 
     var grid = el("div", "gallery-grid");
     for (var index = 1; index <= category.count; index += 1) {
-      var src = "https://loremflickr.com/640/480/" + category.tags + "?lock=" + category.lock + "-" + index;
-      var fallback = "https://picsum.photos/seed/" + category.lock + "-" + index + "/640/480";
+      var src = imageSource(category, index);
+      var fallback = imageFallback(category, index);
       var figure = el("figure", "gallery-item");
       var image = document.createElement("img");
       image.src = src;

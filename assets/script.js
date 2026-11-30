@@ -625,11 +625,23 @@
     var titleElement = card.querySelector("h3");
     var title = titleElement ? titleElement.textContent.trim() : "";
     var meta = STATIC_META[title];
+    var appId = card.getAttribute("data-app-id") || cardDownloadId(card) || card.getAttribute("data-package") || card.getAttribute("data-share-key") || title;
+    card.setAttribute("data-app-id", appId);
     if (!card.getAttribute("data-category")) {
       card.setAttribute("data-category", meta ? meta.category : "tools");
     }
     if (!card.getAttribute("data-share-key")) {
       card.setAttribute("data-share-key", title);
+    }
+    if (titleElement && titleElement.textContent.trim() && !titleElement.querySelector("a")) {
+      var titleLink = appElement("a", "", titleElement.textContent.trim());
+      titleLink.href = "app.html?app=" + encodeURIComponent(appId);
+      titleElement.textContent = "";
+      titleElement.appendChild(titleLink);
+    }
+    var body = card.querySelector(".app-body");
+    if (body && !body.querySelector(".install-hint")) {
+      body.appendChild(appElement("p", "install-hint", "انقر يوجد نسخ أقدم وهنا ثُبّت النسخة الحديثة"));
     }
     var icon = card.querySelector(".app-icon img");
     if (icon) {
@@ -650,7 +662,7 @@
 
     cards.forEach(function (card) {
       var title = card.querySelector("h3");
-      var description = card.querySelector(".app-body p");
+      var description = card.querySelector(".app-body p:not(.install-hint)");
       var category = card.getAttribute("data-category") || "tools";
       var haystack = [
         title ? title.textContent : "",
@@ -700,6 +712,7 @@
     var isExternal = /^https?:\/\//i.test(downloadUrl) || /^https?:\/\//i.test(filename) || !!app.external;
     if (!isExternal && !isAppFileName(filename)) return null;
     var shareKey = app.package || app.name;
+    var appId = app.package || app.id || app.name;
     if (cardExists(shareKey)) return null;
     var colors = ["icon-cyan", "icon-gold", "icon-violet", "icon-rose", "icon-green", "icon-blue"];
     var category = CATEGORY_LABELS[app.category] ? app.category : "tools";
@@ -708,6 +721,7 @@
     card.setAttribute("data-category", category);
     card.setAttribute("data-package", app.package || "");
     card.setAttribute("data-share-key", app.package || app.name);
+    card.setAttribute("data-app-id", appId);
     card.setAttribute("data-screenshots", screenshots.join("|"));
     var icon = appElement("div", "app-icon " + colors[index % colors.length]);
     var image = document.createElement("img");
@@ -732,7 +746,7 @@
     body.appendChild(meta);
     var actions = appElement("div", "card-actions");
     var download = appElement("a", "btn btn-small", "صفحة الAPK");
-    download.href = "download.html?app=" + encodeURIComponent(app.package);
+    download.href = "download.html?app=" + encodeURIComponent(appId);
     actions.appendChild(download);
     var checksum = appElement("a", "mini-link", "SHA-256");
     checksum.href = "apps/SHA256SUMS.txt";
@@ -749,7 +763,7 @@
   function getCardData(card) {
     var title = card.querySelector("h3");
     var version = card.querySelector(".version");
-    var description = card.querySelector(".app-body p");
+    var description = card.querySelector(".app-body p:not(.install-hint)");
     var icon = card.querySelector(".app-icon");
     var download = card.querySelector(".card-actions a.btn");
     var category = card.getAttribute("data-category") || "tools";
@@ -1056,7 +1070,7 @@
   function cardDownloadId(card) {
     var link = card.querySelector(".card-actions a.btn[href]");
     var href = link ? (link.getAttribute("href") || "") : "";
-    var match = /(?:^|\/)download\.html\?app=([^&#]+)/i.exec(href);
+    var match = /(?:^|\/)(?:download|app)\.html\?app=([^&#]+)/i.exec(href);
     if (!match) return card.getAttribute("data-package") || card.getAttribute("data-share-key") || "";
     try { return decodeURIComponent(match[1]); } catch (error) { return match[1]; }
   }
@@ -1074,8 +1088,7 @@
         var id = cards[index].getAttribute("data-download-id") || cardDownloadId(cards[index]);
         deepLinkOpened = true;
         if (id) {
-          if (window.YahyaSmartDownload && window.YahyaSmartDownload.open) window.YahyaSmartDownload.open(id);
-          else window.location.href = "download.html?app=" + encodeURIComponent(id);
+          window.location.href = "app.html?app=" + encodeURIComponent(id);
         } else {
           openModal(cards[index]);
         }
@@ -1146,14 +1159,13 @@
       var card = event.target.closest ? event.target.closest(".app-card") : null;
       if (!card) return;
       if (event.target.closest && event.target.closest("a,button")) return;
-      var id = card.getAttribute("data-download-id") || cardDownloadId(card);
+      var id = card.getAttribute("data-app-id") || card.getAttribute("data-download-id") || cardDownloadId(card);
       if (!id) return;
       event.preventDefault();
       if (window.YahyaAnalytics && window.YahyaAnalytics.trackAppClick) {
         window.YahyaAnalytics.trackAppClick(id);
       }
-      if (window.YahyaSmartDownload && window.YahyaSmartDownload.open) window.YahyaSmartDownload.open(id);
-      else window.location.href = "download.html?app=" + encodeURIComponent(id);
+      window.location.href = "app.html?app=" + encodeURIComponent(id);
     });
   }
 
@@ -1221,7 +1233,7 @@
                 var shots = Array.isArray(app.screenshots) ? app.screenshots.filter(isAssetPath) : [];
                 if (shots.length) existingCard.setAttribute("data-screenshots", shots.join("|"));
                 if (app.description) {
-                  var descEl = existingCard.querySelector(".app-body p");
+                  var descEl = existingCard.querySelector(".app-body p:not(.install-hint)");
                   if (descEl) descEl.textContent = app.description;
                 }
                 if (app.icon) {
@@ -1418,6 +1430,34 @@
     });
     if (!anyOpen) document.body.classList.remove("modal-open");
   }
+  function downloadCurrent(){
+    var it = gallery[currentIndex];
+    if (!it || !it.src) return;
+    var name = getFileName(it.src) || "image";
+    if (/^https?:\/\//i.test(it.src) && window.fetch && window.URL && window.URL.createObjectURL){
+      fetch(it.src, { mode: "cors" })
+        .then(function(response){ if (!response.ok) throw new Error("download failed"); return response.blob(); })
+        .then(function(blob){
+          var url = window.URL.createObjectURL(blob);
+          var link = document.createElement("a");
+          link.href = url;
+          link.download = name;
+          document.body.appendChild(link);
+          link.click();
+          link.remove();
+          setTimeout(function(){ window.URL.revokeObjectURL(url); }, 1500);
+        })
+        .catch(function(){ window.open(it.src, "_blank", "noopener"); });
+      return;
+    }
+    var a = document.createElement("a");
+    a.href = it.src;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  }
+  if (zoomDownloadBtn) zoomDownloadBtn.addEventListener("click", function(e){ e.preventDefault(); e.stopPropagation(); downloadCurrent(); });
   if (zoomInBtn) zoomInBtn.addEventListener("click", function(){ zoomScale = Math.min(+(zoomScale + 0.25).toFixed(2), 8); applyZoom(); });
   if (zoomOutBtn) zoomOutBtn.addEventListener("click", function(){ zoomScale = Math.max(+(zoomScale - 0.25).toFixed(2), 0.5); applyZoom(); });
   if (zoomResetBtn) zoomResetBtn.addEventListener("click", function(){ zoomScale = 1; applyZoom(); if(imageZoomWrap){ try{imageZoomWrap.scrollTop=0; imageZoomWrap.scrollLeft=0;}catch(e){} } });
@@ -1435,12 +1475,37 @@
     if (ev.key === "ArrowLeft" || ev.key === "ArrowUp") { ev.preventDefault(); showIndex(currentIndex - 1); }
   });
   var touchStartX = null, touchStartY = null;
+  var pinchStartDistance = 0;
+  var pinchStartScale = 1;
+  function touchDistance(e){
+    if (!e.touches || e.touches.length < 2) return 0;
+    var dx = e.touches[0].clientX - e.touches[1].clientX;
+    var dy = e.touches[0].clientY - e.touches[1].clientY;
+    return Math.sqrt(dx * dx + dy * dy);
+  }
   if (imageZoomWrap){
     imageZoomWrap.addEventListener("touchstart", function(e){
-      if (e.touches && e.touches.length === 1){ touchStartX = e.touches[0].clientX; touchStartY = e.touches[0].clientY; }
-      else { touchStartX = null; touchStartY = null; }
+      if (e.touches && e.touches.length === 2){
+        pinchStartDistance = touchDistance(e);
+        pinchStartScale = zoomScale;
+        touchStartX = null; touchStartY = null;
+      } else if (e.touches && e.touches.length === 1){
+        touchStartX = e.touches[0].clientX; touchStartY = e.touches[0].clientY;
+      } else {
+        touchStartX = null; touchStartY = null;
+      }
     }, {passive:true});
+    imageZoomWrap.addEventListener("touchmove", function(e){
+      if (e.touches && e.touches.length === 2 && pinchStartDistance > 0){
+        e.preventDefault();
+        var distance = touchDistance(e);
+        zoomScale = Math.min(8, Math.max(0.5, +(pinchStartScale * distance / pinchStartDistance).toFixed(2)));
+        applyZoom();
+      }
+    }, {passive:false});
     imageZoomWrap.addEventListener("touchend", function(e){
+      if (e.touches && e.touches.length < 2) pinchStartDistance = 0;
+      if (pinchStartDistance > 0) return;
       if (touchStartX == null || gallery.length <= 1) { touchStartX = null; touchStartY = null; return; }
       var t0 = e.changedTouches && e.changedTouches[0];
       if (!t0) { touchStartX = null; touchStartY = null; return; }
@@ -1480,6 +1545,7 @@
       if (cat && cat.querySelector(".gallery-inline-view")){
         ev.preventDefault(); ev.stopPropagation();
         showInlineGallery(cat, img);
+        openFrom(img, itemFromImg(img));
         return;
       }
     }
