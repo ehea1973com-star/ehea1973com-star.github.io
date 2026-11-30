@@ -1295,6 +1295,15 @@
     });
   }
 
+  Array.prototype.forEach.call(document.querySelectorAll(".apps-grid .app-card"), function (card) {
+    var primaryLink = card.querySelector(".app-body h3 a");
+    if (!primaryLink || card.closest("#apps-grid")) return;
+    card.addEventListener("click", function (event) {
+      if (event.target.closest && event.target.closest("a,button")) return;
+      window.location.href = primaryLink.getAttribute("href");
+    });
+  });
+
   if (searchInput) {
     searchInput.addEventListener("input", applyFilters);
   }
