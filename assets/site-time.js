@@ -46,8 +46,10 @@
       window.location.href = query;
     } else if (/^(?:www\.|[^\s]+\.[^\s]+)/i.test(query)) {
       window.location.href = "https://" + query;
+    } else if (/^site:/i.test(query)) {
+      window.location.href = BASE + "search.html?q=" + encodeURIComponent(query.slice(5));
     } else {
-      window.location.href = BASE + "search.html?q=" + encodeURIComponent(query);
+      window.location.href = "https://www.google.com/search?q=" + encodeURIComponent(query);
     }
   }
 
@@ -60,6 +62,10 @@
 
   function searchSite() {
     navigate(document.getElementById("siteOmnibox"));
+  }
+
+  function openGoogle() {
+    window.location.href = "https://www.google.com";
   }
 
   function copyCurrentUrl() {
@@ -91,6 +97,7 @@
 
   window.handleOmnibox = handleOmnibox;
   window.searchSite = searchSite;
+  window.openGoogle = openGoogle;
   window.copyCurrentUrl = copyCurrentUrl;
 
   function init() {
@@ -100,9 +107,10 @@
     header.innerHTML = '<a href="' + BASE + 'index.html" class="nav-btn" title="الرئيسية">🏠</a>' +
       '<div class="omnibox-pill">' +
       '<span class="lock-icon">🔒</span>' +
-      '<input type="text" id="siteOmnibox" value="ehea1973com-star.github.io" placeholder="ابحث في الموقع أو اكتب رابطاً..." onkeypress="handleOmnibox(event)">' +
-      '<button class="search-action" onclick="searchSite()" title="بحث">🔍</button>' +
+      '<input type="text" id="siteOmnibox" value="ehea1973com-star.github.io" placeholder="ابحث في جوجل أو اكتب رابطاً..." onkeypress="handleOmnibox(event)">' +
+      '<button class="search-action" onclick="searchSite()" title="بحث في جوجل">🔍</button>' +
       '</div>' +
+      '<button class="nav-btn" onclick="openGoogle()" title="جوجل">🌐</button>' +
       '<span class="omnibox-time">' + timeText() + ' الآن</span>' +
       '<button class="nav-btn" onclick="copyCurrentUrl()" title="نسخ الرابط">🔗</button>';
     document.body.insertBefore(header, document.body.firstChild);
