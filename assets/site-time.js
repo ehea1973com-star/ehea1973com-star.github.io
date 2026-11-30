@@ -1,5 +1,4 @@
 (function () {
-  var TIME_ZONE = "Asia/Damascus";
   var BASE = (function () {
     var script = document.currentScript || (function () {
       var scripts = document.getElementsByTagName("script");
@@ -15,7 +14,7 @@
     var value;
     try {
       value = new Intl.DateTimeFormat("en-GB", {
-        timeZone: TIME_ZONE,
+        timeZone: "Asia/Damascus",
         hour: "2-digit",
         minute: "2-digit",
         hourCycle: "h23"
@@ -25,70 +24,92 @@
       value = String(shifted.getUTCHours()).padStart(2, "0") + ":" + String(shifted.getUTCMinutes()).padStart(2, "0");
     }
     var parts = String(value).split(":");
-    var hour = String(parseInt(parts[0], 10) || 0);
-    var minute = parts[1] || "00";
-    return hour + "." + minute;
+    return String(parseInt(parts[0], 10) || 0) + "." + (parts[1] || "00");
   }
 
-  function go(input) {
-    var query = input.value.replace(/^\s+|\s+$/g, "");
+  function notify(message) {
+    var toast = document.getElementById("toast");
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("show");
+    window.setTimeout(function () {
+      toast.classList.remove("show");
+    }, 1800);
+  }
+
+  function navigate(input) {
+    var query = input ? input.value.replace(/^\s+|\s+$/g, "") : "";
     if (!query) return;
-    if (/^https?:\/\//i.test(query)) {
+    if (/^ehea1973com-star\.github\.io\/?$/i.test(query)) {
+      window.location.href = BASE + "index.html";
+    } else if (/^https?:\/\//i.test(query)) {
       window.location.href = query;
-    } else if (/^(?:www\.|[^\s]+\.[^\s]+\/[^\s]*$)/i.test(query)) {
+    } else if (/^(?:www\.|[^\s]+\.[^\s]+)/i.test(query)) {
       window.location.href = "https://" + query;
     } else {
       window.location.href = BASE + "search.html?q=" + encodeURIComponent(query);
     }
   }
 
-  function init() {
-    if (!document.body || document.querySelector(".site-time-bar")) return;
-    var bar = document.createElement("div");
-    bar.className = "site-time-bar";
-    bar.setAttribute("role", "search");
-
-    var home = document.createElement("a");
-    home.className = "site-bar-home";
-    home.href = BASE + "index.html";
-    home.innerHTML = '<span aria-hidden="true">⌂</span><span>الرئيسية</span>';
-
-    var form = document.createElement("form");
-    form.className = "site-bar-search";
-    var input = document.createElement("input");
-    input.type = "search";
-    input.placeholder = "ابحث في الموقع أو الصق رابطاً...";
-    input.setAttribute("aria-label", "بحث سريع");
-    var button = document.createElement("button");
-    button.type = "submit";
-    button.textContent = "اذهب";
-    form.appendChild(input);
-    form.appendChild(button);
-    if (form.addEventListener) {
-      form.addEventListener("submit", function (event) {
-        if (event.preventDefault) event.preventDefault();
-        go(input);
-      });
-    } else {
-      form.attachEvent("onsubmit", function () {
-        go(input);
-        return false;
-      });
+  function handleOmnibox(event) {
+    if (event.key === "Enter" || event.keyCode === 13) {
+      if (event.preventDefault) event.preventDefault();
+      navigate(document.getElementById("siteOmnibox"));
     }
+  }
 
-    var time = document.createElement("span");
-    time.className = "site-bar-time";
-    time.dir = "ltr";
-    time.textContent = timeText() + " الآن";
+  function searchSite() {
+    navigate(document.getElementById("siteOmnibox"));
+  }
 
-    bar.appendChild(home);
-    bar.appendChild(form);
-    bar.appendChild(time);
-    document.body.insertBefore(bar, document.body.firstChild);
+  function copyCurrentUrl() {
+    var url = window.location.href;
+    function fallback() {
+      var area = document.createElement("textarea");
+      area.value = url;
+      area.setAttribute("readonly", "readonly");
+      area.style.position = "fixed";
+      area.style.opacity = "0";
+      document.body.appendChild(area);
+      area.select();
+      try {
+        document.execCommand("copy");
+        notify("تم نسخ الرابط");
+      } catch (error) {
+        notify("تعذّر نسخ الرابط");
+      }
+      document.body.removeChild(area);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(function () {
+        notify("تم نسخ الرابط");
+      }, fallback);
+    } else {
+      fallback();
+    }
+  }
 
-    var headers = document.querySelectorAll(".site-header,.page-nav");
-    for (var index = 0; index < headers.length; index += 1) {
-      headers[index].style.top = "32px";
+  window.handleOmnibox = handleOmnibox;
+  window.searchSite = searchSite;
+  window.copyCurrentUrl = copyCurrentUrl;
+
+  function init() {
+    if (!document.body || document.querySelector(".global-omnibox-header")) return;
+    var header = document.createElement("header");
+    header.className = "global-omnibox-header";
+    header.innerHTML = '<a href="' + BASE + 'index.html" class="nav-btn" title="الرئيسية">🏠</a>' +
+      '<div class="omnibox-pill">' +
+      '<span class="lock-icon">🔒</span>' +
+      '<input type="text" id="siteOmnibox" value="ehea1973com-star.github.io" placeholder="ابحث في الموقع أو اكتب رابطاً..." onkeypress="handleOmnibox(event)">' +
+      '<button class="search-action" onclick="searchSite()" title="بحث">🔍</button>' +
+      '</div>' +
+      '<span class="omnibox-time">' + timeText() + ' الآن</span>' +
+      '<button class="nav-btn" onclick="copyCurrentUrl()" title="نسخ الرابط">🔗</button>';
+    document.body.insertBefore(header, document.body.firstChild);
+
+    var areas = document.querySelectorAll(".site-header,.page-nav");
+    for (var index = 0; index < areas.length; index += 1) {
+      areas[index].style.top = "40px";
     }
   }
 
