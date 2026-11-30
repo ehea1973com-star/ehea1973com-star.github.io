@@ -521,8 +521,30 @@
 <section class="section" id="reactions">
       <div class="section-head"><span class="eyebrow">التفاعل</span><h2>التعليقات والإعجابات</h2><p>صفحة مستقلة للتفاعل المجتمعي حول التطبيقات والشروحات.</p></div>
       <div class="apps-grid">
-        <article class="app-card"><div class="app-body"><h3>أرسل رأيك</h3><p>استخدم أزرار الإعجاب والتعليقات أسفل كل صفحة لمشاركة ملاحظاتك.</p></div></article>
-        <article class="app-card"><div class="app-body"><h3>اقتراحات التطوير</h3><p>اكتب اقتراحاتك لتحسين التطبيقات والشروحات وتجربة الموقع.</p></div></article>
+        <article class="app-card"><div class="app-body"><h3>أرسل رأيك</h3><p>استخدم أزرار الإعجاب والتعليقات أسفل كل صفحة لمشاركة ملاحظاتك.</p><a class="btn btn-small" href="#reactionCommentForm">اكتب رأيك الآن</a></div></article>
+        <article class="app-card"><div class="app-body"><h3>اقتراحات التطوير</h3><p>اكتب اقتراحاتك لتحسين التطبيقات والشروحات وتجربة الموقع.</p><a class="btn btn-small" href="#reactionCommentForm">أرسل اقتراحك</a></div></article>
+      </div>
+      <div class="reactions-card" style="grid-template-columns:1fr;margin-top:18px">
+        <div class="reaction-body">
+          <div class="reaction-bar" id="reactionBar">
+            <button class="reaction-btn" type="button" data-reaction="like" aria-label="إعجاب" aria-pressed="false"><span>👍</span><strong data-reaction-count>0</strong></button>
+            <button class="reaction-btn" type="button" data-reaction="love" aria-label="حب" aria-pressed="false"><span>❤️</span><strong data-reaction-count>0</strong></button>
+            <button class="reaction-btn" type="button" data-reaction="heart" aria-label="قلب" aria-pressed="false"><span>💖</span><strong data-reaction-count>0</strong></button>
+            <button class="reaction-btn" type="button" data-reaction="fire" aria-label="رائع" aria-pressed="false"><span>🔥</span><strong data-reaction-count>0</strong></button>
+            <button class="reaction-btn" type="button" data-reaction="clap" aria-label="تصفيق" aria-pressed="false"><span>👏</span><strong data-reaction-count>0</strong></button>
+            <button class="reaction-btn" type="button" data-reaction="wow" aria-label="مذهل" aria-pressed="false"><span>😮</span><strong data-reaction-count>0</strong></button>
+          </div>
+          <form class="comment-form" id="reactionCommentForm">
+            <input id="reactionCommentInput" type="text" maxlength="500" placeholder="اكتب رأيك أو اقتراحك..." autocomplete="off" required>
+            <button class="btn" type="submit">إرسال</button>
+          </form>
+          <div class="reaction-tools">
+            <button class="reaction-sticker-btn" type="button" id="reactionStickerBtn">إرفاق صورة الإيموجي</button>
+            <button class="btn btn-ghost btn-small" type="button" id="reactionLoginBtn">تسجيل الدخول</button>
+          </div>
+          <p class="reaction-status" id="reactionStatus" aria-live="polite"></p>
+          <div class="comment-list" id="reactionComments"></div>
+        </div>
       </div>
     </section>
 </main>

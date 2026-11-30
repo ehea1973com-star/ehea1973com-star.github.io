@@ -25,6 +25,9 @@
     var script = document.createElement("script");
     script.src = "assets/script.js?v=" + new Date().getTime();
     document.body.appendChild(script);
+    var reactions = document.createElement("script");
+    reactions.src = "assets/reactions.js?v=" + new Date().getTime();
+    document.body.appendChild(reactions);
   }).catch(function () {
     host.innerHTML = "<div class='page-box'><h2>تعذر تحميل القسم</h2><p>افتح <a href='index.html'>الصفحة الرئيسية</a> أو حاول تحديث الصفحة.</p></div>";
   });
