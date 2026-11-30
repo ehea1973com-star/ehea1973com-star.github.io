@@ -1836,3 +1836,101 @@ body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.apps-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+  overflow: visible;
+}
+
+.apps-section[data-expanded="true"] .apps-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  overflow: visible;
+}
+
+@media (max-width: 1023px) {
+  .apps-row {
+    gap: 8px;
+  }
+
+  .apps-row > * {
+    height: auto;
+  }
+
+  .apps-row .app-card {
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 0;
+    padding: 10px 6px;
+    gap: 6px;
+    text-align: center;
+  }
+
+  .apps-row .app-icon {
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    margin: 0 auto;
+    border-radius: 12px;
+  }
+
+  .apps-row .app-icon img {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+  }
+
+  .apps-row .app-body {
+    width: 100%;
+    padding: 4px 0 0 !important;
+  }
+
+  .apps-row .app-title-row {
+    display: block;
+  }
+
+  .apps-row .app-title-row h3 {
+    font-size: 11px;
+    line-height: 1.3;
+  }
+
+  .apps-row .app-title-row h3 a {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  .apps-row .version {
+    display: inline-block;
+    margin-top: 2px;
+    font-size: 9px;
+  }
+
+  .apps-row .app-meta-line {
+    font-size: 10px;
+  }
+
+  .apps-row .app-desc,
+  .apps-row .install-hint {
+    display: none;
+  }
+
+  .apps-row .card-actions {
+    flex-direction: column;
+    gap: 4px;
+    margin-top: 4px;
+    width: 100%;
+  }
+
+  .apps-row .card-actions .btn,
+  .apps-row .card-actions .mini-link {
+    width: 100%;
+    padding: 5px 4px;
+    font-size: 10px;
+    text-align: center;
+  }
+}
