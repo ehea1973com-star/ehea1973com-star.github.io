@@ -1,1 +1,94 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>المعرض ومكتبة الصور | يحيى لتصميم تطبيقات أندرويد</title><meta name="description" content="معرض صور مصنّف: بنات، ملاعب، سيارات، مشاهير، طبيعة، لاعبون، ألعاب، ومدن. صفحة مستقلة لكل قسم مع تكبير وتحميل."><meta name="keywords" content="معرض صور, مكتبة صور, صور بنات, ملاعب كرة قدم, سيارات, مشاهير, مناظر طبيعية, لاعبو كرة قدم, ألعاب, مدن, Yahya Tech, يحيى الحمزة"><meta name="robots" content="index, follow"><link rel="canonical" href="https://ehea1973com-star.github.io/gallery.html"><script src="assets/theme.js?v=20261118-47"></script><link rel="stylesheet" href="assets/style.css?v=20261124-06"><link rel="stylesheet" href="assets/pages.css?v=20261129"><script src="assets/i18n.js?v=20261118-47" defer></script><script src="assets/catalog.js?v=20261126-091437" defer></script><script src="assets/script.js?v=20261124-07" defer></script><script src="assets/audio.js?v=20261118-47" defer></script></head><body data-section="library"><nav class="page-nav"><a href="index.html">الرئيسية</a><a href="apps.html">التطبيقات</a><a href="gallery.html">المعرض</a><a href="search.html">البحث</a><a href="clock.html">الساعة</a><a href="stats.html">الأرقام</a><a href="services.html">الخدمات</a><a href="reverse-engineering.html">الهندسة العكسية</a><a href="live.html">البث</a><a href="about.html">عنّي</a><a href="contact.html">تواصل</a><a href="support.html">الدعم</a><a href="reactions.html">التعليقات</a><a href="go/mt-manager-competitor/">منافس MT Manager</a></nav><main class="page-wrap"><h1 class="page-title">المعرض ومكتبة الصور</h1><p class="page-lead">أقسام صور منفصلة، كل قسم يحمل اسماً واضحاً وصوراً قابلة للتكبير والتحميل.</p><div id="sectionHost"></div></main><script src="assets/section-loader.js?v=20261129"></script></body></html>
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>المعرض ومكتبة الصور | يحيى لتصميم تطبيقات أندرويد</title>
+  <meta name="description" content="معرض صور مصنّف في صفحة مستقلة مع زر دخول ورجوع وتكبير وتحميل.">
+  <meta name="keywords" content="معرض صور, مكتبة صور, صور بنات, ملاعب كرة قدم, سيارات, مشاهير, مناظر طبيعية, لاعبو كرة قدم, ألعاب, مدن, Yahya Tech, يحيى الحمزة">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ehea1973com-star.github.io/gallery.html">
+  <script src="assets/theme.js?v=20261118-47"></script>
+  <link rel="stylesheet" href="assets/style.css?v=20261124-06">
+  <link rel="stylesheet" href="assets/pages.css?v=20261129">
+  <style>
+    [hidden] { display: none !important; }
+    .gallery-landing { min-height: 68vh; display: grid; place-items: center; text-align: center; }
+    .gallery-actions { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 18px; }
+    .gallery-backbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 14px; }
+  </style>
+  <script src="assets/i18n.js?v=20261118-47" defer></script>
+  <script src="assets/catalog.js?v=20261126-091437" defer></script>
+  <script src="assets/audio.js?v=20261118-47" defer></script>
+</head>
+<body>
+  <nav class="page-nav">
+    <a href="index.html">الرئيسية</a>
+    <a href="apps.html">التطبيقات</a>
+    <a href="gallery.html">المعرض</a>
+    <a href="search.html">البحث</a>
+    <a href="clock.html">الساعة</a>
+    <a href="stats.html">الأرقام</a>
+    <a href="services.html">الخدمات</a>
+    <a href="reverse-engineering.html">الهندسة العكسية</a>
+    <a href="live.html">البث</a>
+    <a href="about.html">عنّي</a>
+    <a href="contact.html">تواصل</a>
+    <a href="support.html">الدعم</a>
+    <a href="reactions.html">التعليقات</a>
+    <a href="go/mt-manager-competitor/">منافس MT Manager</a>
+  </nav>
+
+  <main class="page-wrap">
+    <section class="page-box gallery-landing" id="galleryLanding">
+      <div>
+        <span class="eyebrow">معرض مستقل</span>
+        <h1 class="page-title">المعرض ومكتبة الصور</h1>
+        <p class="page-lead">اضغط دخول لفتح تجربة المعرض المنفصلة، ثم استخدم زر الرجوع للخروج منها.</p>
+        <div class="gallery-actions">
+          <button class="btn" type="button" id="galleryEnterBtn">ادخل المعرض</button>
+          <a class="btn btn-ghost" href="index.html">العودة إلى الرئيسية</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery-shell" id="galleryShell" hidden>
+      <div class="gallery-backbar">
+        <button class="btn btn-ghost btn-small" type="button" id="galleryBackBtn">← العودة إلى الدخول</button>
+        <a class="text-link" href="index.html#library">العودة إلى الرئيسية</a>
+      </div>
+      <div class="rich-library" id="galleryCategories"></div>
+    </section>
+  </main>
+
+  <div class="app-modal" id="imageModal" hidden>
+    <div class="app-modal-backdrop" data-image-close></div>
+    <div class="app-modal-panel image-modal-panel" role="dialog" aria-modal="true" aria-labelledby="imageModalTitle">
+      <button class="modal-close" type="button" data-image-close aria-label="إغلاق">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg>
+      </button>
+      <div class="modal-head" style="margin-bottom:8px">
+        <div>
+          <h2 id="imageModalTitle" style="margin:0">المخطط</h2>
+        </div>
+      </div>
+      <div class="image-zoom-toolbar">
+        <button class="btn btn-ghost btn-small" type="button" id="zoomPrevBtn" aria-label="الصورة السابقة">‹ السابق</button>
+        <button class="btn btn-ghost btn-small" type="button" id="zoomOutBtn" aria-label="تصغير">−</button>
+        <span id="zoomLevel" class="zoom-level">100%</span>
+        <button class="btn btn-ghost btn-small" type="button" id="zoomInBtn" aria-label="تكبير">+</button>
+        <button class="btn btn-ghost btn-small" type="button" id="zoomResetBtn">إعادة ضبط</button>
+        <span id="zoomCounter" class="zoom-level" style="min-width:auto"></span>
+        <button class="btn btn-ghost btn-small" type="button" id="zoomNextBtn" aria-label="الصورة التالية">التالي ›</button>
+        <a class="btn btn-ghost btn-small" id="zoomDownloadBtn" href="#" download>تحميل</a>
+      </div>
+      <div id="zoomNavPrompt" class="zoom-nav-prompt" hidden></div>
+      <div class="image-zoom-wrap" id="imageZoomWrap"><img id="imageModalImg" src="" alt=""></div>
+      <p class="modal-description" id="imageModalDesc" style="margin-top:10px"></p>
+    </div>
+  </div>
+
+  <script src="assets/gallery-viewer.js?v=20261130-000000" defer></script>
+  <script src="assets/script.js?v=20261130-000000" defer></script>
+</body>
+</html>
