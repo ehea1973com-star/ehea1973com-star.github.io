@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الشروحات | Yahya Tech</title>
+  <meta name="description" content="شروحات تفصيلية لكل أداة وتطبيق: خطوات عملية وأكواد وملاحظات وصفحات مستقلة لكل شرح.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ehea1973com-star.github.io/explanation.html">
+  <script src="assets/theme.js?v=20261118-47"></script>
+  <link rel="stylesheet" href="assets/style.css?v=20261130-realphotos">
+  <link rel="stylesheet" href="assets/pages.css?v=20261129">
+  <link rel="stylesheet" href="assets/site-polish.css?v=20261130-allgrids">
+  <script src="assets/i18n.js?v=20261118-47" defer></script>
+  <script src="assets/site-time.js?v=20261130-060000" defer></script>
+  <script src="assets/site-polish.js?v=20261130-030000" defer></script>
+</head>
+<body>
+  <nav class="page-nav"><a href="index.html">الرئيسية</a><a href="apps.html">التطبيقات</a><a href="explanation.html">الشروحات</a><a href="reverse-engineering.html">الهندسة العكسية</a><a href="gallery.html">المعرض</a><a href="download.html">التحميل</a></nav>
+  <main class="page-wrap">
+    <h1 class="page-title">الشروحات</h1>
+    <p class="page-lead">كل شرح له صفحة مستقلة فيها الوصف والخطوات والأكواد والملاحظات والتطبيقات المرتبطة.</p>
+    <div id="explanationLoading" class="explanation-state">جارٍ تحميل الشروحات...</div>
+    <section id="explanationIndex" class="explanation-page" hidden>
+      <div id="explanationGrid" class="explanation-grid"></div>
+    </section>
+    <article id="explanationDetail" class="explanation-page explanation-detail" hidden>
+      <span id="explanationCategory" class="eyebrow"></span>
+      <h1 id="explanationTitle"></h1>
+      <p id="explanationSummary" class="explanation-summary"></p>
+      <div id="explanationBlocks"></div>
+      <h2>التطبيقات المرتبطة</h2>
+      <div id="explanationRelated" class="explanation-related"></div>
+      <div class="explanation-actions">
+        <a class="btn" href="explanation.html">كل الشروحات</a>
+        <a class="mini-link" href="apps.html">كل التطبيقات</a>
+        <a class="mini-link" href="index.html">الرئيسية</a>
+      </div>
+    </article>
+    <div id="explanationError" class="explanation-state" hidden>الشرح غير موجود. <a href="explanation.html">ارجع إلى كل الشروحات</a></div>
+  </main>
+  <script>
+  (function () {
+    var loading = document.getElementById("explanationLoading");
+    var indexPanel = document.getElementById("explanationIndex");
+    var detailPanel = document.getElementById("explanationDetail");
+    var errorBox = document.getElementById("explanationError");
+    var grid = document.getElementById("explanationGrid");
+    var blocks = document.getElementById("explanationBlocks");
+    var related = document.getElementById("explanationRelated");
+    var requestedId = "";
+
+    try {
+      requestedId = new URLSearchParams(window.location.search).get("explanation") || "";
+    } catch (error) {
+      var match = /[?&]explanation=([^&]+)/.exec(window.location.search);
+      if (match) {
+        try { requestedId = decodeURIComponent(match[1]); } catch (decodeError) { requestedId = match[1]; }
+      }
+    }
+
+    function el(tag, className, text) {
+      var node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined && text !== null) node.textContent = String(text);
+      return node;
+    }
+
+    function showError() {
+      if (loading) loading.hidden = true;
+      if (indexPanel) indexPanel.hidden = true;
+      if (detailPanel) detailPanel.hidden = true;
+      if (errorBox) errorBox.hidden = false;
+    }
+
+    function renderIndex(items) {
+      if (loading) loading.hidden = true;
+      if (errorBox) errorBox.hidden = true;
+      if (detailPanel) detailPanel.hidden = true;
+      if (indexPanel) indexPanel.hidden = false;
+      if (!grid) return;
+      grid.textContent = "";
+      items.forEach(function (item) {
+        var link = el("a", "explanation-card");
+        link.href = "explanation.html?explanation=" + encodeURIComponent(item.id);
+        link.appendChild(el("span", "tag", item.category || "شرح"));
+        link.appendChild(el("h3", "", item.title || item.id));
+        link.appendChild(el("p", "", item.summary || ""));
+        grid.appendChild(link);
+      });
+    }
+
+    function appendList(title, items, ordered) {
+      if (!items || !items.length) return;
+      blocks.appendChild(el("h2", "", title));
+      var list = el(ordered ? "ol" : "ul");
+      items.forEach(function (item) { list.appendChild(el("li", "", item)); });
+      blocks.appendChild(list);
+    }
+
+    function appendCode(title, items) {
+      if (!items || !items.length) return;
+      blocks.appendChild(el("h2", "", title));
+      items.forEach(function (code) {
+        var pre = el("pre");
+        pre.appendChild(el("code", "", code));
+        blocks.appendChild(pre);
+      });
+    }
+
+    function renderDetail(item) {
+      if (loading) loading.hidden = true;
+      if (errorBox) errorBox.hidden = true;
+      if (indexPanel) indexPanel.hidden = true;
+      if (detailPanel) detailPanel.hidden = false;
+      document.getElementById("explanationCategory").textContent = item.category || "شرح";
+      document.getElementById("explanationTitle").textContent = item.title || item.id;
+      document.getElementById("explanationSummary").textContent = item.summary || "";
+      document.title = (item.title || "شرح") + " | Yahya Tech";
+      blocks.textContent = "";
+      (item.paragraphs || []).forEach(function (paragraph) { blocks.appendChild(el("p", "", paragraph)); });
+      appendList("الخطوات", item.steps, true);
+      appendCode("الأكواد", item.code);
+      appendList("ملاحظات مهمة", item.notes, false);
+      related.textContent = "";
+      (item.relatedApps || []).forEach(function (appId) {
+        var link = el("a", "mini-link", appId);
+        link.href = "app.html?app=" + encodeURIComponent(appId);
+        related.appendChild(link);
+      });
+      if (!(item.relatedApps || []).length) related.textContent = "لا توجد تطبيقات مرتبطة بهذا الشرح.";
+    }
+
+    fetch("data/explanations.json", { cache: "no-store" })
+      .then(function (response) { return response.json(); })
+      .then(function (items) {
+        if (!Array.isArray(items)) { showError(); return; }
+        if (!requestedId) { renderIndex(items); return; }
+        var found = null;
+        items.forEach(function (item) {
+          if (!found && (item.id === requestedId || item.title === requestedId)) found = item;
+        });
+        if (found) renderDetail(found);
+        else showError();
+      })
+      .catch(showError);
+  })();
+  </script>
+</body>
+</html>

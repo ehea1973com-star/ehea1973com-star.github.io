@@ -18,7 +18,7 @@
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png?v=20261124-03">
   <link rel="stylesheet" href="assets/style.css?v=20261130-realphotos">
   <script src="assets/site-time.js?v=20261130-060000" defer></script>
-<link rel="stylesheet" href="assets/site-polish.css?v=20261130-050000">
+<link rel="stylesheet" href="assets/site-polish.css?v=20261130-allgrids">
   <script defer src="assets/site-polish.js?v=20261130-030000"></script>
   </head>
 <body>
@@ -118,14 +118,14 @@
           <div class="icon-card"><img src="assets/tech/icon-security.svg" alt="" loading="lazy"><strong>أمان</strong></div>
         </div>
         <div class="problem-grid" style="margin-bottom:14px">
-          <article class="problem-card"><span class="tag">APK</span><h3>قبل التثبيت</h3><p>تحقق من بصمة SHA-256، وفعّل التثبيت من المصدر عند الحاجة، وتأكد أن التطبيق من مصدر موثوق.</p></article>
-          <article class="problem-card"><span class="tag">تحديث</span><h3>بعد رفع التطبيق</h3><p>قد يحتاج GitHub Pages دقائق للنشر. امسح الكاش من <a href="settings.html">الإعدادات</a> إذا لم يظهر التحديث.</p></article>
+          <article class="problem-card"><span class="tag">APK</span><h3>قبل التثبيت <a class="detail-link" href="explanation.html?explanation=before-install">صفحة الشرح</a></h3><p>تحقق من بصمة SHA-256، وفعّل التثبيت من المصدر عند الحاجة، وتأكد أن التطبيق من مصدر موثوق.</p></article>
+          <article class="problem-card"><span class="tag">تحديث</span><h3>بعد رفع التطبيق <a class="detail-link" href="explanation.html?explanation=after-update">صفحة الشرح</a></h3><p>قد يحتاج GitHub Pages دقائق للنشر. امسح الكاش من <a href="settings.html">الإعدادات</a> إذا لم يظهر التحديث.</p></article>
         </div>
         <div class="code-grid">
-          <article class="code-card"><h3>تحقق SHA-256</h3><pre><code>sha256sum file.apk
+          <article class="code-card"><h3>تحقق SHA-256 <a class="detail-link" href="explanation.html?explanation=sha256-check">صفحة الشرح</a></h3><pre><code>sha256sum file.apk
 # PowerShell:
 Get-FileHash .\file.apk -Algorithm SHA256</code></pre></article>
-          <article class="code-card"><h3>ADB تثبيت</h3><pre><code>adb install -r file.apk
+          <article class="code-card"><h3>ADB تثبيت <a class="detail-link" href="explanation.html?explanation=adb-install">صفحة الشرح</a></h3><pre><code>adb install -r file.apk
 adb devices</code></pre></article>
         </div>
       </div>
@@ -169,7 +169,7 @@ adb devices</code></pre></article>
   <script src="assets/analytics.js?v=20261118-46" defer></script>
   <script src="assets/firebase-config.js?v=20261118-46" defer></script>
   <script src="assets/auth.js?v=20261118-46" defer></script>
-  <script src="assets/catalog.js?v=20261129-220000" defer></script>
+  <script src="assets/catalog.js?v=20261130-allgrids" defer></script>
   <script src="assets/download.js?v=20261129-220000" defer></script>
   <script src="assets/ads.js?v=20261124-06" defer></script>
   <script src="assets/pwa.js?v=20261118-46" defer></script>

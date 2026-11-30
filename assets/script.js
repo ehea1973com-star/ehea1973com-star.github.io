@@ -374,7 +374,7 @@
   var emptyState = document.getElementById("appsEmpty");
   var resultCount = document.getElementById("appsResultCount");
   var activeFilter = "all";
-  var APPS_PER_PAGE = 3;
+  var APPS_PER_PAGE = 8;
   var appsPage = 1;
   var appCountBase = 7;
   var currentShareUrl = window.location.href;

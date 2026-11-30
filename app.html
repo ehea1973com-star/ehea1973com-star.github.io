@@ -10,13 +10,13 @@
   <script src="assets/theme.js?v=20261118-47"></script>
   <link rel="stylesheet" href="assets/style.css?v=20261130-realphotos">
   <link rel="stylesheet" href="assets/pages.css?v=20261129">
-  <link rel="stylesheet" href="assets/site-polish.css?v=20261130-050000">
+  <link rel="stylesheet" href="assets/site-polish.css?v=20261130-allgrids">
   <script src="assets/i18n.js?v=20261118-47" defer></script>
   <script src="assets/site-time.js?v=20261130-060000" defer></script>
   <script src="assets/site-polish.js?v=20261130-030000" defer></script>
 </head>
 <body>
-  <nav class="page-nav"><a href="index.html">الرئيسية</a><a href="apps.html">التطبيقات</a><a href="gallery.html">المعرض</a><a href="download.html">التحميل</a></nav>
+  <nav class="page-nav"><a href="index.html">الرئيسية</a><a href="apps.html">التطبيقات</a><a href="explanation.html">الشروحات</a><a href="gallery.html">المعرض</a><a href="download.html">التحميل</a></nav>
   <main class="page-wrap app-detail-page">
     <div id="appDetailLoading" class="app-detail-state">جارٍ تحميل بيانات التطبيق...</div>
     <section id="appDetail" class="app-detail" hidden>
@@ -39,7 +39,7 @@
     </section>
     <div id="appDetailError" class="app-detail-state" hidden>التطبيق غير موجود. <a href="apps.html">ارجع إلى التطبيقات</a></div>
   </main>
-  <script src="assets/catalog.js?v=20261126-091437"></script>
+  <script src="assets/catalog.js?v=20261130-allgrids"></script>
   <script>
   (function () {
     var loading = document.getElementById("appDetailLoading");
@@ -187,8 +187,18 @@
     }
 
     var apps = [];
-    if (Array.isArray(window.YAHYA_APP_CATALOG)) apps = apps.concat(window.YAHYA_APP_CATALOG);
-    if (Array.isArray(window.YAHYA_APP_CATALOG && window.YAHYA_APP_CATALOG.apps)) apps = apps.concat(window.YAHYA_APP_CATALOG.apps);
+
+    function addCatalog() {
+      if (Array.isArray(window.YAHYA_APP_CATALOG)) apps = apps.concat(window.YAHYA_APP_CATALOG);
+      if (window.YAHYA_APP_CATALOG && Array.isArray(window.YAHYA_APP_CATALOG.apps)) apps = apps.concat(window.YAHYA_APP_CATALOG.apps);
+    }
+
+    function finish(shaText) {
+      addCatalog();
+      var app = resolveApp(apps);
+      if (!app) showError();
+      else render(app, shaText);
+    }
 
     fetch("apps/manifest.json", { cache: "no-store" })
       .then(function (response) { return response.json(); })
@@ -197,16 +207,8 @@
         else if (data && Array.isArray(data.apps)) apps = apps.concat(data.apps);
         return fetch("apps/SHA256SUMS.txt", { cache: "no-store" }).then(function (response) { return response.text(); }).catch(function () { return ""; });
       })
-      .then(function (shaText) {
-        var app = resolveApp(apps);
-        if (!app) showError();
-        else render(app, shaText);
-      })
-      .catch(function () {
-        var app = resolveApp(apps);
-        if (!app) showError();
-        else render(app, "");
-      });
+      .then(finish)
+      .catch(function () { finish(""); });
   })();
   </script>
 </body>
