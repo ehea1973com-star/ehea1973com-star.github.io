@@ -549,6 +549,27 @@ body {
   cursor: pointer;
 }
 
+.omnibox-visits {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 44px;
+  height: 30px;
+  padding: 0 8px;
+  border: 1px solid rgba(167, 139, 250, 0.32);
+  border-radius: 10px;
+  background: rgba(167, 139, 250, 0.1);
+  color: #ddd6fe;
+  font-family: system-ui, Tahoma, Arial, sans-serif;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1;
+  direction: ltr;
+  white-space: nowrap;
+}
+
 .omnibox-time {
   flex: 0 0 auto;
   color: #a5f3fc;
@@ -579,6 +600,13 @@ html[data-theme="light"] .omnibox-pill {
   .global-omnibox-header .nav-btn {
     width: 28px;
     height: 28px;
+  }
+
+  .omnibox-visits {
+    min-width: 38px;
+    height: 28px;
+    padding: 0 6px;
+    font-size: 11px;
   }
 
   .omnibox-time {

@@ -27,6 +27,27 @@
     return String(parseInt(parts[0], 10) || 0) + "." + (parts[1] || "00");
   }
 
+  function visitCount() {
+    var key = "yahya_visited_pages";
+    var list = [];
+    try {
+      list = JSON.parse(window.localStorage.getItem(key) || "[]");
+    } catch (error) {
+      list = [];
+    }
+    if (Object.prototype.toString.call(list) !== "[object Array]") list = [];
+    var page = window.location.pathname || "index.html";
+    if (list.indexOf(page) === -1) {
+      list.push(page);
+      try {
+        window.localStorage.setItem(key, JSON.stringify(list));
+      } catch (error) {
+        void 0;
+      }
+    }
+    return list.length;
+  }
+
   function notify(message) {
     var toast = document.getElementById("toast");
     if (!toast) return;
@@ -111,6 +132,7 @@
       '<button class="search-action" onclick="searchSite()" title="بحث في جوجل">🔍</button>' +
       '</div>' +
       '<button class="nav-btn" onclick="openGoogle()" title="جوجل">🌐</button>' +
+      '<span class="omnibox-visits" title="عدد الصفحات التي زرتها">📄 ' + visitCount() + '</span>' +
       '<span class="omnibox-time">' + timeText() + ' الآن</span>' +
       '<button class="nav-btn" onclick="copyCurrentUrl()" title="نسخ الرابط">🔗</button>';
     document.body.insertBefore(header, document.body.firstChild);
