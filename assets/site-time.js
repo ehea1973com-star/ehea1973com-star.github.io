@@ -1,5 +1,15 @@
 (function () {
   var TIME_ZONE = "Asia/Damascus";
+  var BASE = (function () {
+    var script = document.currentScript || (function () {
+      var scripts = document.getElementsByTagName("script");
+      return scripts[scripts.length - 1];
+    }());
+    if (script && script.src) {
+      return script.src.replace(/assets\/site-time\.js(?:\?[^#]*)?$/, "");
+    }
+    return window.location.href.replace(/[^/]*$/, "");
+  }());
 
   function timeText() {
     var value;
@@ -20,24 +30,65 @@
     return hour + "." + minute;
   }
 
+  function go(input) {
+    var query = input.value.replace(/^\s+|\s+$/g, "");
+    if (!query) return;
+    if (/^https?:\/\//i.test(query)) {
+      window.location.href = query;
+    } else if (/^(?:www\.|[^\s]+\.[^\s]+\/[^\s]*$)/i.test(query)) {
+      window.location.href = "https://" + query;
+    } else {
+      window.location.href = BASE + "search.html?q=" + encodeURIComponent(query);
+    }
+  }
+
   function init() {
     if (!document.body || document.querySelector(".site-time-bar")) return;
     var bar = document.createElement("div");
     bar.className = "site-time-bar";
-    bar.setAttribute("role", "status");
-    bar.style.cssText = "position:sticky;top:0;z-index:9999;width:100%;height:28px;display:flex;align-items:center;justify-content:center;gap:6px;background:rgba(5,9,20,0.94);border-bottom:1px solid rgba(34,211,238,0.25);color:#e8f6ff;font:700 12px/1 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;letter-spacing:0.2px;backdrop-filter:blur(10px)";
-    var value = document.createElement("span");
-    value.dir = "ltr";
-    value.textContent = timeText();
-    var label = document.createElement("span");
-    label.textContent = "الآن";
-    bar.appendChild(value);
-    bar.appendChild(label);
+    bar.setAttribute("role", "search");
+
+    var home = document.createElement("a");
+    home.className = "site-bar-home";
+    home.href = BASE + "index.html";
+    home.innerHTML = '<span aria-hidden="true">⌂</span><span>الرئيسية</span>';
+
+    var form = document.createElement("form");
+    form.className = "site-bar-search";
+    var input = document.createElement("input");
+    input.type = "search";
+    input.placeholder = "ابحث في الموقع أو الصق رابطاً...";
+    input.setAttribute("aria-label", "بحث سريع");
+    var button = document.createElement("button");
+    button.type = "submit";
+    button.textContent = "اذهب";
+    form.appendChild(input);
+    form.appendChild(button);
+    if (form.addEventListener) {
+      form.addEventListener("submit", function (event) {
+        if (event.preventDefault) event.preventDefault();
+        go(input);
+      });
+    } else {
+      form.attachEvent("onsubmit", function () {
+        go(input);
+        return false;
+      });
+    }
+
+    var time = document.createElement("span");
+    time.className = "site-bar-time";
+    time.dir = "ltr";
+    time.textContent = timeText() + " الآن";
+
+    bar.appendChild(home);
+    bar.appendChild(form);
+    bar.appendChild(time);
     document.body.insertBefore(bar, document.body.firstChild);
 
     var headers = document.querySelectorAll(".site-header,.page-nav");
     for (var index = 0; index < headers.length; index += 1) {
-      headers[index].style.top = "28px";
+      headers[index].style.top = "32px";
     }
   }
 
@@ -46,4 +97,4 @@
   } else {
     init();
   }
-})();
+}());
