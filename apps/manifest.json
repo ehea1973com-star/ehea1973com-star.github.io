@@ -1,6 +1,21 @@
 {
   "apps": [
     {
+      "name": "محرر يحيى Pro IDE",
+      "package": "com.yahya.proide",
+      "version": "2.0.9",
+      "description": "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.",
+      "category": "tools",
+      "filename": "com.yahya.proide-v2.0.9.apk",
+      "size": 42662,
+      "sha256": "1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4",
+      "updatedAt": "2026-12-01T00:00:00.000Z",
+      "icon": "assets/uploads/com.yahya.proide.png",
+      "screenshots": [],
+      "download": "apps/com.yahya.proide-v2.0.9.apk",
+      "type": "APK"
+    },
+    {
       "name": "محرر التطبيقات",
       "package": "com.gmail.heagoo.apkeditor.pro",
       "version": "4.2",
