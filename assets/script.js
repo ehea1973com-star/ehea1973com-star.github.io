@@ -689,6 +689,7 @@
     image.height = 64;
     image.loading = "lazy";
     image.decoding = "async";
+    image.onerror = function () { this.onerror = null; this.src = "assets/icons/system.svg"; };
     icon.appendChild(image);
 
     var body = appElement("div", "app-body");
@@ -700,28 +701,20 @@
     titleRow.appendChild(heading);
     body.appendChild(titleRow);
 
-    var metaLine = appElement("p", "app-meta-line");
+    var metaLine = appElement("p", "app-meta app-meta-line");
     var metaParts = [
       "v" + String(app.version || "1.0").replace(/^v/i, ""),
-      app.size || "",
-      app.categoryLabel || categoryLabel(app.category),
-      app.price || "مجاني"
+      app.size || ""
     ].filter(Boolean);
-    metaParts.forEach(function (part, index) {
-      if (index) metaLine.appendChild(appElement("span", "meta-dot", "•"));
-      metaLine.appendChild(appElement("span", "", part));
-    });
+    metaLine.textContent = metaParts.join(" • ");
     body.appendChild(metaLine);
     body.appendChild(appElement("p", "app-desc", app.description || ""));
 
     var actions = appElement("div", "card-actions");
-    var downloadLink = appElement("a", "btn btn-small", t("action.downloadApk", "تحميل APK"));
+    var downloadLink = appElement("a", "btn btn-small btn-download", t("action.downloadApk", "تحميل APK"));
     downloadLink.href = app.download || ("apps/" + app.id + ".apk");
     downloadLink.setAttribute("data-i18n", "action.downloadApk");
-    var detailsLink = appElement("a", "mini-link app-details", t("apps.detailOlder", "التفاصيل والنسخ الأقدم"));
-    detailsLink.href = appDetailUrl(app.id);
     actions.appendChild(downloadLink);
-    actions.appendChild(detailsLink);
     body.appendChild(actions);
 
     card.appendChild(icon);
@@ -835,7 +828,7 @@
     if (!app || !app.name) return null;
     var filename = String(app.filename || "");
     var downloadUrl = String(app.download || app.downloadUrl || app.url || "");
-    var isExternal = /^https?:\/\//i.test(downloadUrl) || /^https?:\/\//i.test(filename) || !!app.external;
+    var isExternal = /^https?:\/\//i.test(downloadUrl) || /^https?:\/\//i.test(filename);
     if (!isExternal && !isAppFileName(filename)) return null;
     var shareKey = app.package || app.name;
     var appId = app.package || app.id || app.name;

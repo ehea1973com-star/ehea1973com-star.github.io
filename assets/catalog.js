@@ -11,7 +11,6 @@ window.YAHYA_APP_CATALOG = [
     iconClass: "icon-cyan",
     description: "أداة تشخيص هواتف أوفلاين: USB/OTG، الحساسات، الصوت، Fastboot، وموسوعة 31 عطلًا بمخططات داخلية تفاعلية.",
     download: "apps/SmartPhoneDetective-v1.3.1.apk",
-    external: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
     activation: {
       price: 25,
       whatsapp: "https://wa.me/963935150431",
@@ -46,7 +45,6 @@ window.YAHYA_APP_CATALOG = [
     iconClass: "icon-violet",
     description: "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
     download: "apps/YahyaManager2-v2.0.0-release.apk",
-    external: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
     type: "APK"
   },
   {
@@ -60,8 +58,7 @@ window.YAHYA_APP_CATALOG = [
     icon: "assets/icons/repair.svg",
     iconClass: "icon-rose",
     description: "تطبيق إصلاح وبث مباشر مستقل، مع محادثة داخل الفيديو وتحسينات اتصال TURN.",
-    download: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases/download/v1.6.1/Yahya-1.6.1.apk",
-    external: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases/tag/v1.6.1",
+    download: "apps/Yahya-1.6.1.apk",
     type: "APK"
   },
   {

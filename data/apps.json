@@ -23,7 +23,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets/uploads/com.gmail.heagoo.apkeditor.pro.jpg",
+      "icon": "assets/icons/system.svg",
       "iconClass": "icon-cyan",
       "description": "تحرير التطبيقات عربي إنكليزي   \nمحرر APK",
       "features": [
@@ -60,7 +60,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets/uploads/com.yahya.universalcopy.jpg",
+      "icon": "assets/icons/system.svg",
       "iconClass": "icon-cyan",
       "description": "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
       "features": [
@@ -438,7 +438,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets/uploads/com.yahya.app912681.jpg",
+      "icon": "assets/icons/system.svg",
       "iconClass": "icon-cyan",
       "description": "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
       "features": [
@@ -928,14 +928,13 @@
         "تطبيق إصلاح وبث مباشر مستقل",
         "مع محادثة داخل الفيديو وتحسينات اتصال TURN"
       ],
-      "download": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases/download/v1.6.1/Yahya-1.6.1.apk",
+      "download": "apps/Yahya-1.6.1.apk",
       "sha256": "",
       "screenshots": [
         "assets/uploads/screens/yahya-repairlive-1795072156910-1.jpg",
         "assets/uploads/screens/yahya-repairlive-1795072156910-2.jpg"
       ],
       "updatedAt": "2026-11-19",
-      "external": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases/tag/v1.6.1",
       "type": "APK",
       "activation": null,
       "releases": [
@@ -944,7 +943,7 @@
           "date": "2026-11-19",
           "size": "13.4 MB",
           "file": "Yahya-1.6.1.apk",
-          "url": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases/download/v1.6.1/Yahya-1.6.1.apk",
+          "url": "apps/Yahya-1.6.1.apk",
           "sha256": ""
         }
       ]
