@@ -4,7 +4,7 @@
   var BRANCH = "main";
   var API = "https://api.github.com/repos/" + OWNER + "/" + REPO + "/contents/";
   var TOKEN_KEY = "yahya_site_upload_token";
-  var MAX_SIZE = 25 * 1024 * 1024;
+  var MAX_SIZE = 100 * 1024 * 1024;
   var MAX_SCREENSHOTS = 3;
   var MAX_SCREENSHOT_SIZE = 1024 * 1024;
   var CATEGORY_NAMES = {
@@ -384,6 +384,158 @@
     );
   }
 
+  function mergeIntoArray(arr, app, kind) {
+    if (!Array.isArray(arr)) return arr;
+    var idx = -1;
+    for (var i = 0; i < arr.length; i += 1) {
+      var item = arr[i];
+      if (!item) continue;
+      if ((item.package && item.package === app.package) || (item.id && item.id === app.id) || (item.name && item.name === app.name)) { idx = i; break; }
+    }
+    var base = idx >= 0 ? arr[idx] : {};
+    var next = Object.assign({}, base);
+    if (kind === "catalog") {
+      next.id = next.id || app.id || app.package;
+      next.name = app.name;
+      next.version = app.version;
+      next.size = app.size;
+      next.platform = next.platform || "Android 5.0+";
+      next.languages = next.languages || "عربي / English";
+      next.category = app.category || next.category || "tools";
+      next.icon = app.icon || next.icon || "assets/icons/system.svg";
+      next.iconClass = next.iconClass || "icon-cyan";
+      next.description = app.description || next.description || "";
+      next.download = app.download || app.downloadUrl || next.download || "";
+      next.sha256 = app.sha256 || next.sha256 || "";
+      next.type = next.type || "APK";
+    } else {
+      next.id = next.id || app.id || app.package;
+      next.name = app.name;
+      next.version = app.version;
+      next.size = app.size;
+      next.icon = app.icon || next.icon || "assets/icons/system.svg";
+      next.shortDesc = next.shortDesc || (app.description || "").slice(0, 120);
+      next.fullDesc = app.description || next.fullDesc || "";
+      next.downloadUrl = app.download || app.downloadUrl || next.downloadUrl || "";
+      next.category = app.category || next.category || "tools";
+      next.package = app.package || next.package || "";
+      next.sha256 = app.sha256 || next.sha256 || "";
+      next.oldVersions = next.oldVersions || [];
+    }
+    if (idx >= 0) arr[idx] = next;
+    else arr.unshift(next);
+    return arr;
+  }
+
+  async function syncSiteData(app, token) {
+    var results = [];
+    try {
+      var dataFile = await getFile("data/apps.json", token);
+      if (dataFile) {
+        var dataObj = JSON.parse(decodeContent(dataFile));
+        if (dataObj && Array.isArray(dataObj.apps)) {
+          var cat = dataObj.categories || null;
+          var dataEntry = {
+            id: app.id || app.package,
+            name: app.name,
+            package: app.package,
+            developer: app.developer || "يحيى الحمزة",
+            category: app.category || "tools",
+            categoryLabel: (CATEGORY_NAMES[app.category] || app.category || "أدوات"),
+            version: app.version,
+            size: app.size,
+            sizeBytes: app.sizeBytes || 0,
+            platform: "Android 5.0+",
+            languages: "عربي/English",
+            price: "مجاني",
+            icon: app.icon,
+            iconClass: "icon-cyan",
+            description: app.description || "",
+            features: app.features || [],
+            download: app.download,
+            sha256: app.sha256,
+            screenshots: Array.isArray(app.screenshots) ? app.screenshots : [],
+            updatedAt: (app.updatedAt || new Date().toISOString()).slice(0, 10),
+            external: "",
+            type: "APK",
+            activation: null,
+            releases: [{ version: app.version, date: (app.updatedAt || new Date().toISOString()).slice(0, 10), size: app.size, file: app.filename || "", url: app.download, sha256: app.sha256 }]
+          };
+          var matched = false;
+          for (var i = 0; i < dataObj.apps.length; i += 1) {
+            var cur = dataObj.apps[i];
+            if (cur && (cur.package === app.package || cur.id === app.id)) {
+              var merged = Object.assign({}, cur, dataEntry);
+              merged.id = cur.id || dataEntry.id;
+              if (!merged.external && cur.external) merged.external = cur.external;
+              if (merged.activation == null && cur.activation != null) merged.activation = cur.activation;
+              if ((!merged.features || !merged.features.length) && cur.features && cur.features.length) merged.features = cur.features;
+              var releases = Array.isArray(cur.releases) ? cur.releases.slice() : [];
+              var hasRel = releases.some(function (r) { return r && String(r.version) === String(app.version); });
+              if (!hasRel && app.version) releases.unshift(dataEntry.releases[0]);
+              merged.releases = releases;
+              dataObj.apps[i] = merged;
+              matched = true;
+              break;
+            }
+          }
+          if (!matched) dataObj.apps.unshift(dataEntry);
+          if (cat) dataObj.categories = cat;
+          var text = JSON.stringify(dataObj, null, 2) + "\n";
+          await putFile("data/apps.json", encodeText(text), "Sync data/apps.json: " + app.name, dataFile.sha, token);
+          results.push("data/apps.json");
+        }
+      }
+    } catch (e) { results.push("data/apps.json (فشل)"); }
+
+    try {
+      var catFile = await getFile("assets/catalog.js", token);
+      if (catFile) {
+        var catText = decodeContent(catFile);
+        var m = /window\.YAHYA_APP_CATALOG\s*=\s*(\[[\s\S]*?\])\s*;?/.exec(catText);
+        if (m) {
+          var catArr = new Function("return (" + m[1] + ");")();
+          catArr = mergeIntoArray(catArr, app, "catalog");
+          var newCat = catText.replace(m[1], JSON.stringify(catArr, null, 2));
+          await putFile("assets/catalog.js", encodeText(newCat), "Sync catalog.js: " + app.name, catFile.sha, token);
+          results.push("assets/catalog.js");
+        }
+      }
+    } catch (e) { results.push("assets/catalog.js (فشل)"); }
+
+    try {
+      var inlineFile = await getFile("assets/apps-inline.js", token);
+      if (inlineFile) {
+        var inlineText = decodeContent(inlineFile);
+        var mi = /(const|var|let)\s+appsData\s*=\s*(\[[\s\S]*?\])\s*;?/.exec(inlineText);
+        if (mi) {
+          var inlineArr = new Function("return (" + mi[2] + ");")();
+          inlineArr = mergeIntoArray(inlineArr, app, "inline");
+          var newInline = inlineText.replace(mi[2], JSON.stringify(inlineArr, null, 2));
+          await putFile("assets/apps-inline.js", encodeText(newInline), "Sync apps-inline.js: " + app.name, inlineFile.sha, token);
+          results.push("assets/apps-inline.js");
+        }
+      }
+    } catch (e) { results.push("assets/apps-inline.js (فشل)"); }
+
+    var stamp = "cb" + Date.now();
+    var pages = ["index.html", "sections.html", "apps.html", "app.html"];
+    for (var p = 0; p < pages.length; p += 1) {
+      try {
+        var pageFile = await getFile(pages[p], token);
+        if (!pageFile) continue;
+        var pageText = decodeContent(pageFile);
+        var nextText = pageText.replace(/(assets\/(?:catalog|apps-inline)\.js\?v=)[^"']+/g, "$1" + stamp);
+        if (nextText !== pageText) {
+          await putFile(pages[p], encodeText(nextText), "Bust cache: " + pages[p], pageFile.sha, token);
+          results.push(pages[p] + " (cache)");
+        }
+      } catch (e) { results.push(pages[p] + " (كاش فشل)"); }
+    }
+
+    return results;
+  }
+
   if (clearToken) {
     clearToken.addEventListener("click", function () {
       persistToken("");
@@ -411,15 +563,16 @@
       : [];
 
     if (!token) return setStatus("أدخل GitHub Token أولًا.", "error");
-    if (!name) return setStatus("أدخل اسم التطبيق.", "error");
-    if (!packageName) return setStatus("أدخل اسم الحزمة.", "error");
-    if (!slug(packageName)) return setStatus("اسم الحزمة يحتوي رموزًا غير صالحة.", "error");
-    if (!version) return setStatus("أدخل إصدار التطبيق.", "error");
-    if (!slug(version)) return setStatus("الإصدار يحتوي رموزًا غير صالحة.", "error");
     if (!file) return setStatus("اختر ملف APK.", "error");
     if (!/\.apk$/i.test(file.name)) return setStatus("الملف يجب أن يكون بصيغة APK.", "error");
+    var baseName = String(file.name).replace(/\.apk$/i, "").replace(/[_\s]+/g, "-");
+    if (!name) name = baseName || "تطبيق جديد";
+    if (!packageName) packageName = "com.yahya." + (slug(baseName) || ("app" + Date.now()));
+    if (!version) version = "1.0";
+    if (!slug(packageName)) packageName = "com.yahya." + Date.now();
+    if (!slug(version)) version = "1.0";
     if (file.size > MAX_SIZE) {
-      return setStatus("حجم الملف أكبر من 25 MB. استخدم GitHub Releases لهذا الملف.", "error");
+      return setStatus("حجم الملف أكبر من 100 MB. استخدم GitHub Releases لهذا الملف.", "error");
     }
     if (iconFile) {
       var iconExtension = iconFile.name.split(".").pop().toLowerCase();
@@ -474,16 +627,15 @@
       if (iconFile) {
         setStatus("جارٍ رفع أيقونة التطبيق...");
         var iconExtension = iconFile.name.split(".").pop().toLowerCase();
-        var iconName = slug(packageName) + "." + iconExtension;
+        var iconName = slug(packageName) + "-" + Date.now() + "." + iconExtension;
         iconPath = "assets/uploads/" + iconName;
         var iconBuffer = await readFile(iconFile);
         var iconBase64 = bytesToBase64(new Uint8Array(iconBuffer));
-        var existingIcon = await getFile(iconPath, token);
         await putFile(
           iconPath,
           iconBase64,
           "Upload icon for " + name,
-          existingIcon ? existingIcon.sha : null,
+          null,
           token
         );
       }
@@ -499,7 +651,7 @@
           var shotFile = screenshotFiles[shotFileIndex];
           setStatus("جارٍ تجهيز لقطة الشاشة " + (shotFileIndex + 1) + " (720×1648)...");
           var processedShot = await resizeScreenshotTo720x1648(shotFile);
-          var shotName = slug(packageName) + "-" + (shotFileIndex + 1) + "." + (processedShot.ext || "jpg");
+          var shotName = slug(packageName) + "-" + Date.now() + "-" + (shotFileIndex + 1) + "." + (processedShot.ext || "jpg");
           var shotPath = "assets/uploads/screens/" + shotName;
           setStatus("جارٍ رفع لقطة الشاشة " + (shotFileIndex + 1) + " من " + screenshotFiles.length + "...");
           var existingShot = await getFile(shotPath, token);
@@ -544,6 +696,25 @@
       setStatus("جارٍ تحديث بصمات SHA-256...");
       await updateChecksums(filename, hash, token);
 
+      setStatus("جارٍ مزامنة الصفحة الرئيسية وتفاصيل التطبيق...");
+      var synced = await syncSiteData({
+        id: "app-" + slug(packageName),
+        name: name,
+        package: packageName,
+        version: version,
+        size: formatSize(file.size),
+        sizeBytes: file.size,
+        category: category,
+        icon: iconPath,
+        description: description,
+        features: [],
+        download: "apps/" + filename,
+        filename: filename,
+        sha256: hash,
+        screenshots: screenshots,
+        updatedAt: new Date().toISOString()
+      }, token);
+
       if (saveToken && saveToken.checked) window.localStorage.setItem(TOKEN_KEY, token);
       else window.localStorage.removeItem(TOKEN_KEY);
 
@@ -553,6 +724,7 @@
         "الحجم: " + formatSize(file.size) + "\n" +
         "لقطات الشاشة: " + screenshots.length + "\n" +
         "SHA-256: " + hash + "\n" +
+        "مزامنة: " + synced.join("، ") + "\n" +
         "انتظر دقيقة تقريبًا ثم افتح الصفحة الرئيسية.",
         "ok"
       );
@@ -685,12 +857,11 @@
         if (!/^(png|jpe?g|webp|svg)$/.test(ext)) throw new Error("الأيقونة يجب أن تكون PNG أو JPG أو WEBP أو SVG.");
         if (iconFile.size > 1024 * 1024) throw new Error("حجم الأيقونة أكبر من 1 MB.");
         var slugKey = slug(app.package || app.id || app.name || "app") || "app";
-        iconPath = "assets/uploads/" + slugKey + "." + ext;
+        iconPath = "assets/uploads/" + slugKey + "-" + Date.now() + "." + ext;
         setEditStatus("جارٍ رفع الأيقونة...", "");
         var buf = await readFile(iconFile);
         var b64 = bytesToBase64(new Uint8Array(buf));
-        var existingIcon = await getFile(iconPath, token);
-        await putFile(iconPath, b64, "Update icon for " + (app.name || slugKey), existingIcon ? existingIcon.sha : null, token);
+        await putFile(iconPath, b64, "Update icon for " + (app.name || slugKey), null, token);
       }
 
       setEditStatus("جارٍ تحديث قائمة التطبيقات...", "");
@@ -737,9 +908,29 @@
       }
       var manifestText = JSON.stringify({ apps: manifest.apps }, null, 2) + "\n";
       await putFile("apps/manifest.json", encodeText(manifestText), "Update app details: " + (app.name || key), manifest.file ? manifest.file.sha : null, token);
+
+      setEditStatus("جارٍ مزامنة كل صفحات الموقع...", "");
+      var synced = await syncSiteData({
+        id: entry.id || app.id || entry.package || app.package || key,
+        name: entry.name || app.name || key,
+        package: entry.package || app.package || "",
+        version: entry.version || app.version || "1.0",
+        size: (typeof entry.size === "number" ? formatSize(entry.size) : (app.size || "")),
+        sizeBytes: (typeof entry.size === "number" ? entry.size : 0),
+        category: entry.category || app.category || "tools",
+        icon: iconPath,
+        description: newDesc,
+        features: app.features || [],
+        download: entry.download || app.download || (entry.filename ? "apps/" + entry.filename : (app.filename ? "apps/" + app.filename : "")),
+        filename: entry.filename || app.filename || "",
+        sha256: entry.sha256 || app.sha256 || "",
+        screenshots: Array.isArray(entry.screenshots) ? entry.screenshots : (Array.isArray(app.screenshots) ? app.screenshots : []),
+        updatedAt: entry.updatedAt || new Date().toISOString()
+      }, token);
+
       app.description = newDesc; app.icon = iconPath;
       if (editIconPreview) editIconPreview.src = iconPath;
-      setEditStatus("تم حفظ التعديلات لـ " + (app.name || key) + ". قد تحتاج الصفحة الرئيسية دقيقة أو اثنتين لتظهر التغييرات بعد نشر GitHub Pages.", "ok");
+      setEditStatus("تم حفظ التعديلات لـ " + (app.name || key) + " وتحديث بقية الصفحات.\nالمزامنة: " + synced.join("، ") + "\nقد تحتاج دقيقة أو دقيقتين بعد نشر GitHub Pages.", "ok");
       editLoaded = false;
     } catch (err) {
       setEditStatus("فشل الحفظ: " + (err && err.message ? err.message : String(err)), "error");
