@@ -255,7 +255,7 @@ const appsData = [
     name: "Yahya Manager 2",
     version: "v2.0.0",
     size: "3.9 MB",
-    icon: "assets/icons/manager.svg",
+    icon: "assets/uploads/yahya-manager-2-1796219092264.png",
     shortDesc: "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
     fullDesc: "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.\n\nالمميزات:\n- أدوات إدارة وتشخيص متقدمة للأجهزة\n- مع واجهة تقنية موجهة للمستخدم المتقدم\n\nالمنصة: Android 8.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
     downloadUrl: "apps/YahyaManager2-v2.0.0-release.apk",

@@ -56,7 +56,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 8.0+",
     languages: "عربي / English",
     category: "tools",
-    icon: "assets/icons/manager.svg",
+    icon: "assets/uploads/yahya-manager-2-1796219092264.png",
     iconClass: "icon-violet",
     description: "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
     download: "apps/YahyaManager2-v2.0.0-release.apk",

@@ -920,7 +920,7 @@
       "platform": "Android 8.0+",
       "languages": "عربي \/ English",
       "price": "مجاني",
-      "icon": "assets\/icons\/manager.svg",
+      "icon": "assets\/uploads\/yahya-manager-2-1796219092264.png",
       "iconClass": "icon-violet",
       "description": "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
       "features": [
@@ -934,7 +934,7 @@
         "assets\/uploads\/screens\/yahya-manager-2-1795071957577-2.jpg",
         "assets\/uploads\/screens\/yahya-manager-2-1795071957577-3.jpg"
       ],
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-02",
       "external": "https:\/\/github.com\/ehea1973com-star\/Yahya-Editor-Android-2\/releases",
       "type": "APK",
       "activation": null,
