@@ -217,8 +217,8 @@
         "assets/uploads/screens/com.yahya.app629650-1795012581487-2.jpg",
         "assets/uploads/screens/com.yahya.app629650-1795012581487-3.jpg"
       ],
-      "sha256": "c14e8297ebe071277fed32f34c0bfd0a82353735c788e74bfd71d4fbeb3ec454",
-      "size": 156658,
+      "sha256": "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d",
+      "size": 168946,
       "updatedAt": "2026-11-18T14:36:30.964Z",
       "version": "1.0"
     },
@@ -242,7 +242,7 @@
     {
       "category": "tools",
       "description": "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
-      "filename": "yahya-manager-2.apk",
+      "filename": "YahyaManager2-v2.0.0-release.apk",
       "icon": "assets/icons/manager.svg",
       "name": "Yahya Manager 2",
       "package": "Yahya Manager 2",
@@ -251,15 +251,15 @@
         "assets/uploads/screens/yahya-manager-2-1795071957577-2.jpg",
         "assets/uploads/screens/yahya-manager-2-1795071957577-3.jpg"
       ],
-      "sha256": "",
-      "size": 0,
+      "sha256": "fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
+      "size": 4041279,
       "updatedAt": "2026-11-19T07:06:06.818Z",
       "version": "2.0.0"
     },
     {
       "category": "tools",
       "description": "تطبيق إصلاح وبث مباشر مستقل، مع محادثة داخل الفيديو وتحسينات اتصال TURN.",
-      "filename": "yahya-repairlive.apk",
+      "filename": "Yahya-1.6.1.apk",
       "icon": "assets/icons/repair.svg",
       "name": "Yahya RepairLive",
       "package": "Yahya RepairLive",
@@ -267,15 +267,15 @@
         "assets/uploads/screens/yahya-repairlive-1795072156910-1.jpg",
         "assets/uploads/screens/yahya-repairlive-1795072156910-2.jpg"
       ],
-      "sha256": "",
-      "size": 0,
+      "sha256": "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16",
+      "size": 14040200,
       "updatedAt": "2026-11-19T07:09:29.859Z",
       "version": "1.6.1"
     },
     {
       "category": "security",
       "description": "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
-      "filename": "yahya-shield.apk",
+      "filename": "YahyaShield-v2.0-system.apk",
       "icon": "assets/icons/shield.svg",
       "name": "Yahya Shield",
       "package": "Yahya Shield",
@@ -284,15 +284,15 @@
         "assets/uploads/screens/yahya-shield-1795072462893-2.jpg",
         "assets/uploads/screens/yahya-shield-1795072462893-3.jpg"
       ],
-      "sha256": "",
-      "size": 0,
+      "sha256": "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
+      "size": 7540527,
       "updatedAt": "2026-11-19T07:14:46.369Z",
       "version": "2.0"
     },
     {
       "category": "security",
       "description": "دليل استعادة وحماية الحسابات: خطوات استعادة منظمة، قائمة تحقق للمصادقة الثنائية، نصائح أمان، دليل أوفلاين.",
-      "filename": "yahya-account-help.apk",
+      "filename": "YahyaAccountHelp-v2.0-system.apk",
       "icon": "assets/icons/account.svg",
       "name": "Yahya Account Help",
       "package": "Yahya Account Help",
@@ -301,8 +301,8 @@
         "assets/uploads/screens/yahya-account-help-1795072643703-2.jpg",
         "assets/uploads/screens/yahya-account-help-1795072643703-3.jpg"
       ],
-      "sha256": "",
-      "size": 0,
+      "sha256": "8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7",
+      "size": 7536067,
       "updatedAt": "2026-11-19T07:17:40.722Z",
       "version": "2.0"
     },
@@ -339,6 +339,7 @@
       "category": "tools",
       "description": "استوديو يحيى: محرر فيديو وصور وصوت، قوالب جاهزة، ضاغط فيديو، ثيمات خشبية وبلورية، وحفظ مباشر في المعرض.",
       "filename": "com.yahya.studio-v1.0.66.apk",
+      "icon": "assets/icons/system.svg",
       "name": "استوديو يحيى",
       "package": "com.yahya.studio",
       "sha256": "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",

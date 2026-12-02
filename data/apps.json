@@ -64,13 +64,13 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets/icons/system.svg",
+      "icon": "assets/uploads/com.gmail.heagoo.apkeditor.pro.jpg",
       "iconClass": "icon-cyan",
       "description": "تحرير التطبيقات عربي إنكليزي   \nمحرر APK",
       "features": [
         "تحرير التطبيقات عربي إنكليزي"
       ],
-      "download": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+      "download": "apps/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
       "sha256": "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda",
       "screenshots": [],
       "updatedAt": "2026-11-24",
@@ -83,7 +83,7 @@
           "date": "",
           "size": "5.7 MB",
           "file": "com.gmail.heagoo.apkeditor.pro-v4.2.apk",
-          "url": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+          "url": "apps/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
           "sha256": "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda"
         }
       ]
@@ -101,13 +101,13 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets/icons/system.svg",
+      "icon": "assets/uploads/com.yahya.universalcopy.jpg",
       "iconClass": "icon-cyan",
       "description": "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
       "features": [
         "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي"
       ],
-      "download": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+      "download": "apps/com.yahya.universalcopy-v1.9.1.apk",
       "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
       "screenshots": [],
       "updatedAt": "2026-11-23",
@@ -120,7 +120,7 @@
           "date": "",
           "size": "43.3 MB",
           "file": "com.yahya.universalcopy-v1.9.1.apk",
-          "url": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+          "url": "apps/com.yahya.universalcopy-v1.9.1.apk",
           "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf"
         }
       ]
@@ -421,7 +421,7 @@
           "date": "",
           "size": "",
           "file": "com.yahya.apkeditor.pro-v5.9.apk",
-          "url": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+          "url": "apps/com.yahya.apkeditor.pro-v5.9.apk",
           "sha256": "8886e8796ef9144bf82d2e43087661586139934b4a0ab2578f6955f6c3b2c170"
         },
         {
@@ -429,7 +429,7 @@
           "date": "",
           "size": "",
           "file": "com.yahya.apkeditor.pro-v5.8.apk",
-          "url": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+          "url": "apps/com.yahya.apkeditor.pro-v5.8.apk",
           "sha256": "d22a210365f9b90d3028d9535b7a5aca905de33447ad17e40bc6b829e68ceb79"
         },
         {
@@ -479,7 +479,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets/icons/system.svg",
+      "icon": "assets/uploads/com.yahya.app912681.jpg",
       "iconClass": "icon-cyan",
       "description": "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
       "features": [
@@ -488,7 +488,7 @@
         "تركيز باللمس",
         "فلاتر ومحرر صور وفيديو"
       ],
-      "download": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+      "download": "apps/com.yahya.app912681-v1.1-fixed.apk",
       "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
       "screenshots": [],
       "updatedAt": "2026-11-23",
@@ -501,7 +501,7 @@
           "date": "2026-11-23",
           "size": "48 KB",
           "file": "com.yahya.app912681-v1.1-fixed.apk",
-          "url": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+          "url": "apps/com.yahya.app912681-v1.1-fixed.apk",
           "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f"
         }
       ]
@@ -808,8 +808,8 @@
       "category": "tools",
       "categoryLabel": "أدوات",
       "version": "1.0",
-      "size": "153 KB",
-      "sizeBytes": 156658,
+      "size": "165 KB",
+      "sizeBytes": 168946,
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
@@ -820,7 +820,7 @@
         "ينسخ ويشارك التطبيقات ويثبت APK"
       ],
       "download": "apps/com.yahya.app629650-v1.0.apk",
-      "sha256": "c14e8297ebe071277fed32f34c0bfd0a82353735c788e74bfd71d4fbeb3ec454",
+      "sha256": "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d",
       "screenshots": [
         "assets/uploads/screens/com.yahya.app629650-1795012581487-1.jpg",
         "assets/uploads/screens/com.yahya.app629650-1795012581487-2.jpg",
@@ -834,10 +834,10 @@
         {
           "version": "1.0",
           "date": "2026-11-18",
-          "size": "153 KB",
+          "size": "165 KB",
           "file": "com.yahya.app629650-v1.0.apk",
           "url": "apps/com.yahya.app629650-v1.0.apk",
-          "sha256": "c14e8297ebe071277fed32f34c0bfd0a82353735c788e74bfd71d4fbeb3ec454"
+          "sha256": "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d"
         }
       ]
     },
@@ -935,7 +935,7 @@
         "assets/uploads/screens/yahya-manager-2-1795071957577-3.jpg"
       ],
       "updatedAt": "2026-11-19",
-      "external": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+      "external": "",
       "type": "APK",
       "activation": null,
       "releases": [
@@ -958,7 +958,7 @@
       "categoryLabel": "أدوات",
       "version": "1.6.1",
       "size": "13.4 MB",
-      "sizeBytes": 0,
+      "sizeBytes": 14040200,
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
@@ -970,7 +970,7 @@
         "مع محادثة داخل الفيديو وتحسينات اتصال TURN"
       ],
       "download": "apps/Yahya-1.6.1.apk",
-      "sha256": "",
+      "sha256": "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16",
       "screenshots": [
         "assets/uploads/screens/yahya-repairlive-1795072156910-1.jpg",
         "assets/uploads/screens/yahya-repairlive-1795072156910-2.jpg"
@@ -985,7 +985,7 @@
           "size": "13.4 MB",
           "file": "Yahya-1.6.1.apk",
           "url": "apps/Yahya-1.6.1.apk",
-          "sha256": ""
+          "sha256": "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16"
         }
       ]
     },
@@ -1181,7 +1181,7 @@
         "ثيمات خشبية وبلورية",
         "وحفظ مباشر في المعرض"
       ],
-      "download": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+      "download": "apps/com.yahya.studio-v1.0.66.apk",
       "sha256": "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",
       "screenshots": [],
       "updatedAt": "2026-11-23",
@@ -1194,7 +1194,7 @@
           "date": "",
           "size": "1.3 MB",
           "file": "com.yahya.studio-v1.0.66.apk",
-          "url": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+          "url": "apps/com.yahya.studio-v1.0.66.apk",
           "sha256": "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec"
         }
       ]
@@ -1223,7 +1223,7 @@
       "sha256": "346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa",
       "screenshots": [],
       "updatedAt": "2026-11-17",
-      "external": "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
+      "external": "",
       "type": "APK",
       "activation": {
         "price": 25,
