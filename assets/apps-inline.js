@@ -207,7 +207,7 @@ const appsData = [
     name: "خيال",
     version: "v0.7.2",
     size: "21.8 MB",
-    icon: "assets/icons/system.svg",
+    icon: "assets/uploads/com-yahya-khayal-1796219039163.png",
     shortDesc: "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي",
     fullDesc: "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي\n\nالمميزات:\n- يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608",
     downloadUrl: "apps/com.yahya.khayal-v0.7.2.apk",

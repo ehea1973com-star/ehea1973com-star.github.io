@@ -772,7 +772,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/icons\/system.svg",
+      "icon": "assets\/uploads\/com-yahya-khayal-1796219039163.png",
       "iconClass": "icon-cyan",
       "description": "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي",
       "features": [
@@ -785,7 +785,7 @@
         "assets\/uploads\/screens\/com.yahya.khayal-1795072816328-2.jpg",
         "assets\/uploads\/screens\/com.yahya.khayal-1795072816328-3.jpg"
       ],
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-02",
       "external": "",
       "type": "APK",
       "activation": null,
