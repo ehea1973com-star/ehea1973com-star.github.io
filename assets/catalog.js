@@ -7,7 +7,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 5.0+",
     languages: "عربي / English",
     category: "tools",
-    icon: "assets/uploads/yahya-pro-ide.jpg",
+    icon: "assets/uploads/com-yahya-proide-1796214412113.png",
     iconClass: "icon-cyan",
     description: "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.",
     download: "apps/com.yahya.proide-v2.0.9.apk",
