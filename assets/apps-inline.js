@@ -161,7 +161,7 @@ const appsData = [
     name: "كاشف الدوال",
     version: "v1.0",
     size: "24 KB",
-    icon: "assets/uploads/com.yahya.app243086.jpg",
+    icon: "assets/uploads/com-yahya-app243086-1796220131949.png",
     shortDesc: "يكشف لك مكان الدوال للتطبيقات",
     fullDesc: "يكشف لك مكان الدوال للتطبيقات\n\nالمميزات:\n- يكشف لك مكان الدوال للتطبيقات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026",
     downloadUrl: "apps/com.yahya.app243086-v1.0.apk",

@@ -641,7 +641,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app243086.jpg",
+      "icon": "assets\/uploads\/com-yahya-app243086-1796220131949.png",
       "iconClass": "icon-cyan",
       "description": "يكشف لك مكان الدوال للتطبيقات",
       "features": [
@@ -654,7 +654,7 @@
         "assets\/uploads\/screens\/com.yahya.app243086-2.jpg",
         "assets\/uploads\/screens\/com.yahya.app243086-3.jpg"
       ],
-      "updatedAt": "2026-11-18",
+      "updatedAt": "2026-12-02",
       "external": "",
       "type": "APK",
       "activation": null,
