@@ -345,7 +345,7 @@ const appsData = [
     name: "استوديو يحيى",
     version: "v1.0.66",
     size: "1.3 MB",
-    icon: "assets/icons/system.svg",
+    icon: "assets/uploads/com-yahya-studio-1796219552093.png",
     shortDesc: "استوديو يحيى: محرر فيديو وصور وصوت، قوالب جاهزة، ضاغط فيديو، ثيمات خشبية وبلورية، وحفظ مباشر في المعرض.",
     fullDesc: "استوديو يحيى: محرر فيديو وصور وصوت، قوالب جاهزة، ضاغط فيديو، ثيمات خشبية وبلورية، وحفظ مباشر في المعرض.\n\nالمميزات:\n- استوديو يحيى: محرر فيديو وصور وصوت\n- قوالب جاهزة\n- ضاغط فيديو\n- ثيمات خشبية وبلورية\n- وحفظ مباشر في المعرض\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",
     downloadUrl: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
