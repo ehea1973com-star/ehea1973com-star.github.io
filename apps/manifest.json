@@ -209,7 +209,7 @@
       "category": "tools",
       "description": "ينسخ ويشارك التطبيقات ويثبت APK",
       "filename": "com.yahya.app629650-v1.0.apk",
-      "icon": "assets\/uploads\/com.yahya.app629650.png",
+      "icon": "assets\/uploads\/com-yahya-app629650-1796219672555.png",
       "name": "ناسخ التطبيقات",
       "package": "com.yahya.app629650",
       "screenshots": [
@@ -219,7 +219,7 @@
       ],
       "sha256": "c14e8297ebe071277fed32f34c0bfd0a82353735c788e74bfd71d4fbeb3ec454",
       "size": 156658,
-      "updatedAt": "2026-11-18T14:36:30.964Z",
+      "updatedAt": "2026-12-02T13:54:38.058Z",
       "version": "1.0"
     },
     {

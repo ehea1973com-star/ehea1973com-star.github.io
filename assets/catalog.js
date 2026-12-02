@@ -141,7 +141,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "assets/uploads/com.yahya.app629650.png",
+    icon: "assets/uploads/com-yahya-app629650-1796219672555.png",
     iconClass: "icon-cyan",
     description: "ينسخ ويشارك التطبيقات ويثبت APK.",
     download: "apps/com.yahya.app629650-v1.0.apk",

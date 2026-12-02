@@ -222,7 +222,7 @@ const appsData = [
     name: "ناسخ التطبيقات",
     version: "v1.0",
     size: "153 KB",
-    icon: "assets/uploads/com.yahya.app629650.png",
+    icon: "assets/uploads/com-yahya-app629650-1796219672555.png",
     shortDesc: "ينسخ ويشارك التطبيقات ويثبت APK",
     fullDesc: "ينسخ ويشارك التطبيقات ويثبت APK\n\nالمميزات:\n- ينسخ ويشارك التطبيقات ويثبت APK\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: c14e8297ebe071277fed32f34c0bfd0a82353735c788e74bfd71d4fbeb3ec454",
     downloadUrl: "apps/com.yahya.app629650-v1.0.apk",
