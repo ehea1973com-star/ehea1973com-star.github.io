@@ -479,7 +479,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/icons\/system.svg",
+      "icon": "assets\/uploads\/com-yahya-app912681-1796225374971.png",
       "iconClass": "icon-cyan",
       "description": "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
       "features": [
@@ -491,7 +491,7 @@
       "download": "https:\/\/github.com\/ehea1973com-star\/Yahya-Editor-Android-2\/releases",
       "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
       "screenshots": [],
-      "updatedAt": "2026-11-23",
+      "updatedAt": "2026-12-02",
       "external": "",
       "type": "APK",
       "activation": null,

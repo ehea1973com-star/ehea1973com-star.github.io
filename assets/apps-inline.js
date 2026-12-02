@@ -101,7 +101,7 @@ const appsData = [
     name: "كاميرا",
     version: "v1.1",
     size: "48 KB",
-    icon: "assets/icons/system.svg",
+    icon: "assets/uploads/com-yahya-app912681-1796225374971.png",
     shortDesc: "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
     fullDesc: "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.\n\nالمميزات:\n- كاميرا بأزرار أيقونية\n- تصوير وتسجيل فيديو\n- تركيز باللمس\n- فلاتر ومحرر صور وفيديو\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
     downloadUrl: "https://github.com/ehea1973com-star/Yahya-Editor-Android-2/releases",
