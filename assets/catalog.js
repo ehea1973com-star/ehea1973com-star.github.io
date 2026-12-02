@@ -187,7 +187,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 5.0+",
     languages: "عربي / English",
     category: "tools",
-    icon: "assets/uploads/com.ehyahmza.supercalc.png",
+    icon: "assets/uploads/com-ehyahmza-supercalc-1796219507939.png",
     iconClass: "icon-cyan",
     description: "حاسبة شاملة بخمس واجهات: أساسية، علمية، مبرمج، مالية وحياة، ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة.",
     download: "apps/com.ehyahmza.supercalc-v1.0.apk",
