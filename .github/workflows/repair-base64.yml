@@ -1,0 +1,145 @@
+name: Repair Base64 uploads
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: repair-base64-main
+  cancel-in-progress: true
+
+jobs:
+  repair:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Repair base64 text and image files
+        id: repair
+        shell: python
+        run: |
+          import base64
+          import json
+          import os
+          import re
+
+          TEXT_FILES = [
+              "admin.html",
+              "app.html",
+              "apps.html",
+              "apps/manifest.json",
+              "assets/apps-inline.js",
+              "assets/catalog.js",
+              "data/apps.json",
+              "download.html",
+              "gallery.html",
+              "index.html",
+              "search.html",
+              "sections.html",
+          ]
+          IMAGE_EXTENSIONS = (".png", ".jpg", ".jpeg", ".webp", ".gif", ".ico")
+          BASE64_RE = re.compile(r"^[A-Za-z0-9+/]+={0,2}$")
+
+          def compact_base64(value):
+              compact = re.sub(r"\s+", "", value)
+              if len(compact) < 16 or len(compact) % 4 != 0:
+                  return None
+              if not BASE64_RE.fullmatch(compact):
+                  return None
+              return compact
+
+          def decode_base64_bytes(value):
+              if isinstance(value, bytes):
+                  value = value.decode("utf-8", "ignore")
+              compact = compact_base64(value)
+              if compact is None:
+                  return None
+              try:
+                  return base64.b64decode(compact, validate=True)
+              except Exception:
+                  return None
+
+          def is_base64_text(value):
+              if isinstance(value, bytes):
+                  value = value.decode("utf-8", "ignore")
+              return compact_base64(value) is not None
+
+          def text_is_valid(path, value):
+              try:
+                  text = value.decode("utf-8")
+              except Exception:
+                  return False
+              if path.endswith(".html"):
+                  return bool(re.match(r"\s*<(!doctype|html)", text, re.I))
+              if path.endswith(".json"):
+                  try:
+                      json.loads(text)
+                      return True
+                  except Exception:
+                      return False
+              if path.endswith(".js"):
+                  return bool(re.match(r"\s*(window\.|const\b|let\b|var\b|/\*)", text))
+              return False
+
+          def image_is_valid(value):
+              return (
+                  value.startswith(b"\x89PNG\r\n\x1a\n")
+                  or value.startswith(b"\xff\xd8\xff")
+                  or value.startswith(b"GIF8")
+                  or (value.startswith(b"RIFF") and value[8:12] == b"WEBP")
+                  or value.startswith(b"\x00\x00\x01\x00")
+              )
+
+          def repair(path, validator):
+              raw = open(path, "rb").read()
+              current = raw
+              repaired = False
+              for _ in range(4):
+                  if is_base64_text(current):
+                      decoded = decode_base64_bytes(current)
+                      if decoded is not None:
+                          current = decoded
+                          if validator(current):
+                              repaired = True
+                              break
+                          continue
+                  break
+              if repaired and current != raw:
+                  open(path, "wb").write(current)
+                  return True
+              return False
+
+          changed = []
+
+          for text_path in TEXT_FILES:
+              if os.path.isfile(text_path) and repair(text_path, lambda data, p=text_path: text_is_valid(p, data)):
+                  changed.append(text_path)
+
+          for root, dirs, files in os.walk("."):
+              dirs[:] = [d for d in dirs if d != ".git"]
+              for name in files:
+                  if not name.lower().endswith(IMAGE_EXTENSIONS):
+                      continue
+                  image_path = os.path.join(root, name)
+                  if image_path.startswith("./"):
+                      image_path = image_path[2:]
+                  if repair(image_path, image_is_valid):
+                      changed.append(image_path)
+
+          print("Repaired files:", changed)
+          with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+              output.write("changed=" + ("yes" if changed else "no") + "\n")
+
+      - name: Commit repair
+        if: steps.repair.outputs.changed == 'yes'
+        run: |
+          git config user.name "Yahya Auto Repair"
+          git config user.email "ehea1973.com@gmail.com"
+          git add -A
+          git commit -m "Auto-repair Base64 uploads"
+          git push
