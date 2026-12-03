@@ -4,7 +4,7 @@ const appsData = [
     name: "محرر يحيى Pro IDE",
     version: "v2.0.9",
     size: "42 KB",
-    icon: "assets/uploads/com-yahya-proide-1796318792735.png",
+    icon: "assets/uploads/com-yahya-proide-1796324153660.png",
     shortDesc: "محرر كود مستقل بتصميم Cyber Dark Glassmorphism",
     fullDesc: "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.\n\nالمميزات:\n- محرر كود متعدد التبويبات مع أرقام أسطر وإكمال أقواس\n- معاينة حية للتصميمات\n- بحث واستبدال وتنسيق JSON\n- فتح وحفظ الملفات عبر SAF والوصول للتخزين الداخلي\n- شاشة حول التطبيق مع روابط المطور\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4",
     downloadUrl: "apps/com.yahya.proide-v2.0.9.apk",
