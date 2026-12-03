@@ -276,7 +276,7 @@
       "category": "security",
       "description": "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
       "filename": "YahyaShield-v2.0-system.apk",
-      "icon": "assets\/icons\/shield.svg",
+      "icon": "assets\/uploads\/yahya-shield-1796312300372.png",
       "name": "Yahya Shield",
       "package": "Yahya Shield",
       "screenshots": [
@@ -286,7 +286,7 @@
       ],
       "sha256": "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
       "size": 7540527,
-      "updatedAt": "2026-11-19T07:14:46.369Z",
+      "updatedAt": "2026-12-03T15:38:22.823Z",
       "version": "2.0"
     },
     {

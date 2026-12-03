@@ -285,7 +285,7 @@ const appsData = [
     name: "Yahya Shield",
     version: "v2.0",
     size: "7.2 MB",
-    icon: "assets/icons/shield.svg",
+    icon: "assets/uploads/yahya-shield-1796312300372.png",
     shortDesc: "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
     fullDesc: "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.\n\nالمميزات:\n- درع حماية شامل: فحص الروابط عبر VirusTotal\n- موسوعة أعطال أوفلاين\n- دليل تفاعلي\n- وسبعة أيقونات للشاشة الرئيسية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
     downloadUrl: "apps/YahyaShield-v2.0-system.apk",

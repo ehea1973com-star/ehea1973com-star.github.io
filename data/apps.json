@@ -1002,7 +1002,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي \/ English",
       "price": "مجاني",
-      "icon": "assets\/icons\/shield.svg",
+      "icon": "assets\/uploads\/yahya-shield-1796312300372.png",
       "iconClass": "icon-green",
       "description": "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
       "features": [
@@ -1018,7 +1018,7 @@
         "assets\/uploads\/screens\/yahya-shield-1795072462893-2.jpg",
         "assets\/uploads\/screens\/yahya-shield-1795072462893-3.jpg"
       ],
-      "updatedAt": "2026-11-19",
+      "updatedAt": "2026-12-03",
       "external": "",
       "type": "APK",
       "activation": null,

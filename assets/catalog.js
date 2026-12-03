@@ -84,7 +84,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 5.0+",
     languages: "عربي / English",
     category: "security",
-    icon: "assets/icons/shield.svg",
+    icon: "assets/uploads/yahya-shield-1796312300372.png",
     iconClass: "icon-green",
     description: "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
     download: "apps/YahyaShield-v2.0-system.apk",
