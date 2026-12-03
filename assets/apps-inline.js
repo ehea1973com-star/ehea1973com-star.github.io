@@ -34,7 +34,7 @@ const appsData = [
     name: "ناسخ شامل",
     version: "v1.9.1",
     size: "43.3 MB",
-    icon: "assets/uploads/com-yahya-universalcopy-1796318871988.png",
+    icon: "assets/uploads/com-yahya-universalcopy-1796324262182.png",
     shortDesc: "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
     fullDesc: "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي\n\nالمميزات:\n- نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
     downloadUrl: "apps/com.yahya.universalcopy-v1.9.1.apk",
