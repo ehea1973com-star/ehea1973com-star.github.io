@@ -156,7 +156,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 6.0+",
     languages: "عربي / English",
     category: "tools",
-    icon: "assets/uploads/com-yahya-royalkeyboard-1796247294752.png",
+    icon: "assets/uploads/com-yahya-royalkeyboard-1796318964640.png",
     iconClass: "icon-violet",
     description: "كيبورد عربي وإنجليزي مخصص مع ثيمات، اهتزاز، وتصميم مريح للكتابة - من تطوير يحيى.",
     download: "apps/com.yahya.royalkeyboard-v4.1.apk",
