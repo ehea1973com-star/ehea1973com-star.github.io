@@ -49,7 +49,7 @@ const appsData = [
     name: "محرر APK برو — منافس MT Manager",
     version: "v9.0.58",
     size: "3.3 MB",
-    icon: "assets/uploads/com-yahya-apkeditor-pro-1796330950578.png",
+    icon: "assets/uploads/com-yahya-apkeditor-pro-1796332671468.png",
     shortDesc: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير",
     fullDesc: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد\n\nالمميزات:\n- محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali\n- بحث عميق لكل المصفوفات\n- توقيع سريع V1/V2/V3\n- إصلاح تثبيت صامت\n- تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/لغات متعددة\n\nالسعر: مجاني\n\nSHA-256: fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
     downloadUrl: "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
