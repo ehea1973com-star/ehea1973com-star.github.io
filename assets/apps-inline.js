@@ -812,7 +812,7 @@ function openAppDetails(id) {
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com-yahya-ziprar-v1.0.apk",
-    sha256: "229ff5a4a0f0300d22bbae7885db170eca26c5d0d9f601f3005cf4b4782f8544",
+    sha256: "9d0e89e493cf699865bc488898f0ee01d9eb17901fd581d8cc3ea73868f298b7",
     type: "APK"
   }
 ,
