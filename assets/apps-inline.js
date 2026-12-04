@@ -863,6 +863,22 @@ function openAppDetails(id) {
     sha256: "969182143279b6d2781711d2644a1e8f4633517062b83f63abf7e68ef1f1336e",
     type: "APK"
   }
+,
+  {
+    id: "com-yahya-musicplayer",
+    name: "Download/com-yahya-musicplayer-v1-0-yahya-icon-1796407705494.apk",
+    version: "1.0",
+    size: "1.2 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-musicplayer-v1.0.apk",
+    sha256: "93c0f8258da9e9e7ecc7bf2e3338357a6e2b5880de16f5033431285482e9c47f",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;
