@@ -41,7 +41,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 4.4+",
     languages: "عربي",
     category: "islamic",
-    icon: "assets/uploads/com-yahya-app755963-1796319089457.png",
+    icon: "assets/uploads/com-yahya-app755963-1796382596869.png",
     iconClass: "icon-gold",
     description: "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.",
     download: "apps/NoorAlFajr-v1.3.4.apk",
