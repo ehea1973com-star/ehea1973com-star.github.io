@@ -225,4 +225,20 @@ window.YAHYA_APP_CATALOG = [
     sha256: "229ff5a4a0f0300d22bbae7885db170eca26c5d0d9f601f3005cf4b4782f8544",
     type: "APK"
   }
+,
+  {
+    id: "com-yahya-videoplayer",
+    name: "Download/com-yahya-videoplayer-v1-0-yahya-icon-1796406586810.apk",
+    version: "1.0",
+    size: "1012.5 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-videoplayer-v1.0.apk",
+    sha256: "19cbe1ab00edaa9403601801692c55e047b1d787f11961e662ac852d548dac8e",
+    type: "APK"
+  }
 ];

@@ -370,6 +370,25 @@
       "external": false,
       "sha256": "229ff5a4a0f0300d22bbae7885db170eca26c5d0d9f601f3005cf4b4782f8544",
       "size": 725554
+    },
+    {
+      "id": "com-yahya-videoplayer",
+      "name": "Download\/com-yahya-videoplayer-v1-0-yahya-icon-1796406586810.apk",
+      "package": "com.yahya.videoplayer",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.0",
+      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+      "icon": "",
+      "screenshots": [],
+      "updatedAt": "2026-12-04T17:49:56.426Z",
+      "filename": "com-yahya-videoplayer-v1.0.apk",
+      "download": "apps\/com-yahya-videoplayer-v1.0.apk",
+      "type": "APK",
+      "external": false,
+      "sha256": "19cbe1ab00edaa9403601801692c55e047b1d787f11961e662ac852d548dac8e",
+      "size": 1036847
     }
   ]
 }
