@@ -239,11 +239,11 @@ const appsData = [
     size: "12.4 MB",
     icon: "assets/uploads/com-yahya-app755963-1796382596869.png",
     shortDesc: "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.",
-    fullDesc: "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.\n\nالمميزات:\n- تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة\n- مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها\n\nالمنصة: Android 4.4+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: ac449152ddcbe8f47acd3147e0225be5f02f82cf32a771dd27c0339706fd0c1e",
+    fullDesc: "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.\n\nالمميزات:\n- تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة\n- مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها\n\nالمنصة: Android 4.4+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: d284e03da5f80afbf139628703eb18f05fcae0f1899f21aee3ceb7ba1dbba2b9",
     downloadUrl: "apps/NoorAlFajr-v1.3.4.apk",
     category: "islamic",
     package: "com.yahya.app755963",
-    sha256: "ac449152ddcbe8f47acd3147e0225be5f02f82cf32a771dd27c0339706fd0c1e",
+    sha256: "d284e03da5f80afbf139628703eb18f05fcae0f1899f21aee3ceb7ba1dbba2b9",
     oldVersions: [
       { ver: "v1.3.3", date: "2026-11-24", size: "10.6 MB", url: "apps/NoorAlFajr-v1.3.3.apk", sha256: "c68a66dde6d85eaa50a26b24c3a5d09dbb7a7dbc0c109120ce46d534b8b307c0" },
       { ver: "v1.3.2", date: "2026-11-24", size: "10.6 MB", url: "apps/NoorAlFajr-v1.3.2.apk", sha256: "c428d8b80e10e6d99a70efa1b8093e4f7fed12fd298c56a7a2ffbdcbf8c0e135" },
