@@ -175,14 +175,14 @@ const appsData = [
     id: "yahya-royal-keyboard",
     name: "كيبورد يحيى الملكي",
     version: "v6.1",
-    size: "14.2 MB",
+    size: "14.8 MB",
     icon: "assets/uploads/com-yahya-royalkeyboard-1796318964640.png",
     shortDesc: "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅",
-    fullDesc: "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمميزات:\n- كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمنصة: Android 6.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e",
+    fullDesc: "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمميزات:\n- كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمنصة: Android 6.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09",
     downloadUrl: "apps/com.yahya.royalkeyboard-v6.1.apk",
     category: "tools",
     package: "com.yahya.royalkeyboard",
-    sha256: "aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e",
+    sha256: "d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09",
     oldVersions: [
       { ver: "v4.1", date: "2026-11-18", size: "14.2 MB", url: "apps/com.yahya.royalkeyboard-v4.1.apk", sha256: "79ebc539203bde244eceb96c26d99b906db7f28a24987d6b79f08b64da8059d9" }
     ]

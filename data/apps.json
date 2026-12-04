@@ -677,8 +677,8 @@
       "category": "tools",
       "categoryLabel": "أدوات",
       "version": "6.1",
-      "size": "14.2 MB",
-      "sizeBytes": 14908043,
+      "size": "14.8 MB",
+      "sizeBytes": 15481678,
       "platform": "Android 6.0+",
       "languages": "عربي \/ English",
       "price": "مجاني",
@@ -689,13 +689,13 @@
         "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅"
       ],
       "download": "apps\/com.yahya.royalkeyboard-v6.1.apk",
-      "sha256": "aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e",
+      "sha256": "d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09",
       "screenshots": [
         "assets\/uploads\/screens\/com.yahya.royalkeyboard-1.jpg",
         "assets\/uploads\/screens\/com.yahya.royalkeyboard-2.jpg",
         "assets\/uploads\/screens\/com.yahya.royalkeyboard-3.jpg"
       ],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-04",
       "external": "",
       "type": "APK",
       "activation": null,
@@ -703,10 +703,10 @@
         {
           "version": "6.1",
           "date": "2026-11-18",
-          "size": "14.2 MB",
+          "size": "14.8 MB",
           "file": "com.yahya.royalkeyboard-v6.1.apk",
           "url": "apps\/com.yahya.royalkeyboard-v6.1.apk",
-          "sha256": "aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e"
+          "sha256": "d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09"
         },
         {
           "version": "4.1",

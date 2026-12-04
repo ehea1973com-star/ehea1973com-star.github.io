@@ -152,14 +152,14 @@ window.YAHYA_APP_CATALOG = [
     name: "كيبورد يحيى الملكي",
     package: "com.yahya.royalkeyboard",
     version: "v4.1",
-    size: "14.2 MB",
+    size: "14.8 MB",
     platform: "Android 6.0+",
     languages: "عربي / English",
     category: "tools",
     icon: "assets/uploads/com-yahya-royalkeyboard-1796318964640.png",
     iconClass: "icon-violet",
     description: "كيبورد عربي وإنجليزي مخصص مع ثيمات، اهتزاز، وتصميم مريح للكتابة - من تطوير يحيى.",
-    download: "apps/com.yahya.royalkeyboard-v4.1.apk",
+    download: "apps/com.yahya.royalkeyboard-v6.1.apk",
     type: "APK"
   }
 ,
