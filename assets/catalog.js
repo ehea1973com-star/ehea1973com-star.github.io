@@ -202,7 +202,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 5.0+",
     languages: "عربي/English/لغات متعددة",
     category: "tools",
-    icon: "assets/uploads/screens/com-yahya-apkeditor-pro-1796366409674.jpg",
+    icon: "assets/uploads/com-yahya-apkeditor-pro-1796366491836.png",
     iconClass: "icon-cyan",
     description: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق يعرض كل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.",
     download: "apps/com.yahya.apkeditor.pro-v9.0.58.apk?v=20261129-213000",
