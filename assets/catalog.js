@@ -234,7 +234,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "",
+    icon: "assets/uploads/com-yahya-videoplayer-1796414776699.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com-yahya-videoplayer-v1.0.apk",
