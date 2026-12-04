@@ -895,6 +895,22 @@ function openAppDetails(id) {
     sha256: "f038088b0015662b40e9b4483cfb658775b0b7acfe1f7e22fd51ed0a42d23b5b",
     type: "APK"
   }
+,
+  {
+    id: "com-yahya-clockcolor",
+    name: "Download/com-yahya-clockcolor-v1-0-yahya-icon-1796407976444.apk",
+    version: "1.0",
+    size: "952.5 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-clockcolor-v1.0.apk",
+    sha256: "026ff629b4eac4d80a173aae20269f94a3ab29b2055b70054c4b8c44f4e5a147",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;
