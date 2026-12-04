@@ -856,7 +856,7 @@ function openAppDetails(id) {
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "",
+    icon: "assets/uploads/com-yahya-speakercleaner-1796414689819.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com-yahya-speakercleaner-v1.0.apk",
