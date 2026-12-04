@@ -37,7 +37,7 @@ window.YAHYA_APP_CATALOG = [
     id: "noor-al-fajr",
     name: "نور الفجر",
     version: "v1.3.4",
-    size: "10.2 MB",
+    size: "12.4 MB",
     platform: "Android 4.4+",
     languages: "عربي",
     category: "islamic",
