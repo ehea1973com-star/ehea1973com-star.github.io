@@ -831,6 +831,22 @@ function openAppDetails(id) {
     sha256: "19cbe1ab00edaa9403601801692c55e047b1d787f11961e662ac852d548dac8e",
     type: "APK"
   }
+,
+  {
+    id: "com-yahya-videodownloader",
+    name: "Download/com-yahya-videodownloader-v1-0-yahya-icon-1796406821459.apk",
+    version: "1.0",
+    size: "1.0 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-videodownloader-v1.0.apk",
+    sha256: "dd37698b704029e69dbc592a92c6d3e1cff204cb695a99a0a557a3082b8c287e",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;

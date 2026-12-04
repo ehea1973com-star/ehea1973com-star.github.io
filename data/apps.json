@@ -1382,6 +1382,34 @@
       "type": "APK",
       "activation": null,
       "releases": []
+    },
+    {
+      "id": "com-yahya-videodownloader",
+      "name": "Download\/com-yahya-videodownloader-v1-0-yahya-icon-1796406821459.apk",
+      "package": "com.yahya.videodownloader",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.0",
+      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+      "icon": "",
+      "screenshots": [],
+      "updatedAt": "2026-12-04",
+      "size": "1.0 MB",
+      "sizeBytes": 1065519,
+      "platform": "Android 5.0+",
+      "languages": "عربي",
+      "price": "مجاني",
+      "iconClass": "icon-cyan",
+      "features": [
+        "تطبيق أُضيف حديثاً إلى مرفع يحيى."
+      ],
+      "download": "apps\/com-yahya-videodownloader-v1.0.apk",
+      "sha256": "dd37698b704029e69dbc592a92c6d3e1cff204cb695a99a0a557a3082b8c287e",
+      "external": "",
+      "type": "APK",
+      "activation": null,
+      "releases": []
     }
   ]
 }
