@@ -888,7 +888,7 @@ function openAppDetails(id) {
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "",
+    icon: "assets/uploads/com-yahya-clockneon-1796414848161.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com-yahya-clockneon-v1.0.apk",
