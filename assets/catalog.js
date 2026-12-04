@@ -282,7 +282,7 @@ window.YAHYA_APP_CATALOG = [
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "",
+    icon: "assets/uploads/com-yahya-musicplayer-1796414452376.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com-yahya-musicplayer-v1.0.apk",
