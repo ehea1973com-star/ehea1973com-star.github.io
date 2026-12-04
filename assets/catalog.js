@@ -3,7 +3,7 @@ window.YAHYA_APP_CATALOG = [
     id: "yahya-pro-ide",
     name: "محرر يحيى Pro IDE",
     version: "v2.0.9",
-    size: "42 KB",
+    size: "477.7 KB",
     platform: "Android 5.0+",
     languages: "عربي / English",
     category: "tools",
@@ -11,7 +11,7 @@ window.YAHYA_APP_CATALOG = [
     iconClass: "icon-cyan",
     description: "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.",
     download: "apps/com.yahya.proide-v2.0.9.apk",
-    sha256: "1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4",
+    sha256: "af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835",
     type: "APK"
   },
   {

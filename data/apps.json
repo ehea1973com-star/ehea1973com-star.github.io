@@ -18,8 +18,8 @@
       "category": "tools",
       "categoryLabel": "أدوات",
       "version": "2.0.9",
-      "size": "42 KB",
-      "sizeBytes": 42662,
+      "size": "477.7 KB",
+      "sizeBytes": 489198,
       "platform": "Android 5.0+",
       "languages": "عربي\/English",
       "price": "مجاني",
@@ -34,7 +34,7 @@
         "شاشة حول التطبيق مع روابط المطور"
       ],
       "download": "apps\/com.yahya.proide-v2.0.9.apk",
-      "sha256": "1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4",
+      "sha256": "af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835",
       "screenshots": [],
       "updatedAt": "2026-12-04",
       "external": "",
@@ -44,10 +44,10 @@
         {
           "version": "2.0.9",
           "date": "2026-12-01",
-          "size": "42 KB",
+          "size": "477.7 KB",
           "file": "com.yahya.proide-v2.0.9.apk",
           "url": "apps\/com.yahya.proide-v2.0.9.apk",
-          "sha256": "1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4"
+          "sha256": "af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835"
         }
       ]
     },
