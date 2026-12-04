@@ -351,6 +351,25 @@
         "assets\/uploads\/screens\/com.yahya.studio-1795470600425-2.jpg",
         "assets\/uploads\/screens\/com.yahya.studio-1795470600425-3.jpg"
       ]
+    },
+    {
+      "id": "com-yahya-ziprar",
+      "name": "Download\/com-yahya-ziprar-v1-0-yahya-icon-1796406327515.apk",
+      "package": "com.yahya.ziprar",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.0",
+      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+      "icon": "",
+      "screenshots": [],
+      "updatedAt": "2026-12-04T17:45:45.487Z",
+      "filename": "com-yahya-ziprar-v1.0.apk",
+      "download": "apps\/com-yahya-ziprar-v1.0.apk",
+      "type": "APK",
+      "external": false,
+      "sha256": "229ff5a4a0f0300d22bbae7885db170eca26c5d0d9f601f3005cf4b4782f8544",
+      "size": 725554
     }
   ]
 }
