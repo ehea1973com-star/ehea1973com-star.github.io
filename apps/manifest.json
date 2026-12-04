@@ -446,6 +446,25 @@
       "external": false,
       "sha256": "93c0f8258da9e9e7ecc7bf2e3338357a6e2b5880de16f5033431285482e9c47f",
       "size": 1208880
+    },
+    {
+      "id": "com-yahya-clockneon",
+      "name": "Download\/com-yahya-clockneon-v1-0-yahya-icon-1796407876984.apk",
+      "package": "com.yahya.clockneon",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.0",
+      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+      "icon": "",
+      "screenshots": [],
+      "updatedAt": "2026-12-04T18:11:32.553Z",
+      "filename": "com-yahya-clockneon-v1.0.apk",
+      "download": "apps\/com-yahya-clockneon-v1.0.apk",
+      "type": "APK",
+      "external": false,
+      "sha256": "f038088b0015662b40e9b4483cfb658775b0b7acfe1f7e22fd51ed0a42d23b5b",
+      "size": 991794
     }
   ]
 }

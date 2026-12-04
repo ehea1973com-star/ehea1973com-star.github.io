@@ -879,6 +879,22 @@ function openAppDetails(id) {
     sha256: "93c0f8258da9e9e7ecc7bf2e3338357a6e2b5880de16f5033431285482e9c47f",
     type: "APK"
   }
+,
+  {
+    id: "com-yahya-clockneon",
+    name: "Download/com-yahya-clockneon-v1-0-yahya-icon-1796407876984.apk",
+    version: "1.0",
+    size: "968.5 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-clockneon-v1.0.apk",
+    sha256: "f038088b0015662b40e9b4483cfb658775b0b7acfe1f7e22fd51ed0a42d23b5b",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;
