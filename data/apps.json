@@ -1410,6 +1410,34 @@
       "type": "APK",
       "activation": null,
       "releases": []
+    },
+    {
+      "id": "com-yahya-speakercleaner",
+      "name": "Download\/com-yahya-speakercleaner-v1-0-yahya-icon-1796407225244.apk",
+      "package": "com.yahya.speakercleaner",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.0",
+      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+      "icon": "",
+      "screenshots": [],
+      "updatedAt": "2026-12-04",
+      "size": "1.0 MB",
+      "sizeBytes": 1081904,
+      "platform": "Android 5.0+",
+      "languages": "عربي",
+      "price": "مجاني",
+      "iconClass": "icon-cyan",
+      "features": [
+        "تطبيق أُضيف حديثاً إلى مرفع يحيى."
+      ],
+      "download": "apps\/com-yahya-speakercleaner-v1.0.apk",
+      "sha256": "969182143279b6d2781711d2644a1e8f4633517062b83f63abf7e68ef1f1336e",
+      "external": "",
+      "type": "APK",
+      "activation": null,
+      "releases": []
     }
   ]
 }

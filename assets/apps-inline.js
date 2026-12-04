@@ -847,6 +847,22 @@ function openAppDetails(id) {
     sha256: "dd37698b704029e69dbc592a92c6d3e1cff204cb695a99a0a557a3082b8c287e",
     type: "APK"
   }
+,
+  {
+    id: "com-yahya-speakercleaner",
+    name: "Download/com-yahya-speakercleaner-v1-0-yahya-icon-1796407225244.apk",
+    version: "1.0",
+    size: "1.0 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-speakercleaner-v1.0.apk",
+    sha256: "969182143279b6d2781711d2644a1e8f4633517062b83f63abf7e68ef1f1336e",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;

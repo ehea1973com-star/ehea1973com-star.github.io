@@ -408,6 +408,25 @@
       "external": false,
       "sha256": "dd37698b704029e69dbc592a92c6d3e1cff204cb695a99a0a557a3082b8c287e",
       "size": 1065519
+    },
+    {
+      "id": "com-yahya-speakercleaner",
+      "name": "Download\/com-yahya-speakercleaner-v1-0-yahya-icon-1796407225244.apk",
+      "package": "com.yahya.speakercleaner",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.0",
+      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+      "icon": "",
+      "screenshots": [],
+      "updatedAt": "2026-12-04T18:00:50.187Z",
+      "filename": "com-yahya-speakercleaner-v1.0.apk",
+      "download": "apps\/com-yahya-speakercleaner-v1.0.apk",
+      "type": "APK",
+      "external": false,
+      "sha256": "969182143279b6d2781711d2644a1e8f4633517062b83f63abf7e68ef1f1336e",
+      "size": 1081904
     }
   ]
 }
