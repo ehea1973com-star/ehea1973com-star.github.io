@@ -1,6 +1,23 @@
 {
   "apps": [
     {
+      "name": "الساعة الذهبية",
+      "package": "com.yahya.clockgold",
+      "version": "1.0",
+      "description": "الساعة الذهبية خلفية للهاتف مباشرة",
+      "category": "tools",
+      "filename": "com.yahya.clockgold-v1.0.apk",
+      "size": 1008393,
+      "sha256": "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba",
+      "updatedAt": "2026-12-05T16:47:16.696Z",
+      "icon": "assets/uploads/com.yahya.clockgold-1796489223882.jpg",
+      "screenshots": [
+        "assets/uploads/screens/com.yahya.clockgold-1796489227162-1.jpg",
+        "assets/uploads/screens/com.yahya.clockgold-1796489230411-2.jpg",
+        "assets/uploads/screens/com.yahya.clockgold-1796489233740-3.jpg"
+      ]
+    },
+    {
       "name": "ساعة نيون خلفية للهاتف",
       "package": "com.yahya.clockneon",
       "version": "1.0",
@@ -535,34 +552,6 @@
       "size": 176614,
       "features": [
         "تحميل ملفات كبيرة بسرعة عبر 8 أجزاء متوازية ودعم استئناف التنزيل.",
-        "واجهة عربية / English",
-        "حقوق يحيى الحمزة"
-      ],
-      "platform": "Android 5.0+",
-      "languages": "عربي / English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan"
-    },
-    {
-      "id": "com-yahya-clockgold",
-      "name": "ساعة يحيى الذهبية",
-      "package": "com.yahya.clockgold",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "ساعة أنيقة بتصميم ذهبي فاخر مع عرض الوقت والتاريخ.",
-      "icon": "",
-      "screenshots": [],
-      "updatedAt": "2026-12-05T08:42:52.959Z",
-      "filename": "com-yahya-clockgold-v1.0.apk",
-      "download": "apps/com-yahya-clockgold-v1.0.apk",
-      "type": "APK",
-      "external": false,
-      "sha256": "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba",
-      "size": 1008393,
-      "features": [
-        "ساعة أنيقة بتصميم ذهبي فاخر مع عرض الوقت والتاريخ.",
         "واجهة عربية / English",
         "حقوق يحيى الحمزة"
       ],
