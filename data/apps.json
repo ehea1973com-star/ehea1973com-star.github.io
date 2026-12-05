@@ -1492,20 +1492,24 @@
     },
     {
       "id": "com-yahya-clockneon",
-      "name": "ساعة يحيى النيون",
+      "name": "ساعة نيون خلفية للهاتف",
       "package": "com.yahya.clockneon",
       "developer": "يحيى الحمزة",
       "category": "tools",
       "categoryLabel": "أدوات",
       "version": "1.0",
-      "description": "ساعة رقمية بتصميم نيون متوهج مع عرض دائم ووضع ليلٍ مريح.",
-      "icon": "assets/uploads/com-yahya-clockneon-1796414848161.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-04",
-      "size": "492.5 KB",
-      "sizeBytes": 504294,
+      "description": "ساعة نيون خلفية مباشرة للهاتف الشهر واليوم والسنة مع الوقت",
+      "icon": "assets/uploads/com.yahya.clockneon-1796487787304.png",
+      "screenshots": [
+        "assets/uploads/screens/com.yahya.clockneon-1796487791774-1.jpg",
+        "assets/uploads/screens/com.yahya.clockneon-1796487796884-2.jpg",
+        "assets/uploads/screens/com.yahya.clockneon-1796487800140-3.jpg"
+      ],
+      "updatedAt": "2026-12-05",
+      "size": "509 KB",
+      "sizeBytes": 520893,
       "platform": "Android 5.0+",
-      "languages": "عربي / English",
+      "languages": "عربي/English",
       "price": "مجاني",
       "iconClass": "icon-cyan",
       "features": [
@@ -1513,12 +1517,21 @@
         "واجهة عربية / English",
         "حقوق يحيى الحمزة"
       ],
-      "download": "apps/com-yahya-clockneon-v1.0.apk",
-      "sha256": "aba00837a7ae476a32224692f544be159af71dbfbb81bf442dd15256b03e6455",
+      "download": "apps/com.yahya.clockneon-v1.0.apk",
+      "sha256": "f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6",
       "external": "",
       "type": "APK",
       "activation": null,
-      "releases": []
+      "releases": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05",
+          "size": "509 KB",
+          "file": "com.yahya.clockneon-v1.0.apk",
+          "url": "apps/com.yahya.clockneon-v1.0.apk",
+          "sha256": "f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6"
+        }
+      ]
     },
     {
       "id": "com-yahya-clockcolor",
