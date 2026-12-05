@@ -1,5 +1,20 @@
 window.YAHYA_APP_CATALOG = [
   {
+    "id": "app-com.yahya.clockgold",
+    "name": "الساعة الذهبية",
+    "version": "1.0",
+    "size": "985 KB",
+    "platform": "Android 5.0+",
+    "languages": "عربي / English",
+    "category": "tools",
+    "icon": "assets/uploads/com.yahya.clockgold-1796489223882.jpg",
+    "iconClass": "icon-cyan",
+    "description": "الساعة الذهبية خلفية للهاتف مباشرة",
+    "download": "apps/com.yahya.clockgold-v1.0.apk",
+    "sha256": "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba",
+    "type": "APK"
+  },
+  {
     "id": "app-com.yahya.clockneon",
     "name": "ساعة نيون خلفية للهاتف",
     "version": "1.0",
