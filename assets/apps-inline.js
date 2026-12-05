@@ -943,6 +943,22 @@ function openAppDetails(id) {
     sha256: "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba",
     type: "APK"
   }
+,
+  {
+    id: "com-yahya-aicompressor",
+    name: "Download/app-yahya-icon-1796510478983.apk",
+    version: "1.0",
+    size: "1.5 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-aicompressor-v1.0.apk",
+    sha256: "c28c9b763e199a8b8c8fba2bbe8503c0750ea2469cb6ab5df73d1ea21e27874c",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;
