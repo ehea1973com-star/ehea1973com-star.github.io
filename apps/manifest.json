@@ -650,6 +650,25 @@
       "external": false,
       "platform": "ملف",
       "languages": "عربي \/ English"
+    },
+    {
+      "id": "yahya-file-yahya-scifi-clock-desktop",
+      "name": "Yahya-SciFi-Clock-Desktop",
+      "package": "com.yahya.file.yahya-scifi-clock-desktop",
+      "version": "1.0",
+      "description": "فك الضغط ساعة للحاسوب",
+      "category": "tools",
+      "filename": "yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
+      "size": 13085,
+      "sha256": "3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3",
+      "updatedAt": "2026-12-05T10:06:54.103Z",
+      "icon": "assets\/icons\/system.svg",
+      "screenshots": [],
+      "download": "apps\/yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
+      "type": "BIN",
+      "external": false,
+      "platform": "ملف",
+      "languages": "عربي \/ English"
     }
   ]
 }

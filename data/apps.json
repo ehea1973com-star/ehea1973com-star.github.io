@@ -1666,6 +1666,46 @@
           "sha256": "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a"
         }
       ]
+    },
+    {
+      "id": "yahya-file-yahya-scifi-clock-desktop",
+      "name": "Yahya-SciFi-Clock-Desktop",
+      "package": "com.yahya.file.yahya-scifi-clock-desktop",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.0",
+      "size": "12.8 KB",
+      "sizeBytes": 13085,
+      "platform": "ملف",
+      "languages": "عربي \/ English",
+      "price": "مجاني",
+      "icon": "assets\/icons\/system.svg",
+      "iconClass": "icon-cyan",
+      "description": "فك الضغط ساعة للحاسوب",
+      "features": [
+        "تحميل مباشر من موقع يحيى.",
+        "الصيغة: BIN",
+        "بصمة SHA-256 موثّقة.",
+        "متوافق مع جميع الأجهزة."
+      ],
+      "download": "apps\/yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
+      "sha256": "3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3",
+      "updatedAt": "2026-12-05",
+      "external": "",
+      "type": "BIN",
+      "activation": null,
+      "screenshots": [],
+      "releases": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05",
+          "size": "12.8 KB",
+          "file": "yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
+          "url": "apps\/yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
+          "sha256": "3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3"
+        }
+      ]
     }
   ]
 }
