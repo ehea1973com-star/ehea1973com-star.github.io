@@ -1,5 +1,20 @@
 window.YAHYA_APP_CATALOG = [
   {
+    "id": "app-com.yahya.clockneon",
+    "name": "ساعة نيون خلفية للهاتف",
+    "version": "1.0",
+    "size": "509 KB",
+    "platform": "Android 5.0+",
+    "languages": "عربي / English",
+    "category": "tools",
+    "icon": "assets/uploads/com.yahya.clockneon-1796487787304.png",
+    "iconClass": "icon-cyan",
+    "description": "ساعة نيون خلفية مباشرة للهاتف الشهر واليوم والسنة مع الوقت",
+    "download": "apps/com.yahya.clockneon-v1.0.apk",
+    "sha256": "f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6",
+    "type": "APK"
+  },
+  {
     "id": "app-com.yahya.clockcolor",
     "name": "ساعة خلفية للهاتف",
     "version": "1.0",
