@@ -631,6 +631,25 @@
       "languages": "عربي \/ English",
       "price": "مجاني",
       "iconClass": "icon-cyan"
+    },
+    {
+      "id": "yahya-file-yahyascificlockdesktop",
+      "name": "YahyaSciFiClockDesktop",
+      "package": "com.yahya.file.yahyascificlockdesktop",
+      "version": "1.0",
+      "description": "ساعة خلفية للحاسوب جميلة",
+      "category": "tools",
+      "filename": "yahya-file-yahyascificlockdesktop-v1.0.bin",
+      "size": 10377,
+      "sha256": "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a",
+      "updatedAt": "2026-12-05T10:05:26.046Z",
+      "icon": "assets\/icons\/system.svg",
+      "screenshots": [],
+      "download": "apps\/yahya-file-yahyascificlockdesktop-v1.0.bin",
+      "type": "BIN",
+      "external": false,
+      "platform": "ملف",
+      "languages": "عربي \/ English"
     }
   ]
 }

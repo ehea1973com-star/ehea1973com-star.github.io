@@ -1626,6 +1626,46 @@
       "type": "APK",
       "activation": null,
       "releases": []
+    },
+    {
+      "id": "yahya-file-yahyascificlockdesktop",
+      "name": "YahyaSciFiClockDesktop",
+      "package": "com.yahya.file.yahyascificlockdesktop",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.0",
+      "size": "10.1 KB",
+      "sizeBytes": 10377,
+      "platform": "ملف",
+      "languages": "عربي \/ English",
+      "price": "مجاني",
+      "icon": "assets\/icons\/system.svg",
+      "iconClass": "icon-cyan",
+      "description": "ساعة خلفية للحاسوب جميلة",
+      "features": [
+        "تحميل مباشر من موقع يحيى.",
+        "الصيغة: BIN",
+        "بصمة SHA-256 موثّقة.",
+        "متوافق مع جميع الأجهزة."
+      ],
+      "download": "apps\/yahya-file-yahyascificlockdesktop-v1.0.bin",
+      "sha256": "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a",
+      "updatedAt": "2026-12-05",
+      "external": "",
+      "type": "BIN",
+      "activation": null,
+      "screenshots": [],
+      "releases": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05",
+          "size": "10.1 KB",
+          "file": "yahya-file-yahyascificlockdesktop-v1.0.bin",
+          "url": "apps\/yahya-file-yahyascificlockdesktop-v1.0.bin",
+          "sha256": "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a"
+        }
+      ]
     }
   ]
 }
