@@ -1,6 +1,23 @@
 {
   "apps": [
     {
+      "name": "ساعة نيون خلفية للهاتف",
+      "package": "com.yahya.clockneon",
+      "version": "1.0",
+      "description": "ساعة نيون خلفية مباشرة للهاتف الشهر واليوم والسنة مع الوقت",
+      "category": "tools",
+      "filename": "com.yahya.clockneon-v1.0.apk",
+      "size": 520893,
+      "sha256": "f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6",
+      "updatedAt": "2026-12-05T16:23:23.005Z",
+      "icon": "assets/uploads/com.yahya.clockneon-1796487787304.png",
+      "screenshots": [
+        "assets/uploads/screens/com.yahya.clockneon-1796487791774-1.jpg",
+        "assets/uploads/screens/com.yahya.clockneon-1796487796884-2.jpg",
+        "assets/uploads/screens/com.yahya.clockneon-1796487800140-3.jpg"
+      ]
+    },
+    {
       "name": "ساعة خلفية للهاتف",
       "package": "com.yahya.clockcolor",
       "version": "1.0",
@@ -490,34 +507,6 @@
       "size": 598502,
       "features": [
         "مشغل موسيقى عربي/إنجليزي مع قائمة ملفات وبحث وتحكم كامل وتصميم داكن.",
-        "واجهة عربية / English",
-        "حقوق يحيى الحمزة"
-      ],
-      "platform": "Android 5.0+",
-      "languages": "عربي / English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan"
-    },
-    {
-      "id": "com-yahya-clockneon",
-      "name": "ساعة يحيى النيون",
-      "package": "com.yahya.clockneon",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "ساعة رقمية بتصميم نيون متوهج مع عرض دائم ووضع ليلٍ مريح.",
-      "icon": "assets/uploads/com-yahya-clockneon-1796414848161.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-04T20:07:38.168Z",
-      "filename": "com-yahya-clockneon-v1.0.apk",
-      "download": "apps/com-yahya-clockneon-v1.0.apk",
-      "type": "APK",
-      "external": false,
-      "sha256": "aba00837a7ae476a32224692f544be159af71dbfbb81bf442dd15256b03e6455",
-      "size": 504294,
-      "features": [
-        "ساعة رقمية بتصميم نيون متوهج مع عرض دائم ووضع ليلٍ مريح.",
         "واجهة عربية / English",
         "حقوق يحيى الحمزة"
       ],
