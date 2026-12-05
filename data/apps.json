@@ -1608,20 +1608,24 @@
     },
     {
       "id": "com-yahya-clockgold",
-      "name": "ساعة يحيى الذهبية",
+      "name": "الساعة الذهبية",
       "package": "com.yahya.clockgold",
       "developer": "يحيى الحمزة",
       "category": "tools",
       "categoryLabel": "أدوات",
       "version": "1.0",
-      "description": "ساعة أنيقة بتصميم ذهبي فاخر مع عرض الوقت والتاريخ.",
-      "icon": "assets/uploads/com-yahya-clockgold-icon.png",
-      "screenshots": [],
+      "description": "الساعة الذهبية خلفية للهاتف مباشرة",
+      "icon": "assets/uploads/com.yahya.clockgold-1796489223882.jpg",
+      "screenshots": [
+        "assets/uploads/screens/com.yahya.clockgold-1796489227162-1.jpg",
+        "assets/uploads/screens/com.yahya.clockgold-1796489230411-2.jpg",
+        "assets/uploads/screens/com.yahya.clockgold-1796489233740-3.jpg"
+      ],
       "updatedAt": "2026-12-05",
-      "size": "984.8 KB",
+      "size": "985 KB",
       "sizeBytes": 1008393,
       "platform": "Android 5.0+",
-      "languages": "عربي / English",
+      "languages": "عربي/English",
       "price": "مجاني",
       "iconClass": "icon-cyan",
       "features": [
@@ -1629,12 +1633,21 @@
         "واجهة عربية / English",
         "حقوق يحيى الحمزة"
       ],
-      "download": "apps/com-yahya-clockgold-v1.0.apk",
+      "download": "apps/com.yahya.clockgold-v1.0.apk",
       "sha256": "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba",
       "external": "",
       "type": "APK",
       "activation": null,
-      "releases": []
+      "releases": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05",
+          "size": "985 KB",
+          "file": "com.yahya.clockgold-v1.0.apk",
+          "url": "apps/com.yahya.clockgold-v1.0.apk",
+          "sha256": "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba"
+        }
+      ]
     },
     {
       "id": "com-yahya-clockminimal",
