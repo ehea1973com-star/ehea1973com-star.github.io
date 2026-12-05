@@ -959,6 +959,22 @@ function openAppDetails(id) {
     sha256: "c28c9b763e199a8b8c8fba2bbe8503c0750ea2469cb6ab5df73d1ea21e27874c",
     type: "APK"
   }
+,
+  {
+    id: "com-yahya-fastdownloader",
+    name: "تحميل الملفات السريع",
+    version: "1.0",
+    size: "936.8 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-fastdownloader-v1.0.apk",
+    sha256: "74c9a8ea5eb230c9d79a9f685e12f828c3bcc324ad4ff348f0968a0316ff98d5",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;
