@@ -1522,20 +1522,24 @@
     },
     {
       "id": "com-yahya-clockcolor",
-      "name": "ساعة يحيى الملونة",
+      "name": "ساعة خلفية للهاتف",
       "package": "com.yahya.clockcolor",
       "developer": "يحيى الحمزة",
       "category": "tools",
       "categoryLabel": "أدوات",
       "version": "1.0",
-      "description": "ساعة ملونة بتدرجات متحركة وتصميم عصري.",
-      "icon": "assets/uploads/com-yahya-clockcolor-icon.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-04",
-      "size": "484.5 KB",
-      "sizeBytes": 496102,
+      "description": "ساعة خلفية مباشرة للهاتف بنمط جميل انظر للقطات الشاشة",
+      "icon": "assets/uploads/com.yahya.clockcolor-1796487362591.jpg",
+      "screenshots": [
+        "assets/uploads/screens/com.yahya.clockcolor-1796487365326-1.jpg",
+        "assets/uploads/screens/com.yahya.clockcolor-1796487368784-2.jpg",
+        "assets/uploads/screens/com.yahya.clockcolor-1796487371885-3.jpg"
+      ],
+      "updatedAt": "2026-12-05",
+      "size": "501 KB",
+      "sizeBytes": 512701,
       "platform": "Android 5.0+",
-      "languages": "عربي / English",
+      "languages": "عربي/English",
       "price": "مجاني",
       "iconClass": "icon-cyan",
       "features": [
@@ -1543,12 +1547,21 @@
         "واجهة عربية / English",
         "حقوق يحيى الحمزة"
       ],
-      "download": "apps/com-yahya-clockcolor-v1.0.apk",
-      "sha256": "f9e8692d5244c1e49f4fdf46c6c6ab11b9968472a54efa426e479dfa5938eff4",
+      "download": "apps/com.yahya.clockcolor-v1.0.apk",
+      "sha256": "ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b",
       "external": "",
       "type": "APK",
       "activation": null,
-      "releases": []
+      "releases": [
+        {
+          "version": "1.0",
+          "date": "2026-12-05",
+          "size": "501 KB",
+          "file": "com.yahya.clockcolor-v1.0.apk",
+          "url": "apps/com.yahya.clockcolor-v1.0.apk",
+          "sha256": "ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b"
+        }
+      ]
     },
     {
       "id": "com-yahya-fastdownloader",
