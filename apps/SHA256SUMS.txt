@@ -50,6 +50,7 @@ d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d  com.yahya.app6
 2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f  com.yahya.app912681-v1.1-fixed.apk
 33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e  com.yahya.app932375-v1.0.apk
 ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b  com.yahya.clockcolor-v1.0.apk
+a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba  com.yahya.clockgold-v1.0.apk
 f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6  com.yahya.clockneon-v1.0.apk
 76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608  com.yahya.khayal-v0.7.2.apk
 1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4  com.yahya.proide-v2.0.9.apk
