@@ -1,5 +1,20 @@
 window.YAHYA_APP_CATALOG = [
   {
+    "id": "app-com.yahya.clockcolor",
+    "name": "ساعة خلفية للهاتف",
+    "version": "1.0",
+    "size": "501 KB",
+    "platform": "Android 5.0+",
+    "languages": "عربي / English",
+    "category": "tools",
+    "icon": "assets/uploads/com.yahya.clockcolor-1796487362591.jpg",
+    "iconClass": "icon-cyan",
+    "description": "ساعة خلفية مباشرة للهاتف بنمط جميل انظر للقطات الشاشة",
+    "download": "apps/com.yahya.clockcolor-v1.0.apk",
+    "sha256": "ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b",
+    "type": "APK"
+  },
+  {
     "id": "app-com.yahya.videodownloader",
     "name": "تحميل فيديو",
     "version": "1.1",
