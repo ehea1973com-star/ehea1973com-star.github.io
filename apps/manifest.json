@@ -1,6 +1,23 @@
 {
   "apps": [
     {
+      "name": "ساعة خلفية للهاتف",
+      "package": "com.yahya.clockcolor",
+      "version": "1.0",
+      "description": "ساعة خلفية مباشرة للهاتف بنمط جميل انظر للقطات الشاشة",
+      "category": "tools",
+      "filename": "com.yahya.clockcolor-v1.0.apk",
+      "size": 512701,
+      "sha256": "ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b",
+      "updatedAt": "2026-12-05T16:16:15.130Z",
+      "icon": "assets/uploads/com.yahya.clockcolor-1796487362591.jpg",
+      "screenshots": [
+        "assets/uploads/screens/com.yahya.clockcolor-1796487365326-1.jpg",
+        "assets/uploads/screens/com.yahya.clockcolor-1796487368784-2.jpg",
+        "assets/uploads/screens/com.yahya.clockcolor-1796487371885-3.jpg"
+      ]
+    },
+    {
       "name": "تحميل فيديو",
       "package": "com.yahya.videodownloader",
       "version": "1.1",
@@ -501,34 +518,6 @@
       "size": 504294,
       "features": [
         "ساعة رقمية بتصميم نيون متوهج مع عرض دائم ووضع ليلٍ مريح.",
-        "واجهة عربية / English",
-        "حقوق يحيى الحمزة"
-      ],
-      "platform": "Android 5.0+",
-      "languages": "عربي / English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan"
-    },
-    {
-      "id": "com-yahya-clockcolor",
-      "name": "ساعة يحيى الملونة",
-      "package": "com.yahya.clockcolor",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "ساعة ملونة بتدرجات متحركة وتصميم عصري.",
-      "icon": "",
-      "screenshots": [],
-      "updatedAt": "2026-12-04T19:21:24.852Z",
-      "filename": "com-yahya-clockcolor-v1.0.apk",
-      "download": "apps/com-yahya-clockcolor-v1.0.apk",
-      "type": "APK",
-      "external": false,
-      "sha256": "f9e8692d5244c1e49f4fdf46c6c6ab11b9968472a54efa426e479dfa5938eff4",
-      "size": 496102,
-      "features": [
-        "ساعة ملونة بتدرجات متحركة وتصميم عصري.",
         "واجهة عربية / English",
         "حقوق يحيى الحمزة"
       ],
