@@ -326,15 +326,15 @@ window.YAHYA_APP_CATALOG = [
     id: "com-yahya-clockminimal",
     name: "ساعة يحيى المينيمال",
     version: "1.0",
-    size: "—",
+    size: "968.8 KB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
     icon: "assets/uploads/com-yahya-clockminimal-1796414377785.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "",
-    sha256: "",
+    download: "apps/com-yahya-clockminimal-v1.0.apk",
+    sha256: "dc05e79ce966d7b8039711a4d968ba2601631ca0469430ffd2726bd698aae309",
     type: "APK"
   }
 ];
