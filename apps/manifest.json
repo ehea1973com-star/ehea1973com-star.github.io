@@ -569,7 +569,7 @@
         "حقوق يحيى الحمزة"
       ],
       "filename": "com.yahya.fastdownloader-v1.2.apk",
-      "icon": "assets\/uploads\/com-yahya-fastdownloader-v1.2-icon.png",
+      "icon": "assets\/uploads\/com-yahya-fastdownloader-icon.png",
       "iconClass": "icon-cyan",
       "id": "com-yahya-fastdownloader",
       "languages": "عربي \/ English",
@@ -578,10 +578,10 @@
       "platform": "Android 5.0+",
       "price": "مجاني",
       "screenshots": [],
-      "sha256": "7c77c800e8530294c5be37d2f7480b53436a1680a5a8fe170bc7bff4a4809afe",
-      "size": 217789,
+      "sha256": "bb890e427bd82c76d4e7d217f1305943a55352641ce8842608294385818096c0",
+      "size": 959241,
       "type": "APK",
-      "updatedAt": "2026-12-06T06:39:37.000Z",
+      "updatedAt": "2026-12-06T07:22:41.261Z",
       "version": "1.2"
     },
     {
