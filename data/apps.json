@@ -1369,7 +1369,7 @@
             "واجهة عربية / English",
             "حقوق يحيى الحمزة"
          ],
-         "icon" : "assets/uploads/com-yahya-videoplayer-v2.0-icon.png",
+         "icon" : "assets/uploads/com-yahya-videoplayer-icon.png",
          "iconClass" : "icon-cyan",
          "id" : "com-yahya-videoplayer",
          "languages" : "عربي / English",
@@ -1381,16 +1381,16 @@
             {
                "date" : "2026-12-06",
                "file" : "com.yahya.videoplayer-v2.0.apk",
-               "sha256" : "e46087ac33538ceedf8e05d0b6276ae5eb1fcb923e1e37b0e3146feac91734c2",
-               "size" : "3.0 MB",
+               "sha256" : "59698920fe5a16cdf5d48b8e5ae004292ebd3696e5b8514b043d9558daea90dc",
+               "size" : "3.9 MB",
                "url" : "apps/com.yahya.videoplayer-v2.0.apk",
                "version" : "2.0"
             }
          ],
          "screenshots" : [],
-         "sha256" : "e46087ac33538ceedf8e05d0b6276ae5eb1fcb923e1e37b0e3146feac91734c2",
-         "size" : "3.0 MB",
-         "sizeBytes" : 3113446,
+         "sha256" : "59698920fe5a16cdf5d48b8e5ae004292ebd3696e5b8514b043d9558daea90dc",
+         "size" : "3.9 MB",
+         "sizeBytes" : 4043311,
          "type" : "APK",
          "updatedAt" : "2026-12-06",
          "version" : "2.0"
@@ -1640,7 +1640,7 @@
             "واجهة عربية / English",
             "حقوق يحيى الحمزة"
          ],
-         "icon" : "assets/uploads/com-yahya-fastdownloader-v1.2-icon.png",
+         "icon" : "assets/uploads/com-yahya-fastdownloader-icon.png",
          "iconClass" : "icon-cyan",
          "id" : "com-yahya-fastdownloader",
          "languages" : "عربي / English",
@@ -1652,16 +1652,16 @@
             {
                "date" : "2026-12-06",
                "file" : "com.yahya.fastdownloader-v1.2.apk",
-               "sha256" : "7c77c800e8530294c5be37d2f7480b53436a1680a5a8fe170bc7bff4a4809afe",
-               "size" : "212.7 KB",
+               "sha256" : "bb890e427bd82c76d4e7d217f1305943a55352641ce8842608294385818096c0",
+               "size" : "936.8 KB",
                "url" : "apps/com.yahya.fastdownloader-v1.2.apk",
                "version" : "1.2"
             }
          ],
          "screenshots" : [],
-         "sha256" : "7c77c800e8530294c5be37d2f7480b53436a1680a5a8fe170bc7bff4a4809afe",
-         "size" : "212.7 KB",
-         "sizeBytes" : 217789,
+         "sha256" : "bb890e427bd82c76d4e7d217f1305943a55352641ce8842608294385818096c0",
+         "size" : "936.8 KB",
+         "sizeBytes" : 959241,
          "type" : "APK",
          "updatedAt" : "2026-12-06",
          "version" : "1.2"
