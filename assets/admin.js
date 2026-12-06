@@ -237,6 +237,17 @@
       headers: headers(token, true),
       body: JSON.stringify(body)
     });
+    if (!response.ok && (response.status === 409 || response.status === 422)) {
+      var latest = await getFile(path, token);
+      if (latest && latest.sha && latest.sha !== sha) {
+        body.sha = latest.sha;
+        response = await fetch(API + encodePath(path), {
+          method: "PUT",
+          headers: headers(token, true),
+          body: JSON.stringify(body)
+        });
+      }
+    }
     if (!response.ok) throw await apiError(response);
     return response.json();
   }
@@ -326,6 +337,73 @@
         readFile(file).then(function (buf) {
           var bytes = new Uint8Array(buf);
           resolve({ base64: bytesToBase64(bytes), bytes: bytes, ext: (file.name.split(".").pop() || "jpg").toLowerCase() });
+        }).catch(reject);
+      }
+    });
+  }
+
+  function prepareIcon(file) {
+    return new Promise(function (resolve, reject) {
+      var ext = String(file.name.split(".").pop() || "png").toLowerCase();
+      if (ext === "svg") {
+        readFile(file).then(function (buf) {
+          var bytes = new Uint8Array(buf);
+          if (bytes.length > 2 * 1024 * 1024) {
+            reject(new Error("أيقونة SVG أكبر من 2 MB. استخدم PNG أو JPG."));
+            return;
+          }
+          resolve({ base64: bytesToBase64(bytes), bytes: bytes, ext: "svg" });
+        }).catch(reject);
+        return;
+      }
+      var url = "";
+      try { url = URL.createObjectURL(file); } catch (e) {}
+      var img = new Image();
+      img.onload = function () {
+        try {
+          var size = 512;
+          var canvas = document.createElement("canvas");
+          canvas.width = size;
+          canvas.height = size;
+          var ctx = canvas.getContext("2d");
+          ctx.clearRect(0, 0, size, size);
+          var sw = img.naturalWidth || img.width;
+          var sh = img.naturalHeight || img.height;
+          var scale = Math.max(size / sw, size / sh);
+          var dw = sw * scale;
+          var dh = sh * scale;
+          ctx.drawImage(img, (size - dw) / 2, (size - dh) / 2, dw, dh);
+          var dataUrl = canvas.toDataURL("image/png");
+          var comma = dataUrl.indexOf(",");
+          var base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
+          var binary = atob(base64);
+          var bytes = new Uint8Array(binary.length);
+          for (var i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
+          if (bytes.length > 950 * 1024 && canvas.toDataURL) {
+            dataUrl = canvas.toDataURL("image/jpeg", 0.9);
+            comma = dataUrl.indexOf(",");
+            base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
+            binary = atob(base64);
+            bytes = new Uint8Array(binary.length);
+            for (var j = 0; j < binary.length; j += 1) bytes[j] = binary.charCodeAt(j);
+            ext = "jpg";
+          }
+          if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
+          resolve({ base64: base64, bytes: bytes, ext: ext === "svg" ? "png" : ext });
+        } catch (err) {
+          if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
+          reject(new Error("تعذر معالجة الأيقونة."));
+        }
+      };
+      img.onerror = function () {
+        if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
+        reject(new Error("تعذر فتح الأيقونة."));
+      };
+      img.src = url || "";
+      if (!url) {
+        readFile(file).then(function (buf) {
+          var bytes = new Uint8Array(buf);
+          resolve({ base64: bytesToBase64(bytes), bytes: bytes, ext: ext });
         }).catch(reject);
       }
     });
@@ -579,9 +657,6 @@
       if (!/^(png|jpe?g|webp|svg)$/.test(iconExtension)) {
         return setStatus("الأيقونة يجب أن تكون PNG أو JPG أو WEBP أو SVG.", "error");
       }
-      if (iconFile.size > 1024 * 1024) {
-        return setStatus("حجم الأيقونة أكبر من 1 MB.", "error");
-      }
     }
     if (screenshotFiles.length > MAX_SCREENSHOTS) {
       return setStatus("يمكن رفع " + MAX_SCREENSHOTS + " لقطات شاشة كحد أقصى.", "error");
@@ -625,15 +700,14 @@
         ? existingEntry.icon
         : "assets/icons/system.svg";
       if (iconFile) {
-        setStatus("جارٍ رفع أيقونة التطبيق...");
-        var iconExtension = iconFile.name.split(".").pop().toLowerCase();
-        var iconName = slug(packageName) + "-" + Date.now() + "." + iconExtension;
+        setStatus("جارٍ تجهيز الأيقونة (512×512)...");
+        var preparedIcon = await prepareIcon(iconFile);
+        var iconName = slug(packageName) + "-" + Date.now() + "." + (preparedIcon.ext || "png");
         iconPath = "assets/uploads/" + iconName;
-        var iconBuffer = await readFile(iconFile);
-        var iconBase64 = bytesToBase64(new Uint8Array(iconBuffer));
+        setStatus("جارٍ رفع أيقونة التطبيق...");
         await putFile(
           iconPath,
-          iconBase64,
+          preparedIcon.base64,
           "Upload icon for " + name,
           null,
           token
@@ -855,13 +929,12 @@
       if (iconFile) {
         var ext = String(iconFile.name.split(".").pop() || "png").toLowerCase();
         if (!/^(png|jpe?g|webp|svg)$/.test(ext)) throw new Error("الأيقونة يجب أن تكون PNG أو JPG أو WEBP أو SVG.");
-        if (iconFile.size > 1024 * 1024) throw new Error("حجم الأيقونة أكبر من 1 MB.");
         var slugKey = slug(app.package || app.id || app.name || "app") || "app";
-        iconPath = "assets/uploads/" + slugKey + "-" + Date.now() + "." + ext;
+        setEditStatus("جارٍ تجهيز الأيقونة (512×512)...", "");
+        var prepared = await prepareIcon(iconFile);
+        iconPath = "assets/uploads/" + slugKey + "-" + Date.now() + "." + (prepared.ext || "png");
         setEditStatus("جارٍ رفع الأيقونة...", "");
-        var buf = await readFile(iconFile);
-        var b64 = bytesToBase64(new Uint8Array(buf));
-        await putFile(iconPath, b64, "Update icon for " + (app.name || slugKey), null, token);
+        await putFile(iconPath, prepared.base64, "Update icon for " + (app.name || slugKey), null, token);
       }
 
       setEditStatus("جارٍ تحديث قائمة التطبيقات...", "");
