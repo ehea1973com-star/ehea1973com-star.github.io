@@ -820,15 +820,15 @@ function openAppDetails(id) {
     id: "com-yahya-videoplayer",
     name: "مشغل فيديو يحيى",
     version: "2.0",
-    size: "3.0 MB",
+    size: "3.9 MB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "assets/uploads/com-yahya-videoplayer-v2.0-icon.png",
+    icon: "assets/uploads/com-yahya-videoplayer-icon.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com.yahya.videoplayer-v2.0.apk",
-    sha256: "e46087ac33538ceedf8e05d0b6276ae5eb1fcb923e1e37b0e3146feac91734c2",
+    sha256: "59698920fe5a16cdf5d48b8e5ae004292ebd3696e5b8514b043d9558daea90dc",
     type: "APK"
   }
 ,
