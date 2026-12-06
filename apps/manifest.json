@@ -657,13 +657,13 @@
       {
          "category" : "tools",
          "categoryLabel" : "أدوات",
-         "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض WinRAR احترافي يعرض محتويات ZIP / RAR / 7Z / TAR، يفتح الأرشيفات مباشرة من مدير الملفات، يطلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z، ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI.",
+         "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض WinRAR احترافي يعرض محتويات ZIP / RAR / 7Z / TAR، يفتح الأرشيفات مباشرة من مدير الملفات، يطلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP (بما فيها AES)، ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI.",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com-yahya-aicompressor-v1.3.apk",
+         "download" : "apps/com-yahya-aicompressor-v1.4.apk",
          "external" : false,
          "features" : [
             "فتح RAR / 7Z / ZIP مباشرة من مدير الملفات أو المتصفح",
-            "طلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z المحمية",
+            "طلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP المحمية",
             "أيقونة كتب WinRAR الحمراء والصفراء مع الأحزمة",
             "عارض أرشيف WinRAR: استعراض محتويات ZIP / RAR / 7Z / TAR",
             "دعم GZ / BZ2 / XZ كملفات مفردة داخل العارض",
@@ -672,19 +672,19 @@
             "استخراج الكل إلى Download/YahyaAI/WinRAR_...",
             "ضغط الفيديو وإخراج MP4 وإنشاء أرشيف ZIP و7Z"
          ],
-         "filename" : "com-yahya-aicompressor-v1.3.apk",
-         "icon" : "assets/uploads/com-yahya-aicompressor-v1.3-icon.png",
+         "filename" : "com-yahya-aicompressor-v1.4.apk",
+         "icon" : "assets/uploads/com-yahya-aicompressor-v1.4-icon.png",
          "id" : "com-yahya-aicompressor",
          "languages" : "عربي",
          "name" : "الضغط الذكي",
          "package" : "com.yahya.aicompressor",
          "platform" : "Android 5.0+",
          "screenshots" : [],
-         "sha256" : "2680e9f07bd3ee606e21f41a483fdd678b2a9f5dea2b2ec404ef8aa17eddb043",
-         "size" : 643558,
+         "sha256" : "12ab0de4c6b542c6417d6fa252229b37fd55bd19ff88d7affdc27dc27bb74705",
+         "size" : 709094,
          "type" : "APK",
-         "updatedAt" : "2026-12-06T17:29:21.000Z",
-         "version" : "1.3"
+         "updatedAt" : "2026-12-06T17:46:59.000Z",
+         "version" : "1.4"
       }
    ]
 }
