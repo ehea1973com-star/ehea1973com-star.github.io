@@ -531,19 +531,20 @@
       {
          "category" : "tools",
          "categoryLabel" : "أدوات",
-         "description" : "مشغل صوتي عربي بواجهة نيون: سرعة تشغيل 0.5x-2.0x، معادل صوت وباس، قائمة تشغيل وروابط يحيى المحفوظة (الموقع/تيليجرام/يوتيوب/فيسبوك/البريد).",
+         "description" : "مشغل صوتي عربي متطور: يدعم كل صيغ الصوت، جلب وبحث أصوات الجهاز، معادل احترافي بمنحنى أزرق وبريسِتات (روك/جاز/صالة/كهف)، تغيير الصوت (طفل/بنت/سكران)، تقوية الصوت، وأزرار تحكم دائرية.",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com.yahya.musicplayer-v1.2.apk",
+         "download" : "apps/com.yahya.musicplayer-v1.3.apk",
          "external" : false,
          "features" : [
-            "سرعة تشغيل من 0.5x إلى 2.0x",
-            "معادل صوت وباس مدمج",
-            "قائمة تشغيل محلية وروابط محفوظة",
-            "روابط يحيى المحفوظة (الموقع/تيليجرام/يوتيوب/فيسبوك/البريد)",
-            "واجهة نيون عربية / English"
+            "دعم كل صيغ الصوت وإضافة أي ملف صوتي",
+            "جلب كل أصوات الجهاز مع بحث سريع",
+            "معادل احترافي بمنحنى أزرق وبريسِتات روك/جاز/صالة/كهف",
+            "تغيير الصوت: طفل/بنت/سكران",
+            "تقوية الصوت وصدى الصالة والكهف",
+            "أزرار تشغيل/تكرار/سابق دائرية"
          ],
-         "filename" : "com.yahya.musicplayer-v1.2.apk",
-         "icon" : "assets/uploads/com-yahya-musicplayer-v1.2-icon.png",
+         "filename" : "com.yahya.musicplayer-v1.3.apk",
+         "icon" : "assets/uploads/com-yahya-musicplayer-v1.3-icon.png",
          "iconClass" : "icon-cyan",
          "id" : "com-yahya-musicplayer",
          "languages" : "عربي / English",
@@ -552,11 +553,11 @@
          "platform" : "Android 5.0+",
          "price" : "مجاني",
          "screenshots" : [],
-         "sha256" : "4b37418b5fd0dfc6aed41a78909a36e148e91f2adc96ed5a7f8be543f958681a",
-         "size" : 656061,
+         "sha256" : "856d779a47080f7054c6e3c9acde65dbc7efd70154b73d40f3b4a28578379738",
+         "size" : 660157,
          "type" : "APK",
-         "updatedAt" : "2026-12-06T13:04:56.000Z",
-         "version" : "1.2"
+         "updatedAt" : "2026-12-06T13:45:14.000Z",
+         "version" : "1.3"
       },
       {
          "category" : "tools",
