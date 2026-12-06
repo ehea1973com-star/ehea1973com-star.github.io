@@ -400,6 +400,183 @@ const appsData = [
     sha256: "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
     oldVersions: [
     ]
+  },
+{
+    id: "com-yahya-ziprar",
+    name: "ضاغط يحيى ZIP/RAR",
+    version: "1.0",
+    size: "416.7 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-ziprar-v1.0-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-ziprar-v1.0.apk",
+    sha256: "cd434d0a50b1a777406a2845bf323d2e5ffa2d7b57345a6412d46494a8edf6de",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-videoplayer",
+    name: "مشغل فيديو يحيى",
+    version: "2.0",
+    size: "3.9 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-videoplayer-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.videoplayer-v2.0.apk",
+    sha256: "59698920fe5a16cdf5d48b8e5ae004292ebd3696e5b8514b043d9558daea90dc",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-videodownloader",
+    name: "تحميل فيديو",
+    version: "1.1",
+    size: "548.7 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-videodownloader-v1.1-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.videodownloader-v1.1.apk",
+    sha256: "5df6d343120e576715f69ff90d567d1e38ced05459b0308d57742c3ed13fc02b",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-speakercleaner",
+    name: "منظف صوت الهاتف",
+    version: "1.0",
+    size: "568.7 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-speakercleaner-v1.0-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-speakercleaner-v1.0.apk",
+    sha256: "78d40824395cfc47fabb22828cafb9fd6d8a81dcd3bd26b8d2c97bc12a70adad",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-musicplayer",
+    name: "مشغل موسيقى يحيى",
+    version: "1.3.1",
+    size: "644.7 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-musicplayer-v1.3.1-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.musicplayer-v1.3.1.apk",
+    sha256: "94b80a34c1b6713c003e5d07e0c4bc0417ca6117937930f839356e9143c8afb4",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-clockneon",
+    name: "ساعة يحيى النيون",
+    version: "1.1",
+    size: "532.7 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-clockneon-v1.1-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.clockneon-v1.1.apk",
+    sha256: "0188579ab1cb866259a00584ebb9b800d298668a26e527cdb24f369a5ff788e4",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-clockcolor",
+    name: "ساعة يحيى الملونة",
+    version: "1.1",
+    size: "524.7 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-clockcolor-v1.1-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.clockcolor-v1.1.apk",
+    sha256: "3349cc500a8d6eeafae8c8660ccf201380df9d70a4ac00b8671368cc67abe749",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-clockminimal",
+    name: "ساعة يحيى المينيمال",
+    version: "1.1",
+    size: "212.7 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-clockminimal-v1.1-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.clockminimal-v1.1.apk",
+    sha256: "d949cca6c6696c3d2c4af37e0dc560a7b2c6b09a38431c014a21200e0cdd6b4b",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-clockgold",
+    name: "ساعة يحيى الذهبية",
+    version: "1.1",
+    size: "212.7 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-clockgold-v1.1-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.clockgold-v1.1.apk",
+    sha256: "7ed0ea5fef0539908acccb6c1f83e5f57f5e3a9eb1f3f440e6e269e5f530d175",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-aicompressor",
+    name: "الضغط الذكي",
+    version: "1.2",
+    size: "628.5 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-aicompressor-v1.2-icon.png",
+    iconClass: "icon-cyan",
+    description: "ضاغط ذكي مع عارض أرشيف WinRAR: ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، بحث داخل الأرشيف، واستخراج الكل أو المحدد إلى Download/YahyaAI.",
+    shortDesc: "ضاغط ذكي مع عارض أرشيف WinRAR وبحث واستخراج",
+    fullDesc: "ضاغط ذكي عربي لضغط الفيديو وإنشاء ZIP / 7Z وفك ضغط كل الصيغ الشائعة، مع عارض أرشيف WinRAR يعرض محتويات ZIP / RAR / 7Z / TAR ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI.",
+    download: "apps/com-yahya-aicompressor-v1.2.apk",
+    sha256: "99ae337a19e845b330017f04f81eb2c6fc7bfd2ab577660d04a23791df629051",
+    type: "APK"
+  }
+,
+  {
+    id: "com-yahya-fastdownloader",
+    name: "تحميل الملفات السريع",
+    version: "1.2",
+    size: "936.8 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-fastdownloader-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.fastdownloader-v1.2.apk",
+    sha256: "bb890e427bd82c76d4e7d217f1305943a55352641ce8842608294385818096c0",
+    type: "APK"
   }
 ];
 window.appsData = appsData;
@@ -799,183 +976,7 @@ function renderExtras() {
 function openAppDetails(id) {
   var app = null;
   for (var i = 0; i < appsData.length; i += 1) {
-    if (appsData[i].id === id) { app = appsData[i,
-  {
-    id: "com-yahya-ziprar",
-    name: "ضاغط يحيى ZIP/RAR",
-    version: "1.0",
-    size: "416.7 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-ziprar-v1.0-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com-yahya-ziprar-v1.0.apk",
-    sha256: "cd434d0a50b1a777406a2845bf323d2e5ffa2d7b57345a6412d46494a8edf6de",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-videoplayer",
-    name: "مشغل فيديو يحيى",
-    version: "2.0",
-    size: "3.9 MB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-videoplayer-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.videoplayer-v2.0.apk",
-    sha256: "59698920fe5a16cdf5d48b8e5ae004292ebd3696e5b8514b043d9558daea90dc",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-videodownloader",
-    name: "تحميل فيديو",
-    version: "1.1",
-    size: "548.7 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-videodownloader-v1.1-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.videodownloader-v1.1.apk",
-    sha256: "5df6d343120e576715f69ff90d567d1e38ced05459b0308d57742c3ed13fc02b",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-speakercleaner",
-    name: "منظف صوت الهاتف",
-    version: "1.0",
-    size: "568.7 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-speakercleaner-v1.0-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com-yahya-speakercleaner-v1.0.apk",
-    sha256: "78d40824395cfc47fabb22828cafb9fd6d8a81dcd3bd26b8d2c97bc12a70adad",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-musicplayer",
-    name: "مشغل موسيقى يحيى",
-    version: "1.3.1",
-    size: "644.7 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-musicplayer-v1.3.1-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.musicplayer-v1.3.1.apk",
-    sha256: "94b80a34c1b6713c003e5d07e0c4bc0417ca6117937930f839356e9143c8afb4",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-clockneon",
-    name: "ساعة يحيى النيون",
-    version: "1.1",
-    size: "532.7 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-clockneon-v1.1-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.clockneon-v1.1.apk",
-    sha256: "0188579ab1cb866259a00584ebb9b800d298668a26e527cdb24f369a5ff788e4",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-clockcolor",
-    name: "ساعة يحيى الملونة",
-    version: "1.1",
-    size: "524.7 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-clockcolor-v1.1-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.clockcolor-v1.1.apk",
-    sha256: "3349cc500a8d6eeafae8c8660ccf201380df9d70a4ac00b8671368cc67abe749",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-clockminimal",
-    name: "ساعة يحيى المينيمال",
-    version: "1.1",
-    size: "212.7 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-clockminimal-v1.1-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.clockminimal-v1.1.apk",
-    sha256: "d949cca6c6696c3d2c4af37e0dc560a7b2c6b09a38431c014a21200e0cdd6b4b",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-clockgold",
-    name: "ساعة يحيى الذهبية",
-    version: "1.1",
-    size: "212.7 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-clockgold-v1.1-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.clockgold-v1.1.apk",
-    sha256: "7ed0ea5fef0539908acccb6c1f83e5f57f5e3a9eb1f3f440e6e269e5f530d175",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-aicompressor",
-    name: "الضغط الذكي",
-    version: "1.2",
-    size: "628.5 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-aicompressor-v1.2-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com-yahya-aicompressor-v1.2.apk",
-    sha256: "99ae337a19e845b330017f04f81eb2c6fc7bfd2ab577660d04a23791df629051",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-fastdownloader",
-    name: "تحميل الملفات السريع",
-    version: "1.2",
-    size: "936.8 KB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-fastdownloader-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.fastdownloader-v1.2.apk",
-    sha256: "bb890e427bd82c76d4e7d217f1305943a55352641ce8842608294385818096c0",
-    type: "APK"
-  }
-]; break; }
+    if (appsData[i].id === id) { app = appsData[i]; break; }
   }
   if (!app) return;
   var modal = document.getElementById("appDetailsModal");

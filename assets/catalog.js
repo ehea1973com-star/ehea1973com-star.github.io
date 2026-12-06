@@ -414,7 +414,7 @@ window.YAHYA_APP_CATALOG = [
     category: "tools",
     icon: "assets/uploads/com-yahya-aicompressor-v1.2-icon.png",
     iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    description: "ضاغط ذكي مع عارض أرشيف WinRAR: ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، بحث داخل الأرشيف، واستخراج الكل أو المحدد إلى Download/YahyaAI.",
     download: "apps/com-yahya-aicompressor-v1.2.apk",
     sha256: "99ae337a19e845b330017f04f81eb2c6fc7bfd2ab577660d04a23791df629051",
     type: "APK"
