@@ -1867,14 +1867,20 @@
          "activation" : null,
          "category" : "tools",
          "categoryLabel" : "أدوات",
-         "description" : "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+         "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض أرشيف WinRAR لعرض محتويات ZIP / RAR / 7Z واستخراج الكل أو الملفات المحددة إلى Download/YahyaAI.",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com-yahya-aicompressor-v1.0.apk",
+         "download" : "apps/com-yahya-aicompressor-v1.1.apk",
          "external" : "",
          "features" : [
-            "تطبيق أُضيف حديثاً إلى مرفع يحيى."
+            "عارض أرشيف WinRAR: استعراض محتويات ZIP / RAR / 7Z",
+            "تحديد ملفات أو مجلدات واستخراج المحدد فقط",
+            "استخراج الكل إلى Download/YahyaAI/WinRAR_...",
+            "ضغط الفيديو وإخراج MP4",
+            "إنشاء أرشيف ZIP و7Z من عدة ملفات",
+            "فك ضغط RAR / 7Z / ZIP / TAR / GZ / BZ2 / XZ",
+            "واجهة نيون عربية وأزرار مخصصة"
          ],
-         "icon" : "assets/uploads/com-yahya-aicompressor-v1.0-icon.png",
+         "icon" : "assets/uploads/com-yahya-aicompressor-v1.1-icon.png",
          "iconClass" : "icon-cyan",
          "id" : "com-yahya-aicompressor",
          "languages" : "عربي",
@@ -1885,6 +1891,14 @@
          "releases" : [
             {
                "date" : "2026-12-06",
+               "file" : "com-yahya-aicompressor-v1.1.apk",
+               "sha256" : "551ab364b6cd07023bdf64dfa5a53c8b5f6b931c787221033f894592b20cdd7f",
+               "size" : "628.5 KB",
+               "url" : "apps/com-yahya-aicompressor-v1.1.apk",
+               "version" : "1.1"
+            },
+            {
+               "date" : "2026-12-06",
                "file" : "com-yahya-aicompressor-v1.0.apk",
                "sha256" : "970a93e73d1e2c30c38334f911fa6a7728317dd689c39a4c48ccf7be4b7e2819",
                "size" : "620.5 KB",
@@ -1893,12 +1907,12 @@
             }
          ],
          "screenshots" : [],
-         "sha256" : "970a93e73d1e2c30c38334f911fa6a7728317dd689c39a4c48ccf7be4b7e2819",
-         "size" : "620.5 KB",
-         "sizeBytes" : 635366,
+         "sha256" : "551ab364b6cd07023bdf64dfa5a53c8b5f6b931c787221033f894592b20cdd7f",
+         "size" : "628.5 KB",
+         "sizeBytes" : 643558,
          "type" : "APK",
          "updatedAt" : "2026-12-06",
-         "version" : "1.0"
+         "version" : "1.1"
       }
    ],
    "categories" : {
