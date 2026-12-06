@@ -947,16 +947,16 @@ function openAppDetails(id) {
   {
     id: "com-yahya-aicompressor",
     name: "الضغط الذكي",
-    version: "1.1",
+    version: "1.2",
     size: "628.5 KB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "assets/uploads/com-yahya-aicompressor-v1.1-icon.png",
+    icon: "assets/uploads/com-yahya-aicompressor-v1.2-icon.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com-yahya-aicompressor-v1.1.apk",
-    sha256: "551ab364b6cd07023bdf64dfa5a53c8b5f6b931c787221033f894592b20cdd7f",
+    download: "apps/com-yahya-aicompressor-v1.2.apk",
+    sha256: "99ae337a19e845b330017f04f81eb2c6fc7bfd2ab577660d04a23791df629051",
     type: "APK"
   }
 ,
