@@ -285,7 +285,7 @@
           <div class="field field-wide">
             <label for="iconFile">أيقونة التطبيق (اختياري)</label>
             <input id="iconFile" name="iconFile" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
-            <small>صورة مربعة PNG أو SVG. إن لم تختر أيقونة الآن، يمكنك إضافتها أو تغييرها لاحقًا بعد النشر من قسم «تعديل بعد النشر» أدناه.</small>
+            <small>أي مقاس صورة PNG/JPG/WEBP/SVG — تُقص وتُضغط تلقائيًا إلى 512×512 أثناء الرفع. إن لم تختر أيقونة الآن، يمكنك إضافتها أو تغييرها لاحقًا من قسم «تعديل بعد النشر» أدناه.</small>
           </div>
 
           <div class="field field-wide">
@@ -319,6 +319,7 @@
           <h2>ماذا يحدث بعد الرفع؟</h2>
           <ol>
             <li>يُرفع APK إلى مجلد <span dir="ltr">apps/</span> والأيقونة إلى <span dir="ltr">assets/uploads/</span>.</li>
+            <li>إذا كان اسم الحزمة موجودًا مسبقًا يتم <strong>استبدال النسخة والأيقونة والوصف تلقائيًا</strong> دون حاجة لحذف التطبيق القديم.</li>
             <li>تُرفع لقطات الشاشة إلى <span dir="ltr">assets/uploads/screens/</span> وتظهر في نافذة التفاصيل.</li>
             <li>تُضاف بيانات التطبيق والقسم إلى <span dir="ltr">apps/manifest.json</span>.</li>
             <li>تُحدّث بصمة SHA-256 في <span dir="ltr">apps/SHA256SUMS.txt</span>.</li>
@@ -346,7 +347,7 @@
           <div class="field">
             <label for="editIconFile">أيقونة جديدة (اختياري)</label>
             <input id="editIconFile" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
-            <small>PNG أو JPG أو WEBP أو SVG حتى 1 MB. اتركه فارغًا إذا أردت تعديل الوصف فقط.</small>
+            <small>أي مقاس PNG/JPG/WEBP/SVG — يُقص ويُضغط تلقائيًا إلى 512×512. اتركه فارغًا إذا أردت تعديل الوصف فقط.</small>
           </div>
           <div class="field field-wide">
             <label for="editDescription">الوصف</label>
