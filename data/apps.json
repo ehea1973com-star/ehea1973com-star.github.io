@@ -1,1791 +1,1878 @@
 {
-  "developer": "يحيى الحمزة",
-  "categories": {
-    "all": "الكل",
-    "tools": "أدوات",
-    "islamic": "أذكار",
-    "security": "حماية",
-    "games": "شحن ألعاب",
-    "diagnostics": "تشخيص",
-    "system": "نظامي"
-  },
-  "apps": [
-    {
-      "id": "yahya-pro-ide",
-      "name": "محرر يحيى Pro IDE",
-      "package": "com.yahya.proide",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "2.0.9",
-      "size": "477.7 KB",
-      "sizeBytes": 489198,
-      "platform": "Android 5.0+",
-      "languages": "عربي\/English",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-proide-1796366672645.png",
-      "iconClass": "icon-cyan",
-      "description": "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.",
-      "features": [
-        "محرر كود متعدد التبويبات مع أرقام أسطر وإكمال أقواس",
-        "معاينة حية للتصميمات",
-        "بحث واستبدال وتنسيق JSON",
-        "فتح وحفظ الملفات عبر SAF والوصول للتخزين الداخلي",
-        "شاشة حول التطبيق مع روابط المطور"
-      ],
-      "download": "apps\/com.yahya.proide-v2.0.9.apk",
-      "sha256": "af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835",
-      "screenshots": [],
-      "updatedAt": "2026-12-04",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "2.0.9",
-          "date": "2026-12-01",
-          "size": "477.7 KB",
-          "file": "com.yahya.proide-v2.0.9.apk",
-          "url": "apps\/com.yahya.proide-v2.0.9.apk",
-          "sha256": "af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835"
-        }
-      ]
-    },
-    {
-      "id": "com.gmail.heagoo.apkeditor.pro",
-      "name": "محرر التطبيقات",
-      "package": "com.gmail.heagoo.apkeditor.pro",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "4.2",
-      "size": "5.7 MB",
-      "sizeBytes": 5956955,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com.gmail.heagoo.apkeditor.pro.jpg",
-      "iconClass": "icon-cyan",
-      "description": "تحرير التطبيقات عربي إنكليزي   \nمحرر APK",
-      "features": [
-        "تحرير التطبيقات عربي إنكليزي"
-      ],
-      "download": "apps\/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
-      "sha256": "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda",
-      "screenshots": [],
-      "updatedAt": "2026-11-24",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "4.2",
-          "date": "",
-          "size": "5.7 MB",
-          "file": "com.gmail.heagoo.apkeditor.pro-v4.2.apk",
-          "url": "apps\/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
-          "sha256": "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.universalcopy",
-      "name": "ناسخ شامل",
-      "package": "com.yahya.universalcopy",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.9.1",
-      "size": "43.3 MB",
-      "sizeBytes": 45442554,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-universalcopy-1796366812878.png",
-      "iconClass": "icon-cyan",
-      "description": "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
-      "features": [
-        "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي"
-      ],
-      "download": "apps\/com.yahya.universalcopy-v1.9.1.apk",
-      "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
-      "screenshots": [],
-      "updatedAt": "2026-12-04",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.9.1",
-          "date": "",
-          "size": "43.3 MB",
-          "file": "com.yahya.universalcopy-v1.9.1.apk",
-          "url": "apps\/com.yahya.universalcopy-v1.9.1.apk",
-          "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf"
-        }
-      ]
-    },
-    {
-      "id": "yahya-apk-editor-pro",
-      "name": "محرر APK برو — منافس MT Manager",
-      "package": "com.yahya.apkeditor.pro",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "9.0.58",
-      "size": "3.3 MB",
-      "sizeBytes": 3476469,
-      "platform": "Android 5.0+",
-      "languages": "عربي\/English\/لغات متعددة",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-apkeditor-pro-1796366491836.png",
-      "iconClass": "icon-cyan",
-      "description": "محرر APK برو منافس MT Manager: محرر APK\/Arsc\/Dex\/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1\/V2\/V3، إصلاح تثبيت صامت، تعريب كامل عربي\/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد",
-      "features": [
-        "محرر APK برو منافس MT Manager: محرر APK\/Arsc\/Dex\/Smali",
-        "بحث عميق لكل المصفوفات",
-        "توقيع سريع V1\/V2\/V3",
-        "إصلاح تثبيت صامت",
-        "تعريب كامل عربي\/إنكليزي لكل الأدوات والواجهات"
-      ],
-      "download": "apps\/com.yahya.apkeditor.pro-v9.0.58.apk",
-      "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.apkeditor.pro-1796044072597-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.apkeditor.pro-1796044072597-3.jpg",
-        "assets\/uploads\/screens\/com-yahya-apkeditor-pro-1796366409674.jpg"
-      ],
-      "updatedAt": "2026-12-04",
-      "external": "https:\/\/ehea1973com-star.github.io\/go\/mt-manager-competitor\/",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "9.0.58",
-          "date": "2026-11-29",
-          "size": "3.3 MB",
-          "file": "com.yahya.apkeditor.pro-v9.0.58.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v9.0.58.apk",
-          "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7"
-        },
-        {
-          "version": "9.0.57",
-          "date": "2026-11-29",
-          "size": "3.3 MB",
-          "file": "com.yahya.apkeditor.pro-v9.0.57.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v9.0.57.apk",
-          "sha256": "53cc42e765ca0ee9708e6c650e8f069c1c160cb4b1c30d2c29ab7c82714481af"
-        },
-        {
-          "version": "8.9",
-          "date": "",
-          "size": "1.7 MB",
-          "file": "com.yahya.apkeditor.pro-v8.9.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.9.apk",
-          "sha256": "07fc1e6042dcfb415eb77189574666d868c76617e3b9831c7cfc5da3569ee143"
-        },
-        {
-          "version": "8.8",
-          "date": "",
-          "size": "1.7 MB",
-          "file": "com.yahya.apkeditor.pro-v8.8.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.8.apk",
-          "sha256": "eb33776ce59d8c7f2ab670d7af9e532ae5f97ede1597d32d77dc68e617142ddf"
-        },
-        {
-          "version": "8.7",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v8.7.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.7.apk",
-          "sha256": "630c2f2458b1b4d930fd7af5f56a859b09c25c21af6a88b43c9e7e117f14009f"
-        },
-        {
-          "version": "8.6",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v8.6.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.6.apk",
-          "sha256": "717635f60c07c1a972aba7330124652b30cb2eaf377ba3288f48520647b88673"
-        },
-        {
-          "version": "8.5",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v8.5.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.5.apk",
-          "sha256": "66eeb0d91d82b33d82bcfd31d7a560f6e302bc76765dab0fdf35b7b1351b908d"
-        },
-        {
-          "version": "8.4",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v8.4.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.4.apk",
-          "sha256": "e218b43f262ca0fd002f51011da5e1daea1182584f692d34705d259ae91c5477"
-        },
-        {
-          "version": "8.3",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v8.3.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.3.apk",
-          "sha256": "dc99f40fab1881c77273ee66dc4d601f57739fa78c2b78248d56d466696db063"
-        },
-        {
-          "version": "8.2",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v8.2.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.2.apk",
-          "sha256": "59249be9343569d34fc7b200c5b6d1783fee4f9849366a926a45e3f8f2350213"
-        },
-        {
-          "version": "8.1",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v8.1.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.1.apk",
-          "sha256": "2227c844a65d0f690fb4f9b5ffa2c180585d0cfed4ccd9fa74c117e0f6e24260"
-        },
-        {
-          "version": "8.0",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v8.0.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.0.apk",
-          "sha256": "6c609b6d5aa84b5816eacbc2c88e9814d24c0f6d5f6d8af91aaa7a1aa36dc1dc"
-        },
-        {
-          "version": "7.9",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.9.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.9.apk",
-          "sha256": "b26bd116457bcf3dc7dee692f6049d09b8992a0954ed925c8a362facde4f65e4"
-        },
-        {
-          "version": "7.8",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.8.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.8.apk",
-          "sha256": "42f74933fb12063fe7bf5b3ef8970fde6b404db3e003a7d81f886184f9e2e79c"
-        },
-        {
-          "version": "7.7",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.7.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.7.apk",
-          "sha256": "9bcdfe3d20b7285e8730586ae358de8fceb951cf5abbe6870692a5615b218371"
-        },
-        {
-          "version": "7.6",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.6.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.6.apk",
-          "sha256": "05c5ead2ec168b348f5f4d8e0fae40a0179a1e6345d1fa1f1a1bf64e95c894ae"
-        },
-        {
-          "version": "7.5",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.5.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.5.apk",
-          "sha256": "e7560547e34f4134f9aa19c7d8295abe465efa118162c6d43f90573d1e9c9f89"
-        },
-        {
-          "version": "7.4",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.4.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.4.apk",
-          "sha256": "90f0bfd2485074e4ae79bcd272c8d06e742358082a19988b57cdc5960d98efb0"
-        },
-        {
-          "version": "7.3",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.3.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.3.apk",
-          "sha256": "54940b5077168347b9bd7ef1065be0eba35e12a3bbe54a3f238ed291a2c4a1e3"
-        },
-        {
-          "version": "7.2",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.2.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.2.apk",
-          "sha256": "2d60a7b466dc8dd8238b163d5b328258ca3f163f4c77e6891dbb488be5eef545"
-        },
-        {
-          "version": "7.1",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.1.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.1.apk",
-          "sha256": "a41ab40a9621a731d838eee54f14be1b5c777d271dd92dcae4aab9fc57c29445"
-        },
-        {
-          "version": "7.0",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v7.0.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.0.apk",
-          "sha256": "dfcc18861a7d8a3775865ce06b562772c8378ec8a5694211296e9c86ecb20e53"
-        },
-        {
-          "version": "6.9",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.9.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.9.apk",
-          "sha256": "596db1bf3186284b4d850eecf2d9f21e80104790c80e331fa729f260c55321df"
-        },
-        {
-          "version": "6.8",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.8.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.8.apk",
-          "sha256": "7e837b38d87f57bb04844914839696ead778e87271309dfc1d517fba1986c638"
-        },
-        {
-          "version": "6.7",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.7.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.7.apk",
-          "sha256": "94d632958d3e3231074d18a37deb78698b09c553f3987d39eb42ebf040c837ee"
-        },
-        {
-          "version": "6.6",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.6.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.6.apk",
-          "sha256": "c0f9c75bae337292cacc39de1dbbd098587b0a483953cfae6ec474eac0999198"
-        },
-        {
-          "version": "6.5",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.5.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.5.apk",
-          "sha256": "4b723f1d4fdd3f866f5d303fc9d514ca53dbb479577d44bc3b3217c13c80f504"
-        },
-        {
-          "version": "6.4",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.4.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.4.apk",
-          "sha256": "1b271bd3654a299860ad21004e97971a2065719b1eb4b3832d19f62007915255"
-        },
-        {
-          "version": "6.3",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.3.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.3.apk",
-          "sha256": "a0efe026d0cc700fa8dfe2f0d29bff3d3325c4c6e8f317227210b587787d1dde"
-        },
-        {
-          "version": "6.2",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.2.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.2.apk",
-          "sha256": "aa1c2bedf651fea8df2806dd5e35b013c29450ae6526bb39e7e4d0bc1255db3e"
-        },
-        {
-          "version": "6.1",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.1.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.1.apk",
-          "sha256": "49bf1d60a800ada194f070091cce9b9e130552b1e626157e8fc68749f4d0e1ae"
-        },
-        {
-          "version": "6.0",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v6.0.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.0.apk",
-          "sha256": "5c143444e717d5a75acbd0d9a744b46fa41dc1171c7eb31c09ce9066ef2f0f94"
-        },
-        {
-          "version": "5.9",
-          "date": "",
-          "size": "",
-          "file": "com.yahya.apkeditor.pro-v5.9.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.9.apk",
-          "sha256": "8886e8796ef9144bf82d2e43087661586139934b4a0ab2578f6955f6c3b2c170"
-        },
-        {
-          "version": "5.8",
-          "date": "",
-          "size": "",
-          "file": "com.yahya.apkeditor.pro-v5.8.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.8.apk",
-          "sha256": "d22a210365f9b90d3028d9535b7a5aca905de33447ad17e40bc6b829e68ceb79"
-        },
-        {
-          "version": "5.7",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v5.7.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.7.apk",
-          "sha256": "c07c90e542f03743a9427799a0f354327d49eaba3fa257305aabd792f53bd902"
-        },
-        {
-          "version": "5.6",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v5.6.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.6.apk",
-          "sha256": "cd82725aa2c4ae81198fc6cc96960cd078ff183476788b597258a6c56dc2a1cd"
-        },
-        {
-          "version": "5.5",
-          "date": "",
-          "size": "1.6 MB",
-          "file": "com.yahya.apkeditor.pro-v5.5.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.5.apk",
-          "sha256": "eadc703f2e8e27a06086a70653b1d7eb82bd372053cca12d6e522a1474fc0129"
-        },
-        {
-          "version": "1.0",
-          "date": "2026-11-29",
-          "size": "3.3 MB",
-          "file": "com.yahya.apkeditor.pro-latest.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-latest.apk",
-          "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.app912681",
-      "name": "كاميرا",
-      "package": "com.yahya.app912681",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.1",
-      "size": "48 KB",
-      "sizeBytes": 49629,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-app912681-1796246987238.png",
-      "iconClass": "icon-cyan",
-      "description": "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
-      "features": [
-        "كاميرا بأزرار أيقونية",
-        "تصوير وتسجيل فيديو",
-        "تركيز باللمس",
-        "فلاتر ومحرر صور وفيديو"
-      ],
-      "download": "apps\/com.yahya.app912681-v1.1-fixed.apk",
-      "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
-      "screenshots": [],
-      "updatedAt": "2026-12-03",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.1",
-          "date": "2026-11-23",
-          "size": "48 KB",
-          "file": "com.yahya.app912681-v1.1-fixed.apk",
-          "url": "apps\/com.yahya.app912681-v1.1-fixed.apk",
-          "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.app358657",
-      "name": "آلة حاسبة",
-      "package": "com.yahya.app358657",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "3.3 MB",
-      "sizeBytes": 3457948,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app358657.jpg",
-      "iconClass": "icon-cyan",
-      "description": "آلة حاسبة معتبرة خفيفة جميلة",
-      "features": [
-        "آلة حاسبة معتبرة خفيفة جميلة"
-      ],
-      "download": "apps\/com.yahya.app358657-v1.0.apk",
-      "sha256": "b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app358657-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app358657-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app358657-3.jpg"
-      ],
-      "updatedAt": "2026-11-19",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-11-19",
-          "size": "3.3 MB",
-          "file": "com.yahya.app358657-v1.0.apk",
-          "url": "apps\/com.yahya.app358657-v1.0.apk",
-          "sha256": "b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.app932375",
-      "name": "كيبورد برتقالي",
-      "package": "com.yahya.app932375",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "14.2 MB",
-      "sizeBytes": 14904120,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-app932375-1796240079261.png",
-      "iconClass": "icon-cyan",
-      "description": "كيبورد  برتقالي👑👑👑👑👑",
-      "features": [
-        "كيبورد  برتقالي👑👑👑👑👑"
-      ],
-      "download": "apps\/com.yahya.app932375-v1.0.apk",
-      "sha256": "33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app932375-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app932375-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app932375-3.jpg"
-      ],
-      "updatedAt": "2026-12-02",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-11-18",
-          "size": "14.2 MB",
-          "file": "com.yahya.app932375-v1.0.apk",
-          "url": "apps\/com.yahya.app932375-v1.0.apk",
-          "sha256": "33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.app482165",
-      "name": "متصفح كروم  2",
-      "package": "com.yahya.app482165",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "3.3 MB",
-      "sizeBytes": 3457948,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app482165.jpg",
-      "iconClass": "icon-cyan",
-      "description": "متصفح  كروم  2",
-      "features": [
-        "متصفح  كروم  2"
-      ],
-      "download": "apps\/com.yahya.app482165-v1.0.apk",
-      "sha256": "be148c369a42c8432ac441af126505fe34a8df77dc71214d8055031299e3415c",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app482165-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app482165-2.jpg"
-      ],
-      "updatedAt": "2026-11-18",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-11-18",
-          "size": "3.3 MB",
-          "file": "com.yahya.app482165-v1.0.apk",
-          "url": "apps\/com.yahya.app482165-v1.0.apk",
-          "sha256": "be148c369a42c8432ac441af126505fe34a8df77dc71214d8055031299e3415c"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.app243086",
-      "name": "كاشف الدوال",
-      "package": "com.yahya.app243086",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "24 KB",
-      "sizeBytes": 25063,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-app243086-1796281409970.png",
-      "iconClass": "icon-cyan",
-      "description": "يكشف لك مكان الدوال للتطبيقات",
-      "features": [
-        "يكشف لك مكان الدوال للتطبيقات"
-      ],
-      "download": "apps\/com.yahya.app243086-v1.0.apk",
-      "sha256": "0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app243086-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app243086-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app243086-3.jpg"
-      ],
-      "updatedAt": "2026-12-03",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-11-18",
-          "size": "24 KB",
-          "file": "com.yahya.app243086-v1.0.apk",
-          "url": "apps\/com.yahya.app243086-v1.0.apk",
-          "sha256": "0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026"
-        }
-      ]
-    },
-    {
-      "id": "yahya-royal-keyboard",
-      "name": "كيبورد يحيى الملكي",
-      "package": "com.yahya.royalkeyboard",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "6.1",
-      "size": "14.8 MB",
-      "sizeBytes": 15481678,
-      "platform": "Android 6.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-royalkeyboard-1796318964640.png",
-      "iconClass": "icon-violet",
-      "description": "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅",
-      "features": [
-        "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅"
-      ],
-      "download": "apps\/com.yahya.royalkeyboard-v6.1.apk",
-      "sha256": "d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.royalkeyboard-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.royalkeyboard-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.royalkeyboard-3.jpg"
-      ],
-      "updatedAt": "2026-12-04",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "6.1",
-          "date": "2026-11-18",
-          "size": "14.8 MB",
-          "file": "com.yahya.royalkeyboard-v6.1.apk",
-          "url": "apps\/com.yahya.royalkeyboard-v6.1.apk",
-          "sha256": "d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09"
-        },
-        {
-          "version": "4.1",
-          "date": "2026-11-18",
-          "size": "14.2 MB",
-          "file": "com.yahya.royalkeyboard-v4.1.apk",
-          "url": "apps\/com.yahya.royalkeyboard-v4.1.apk",
-          "sha256": "79ebc539203bde244eceb96c26d99b906db7f28a24987d6b79f08b64da8059d9"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.app324196",
-      "name": "vip n ehya",
-      "package": "com.yahya.app324196",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "14.5 MB",
-      "sizeBytes": 15242191,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-app324196-1796281557051.png",
-      "iconClass": "icon-cyan",
-      "description": "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق",
-      "features": [
-        "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق"
-      ],
-      "download": "apps\/com.yahya.app324196-v1.0.apk",
-      "sha256": "4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app324196-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app324196-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app324196-3.jpg"
-      ],
-      "updatedAt": "2026-12-03",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-11-17",
-          "size": "14.5 MB",
-          "file": "com.yahya.app324196-v1.0.apk",
-          "url": "apps\/com.yahya.app324196-v1.0.apk",
-          "sha256": "4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.khayal",
-      "name": "خيال",
-      "package": "com.yahya.khayal",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "0.7.2",
-      "size": "21.8 MB",
-      "sizeBytes": 22811452,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-khayal-1796248736630.png",
-      "iconClass": "icon-cyan",
-      "description": "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي",
-      "features": [
-        "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي"
-      ],
-      "download": "apps\/com.yahya.khayal-v0.7.2.apk",
-      "sha256": "76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.khayal-1795072816328-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.khayal-1795072816328-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.khayal-1795072816328-3.jpg"
-      ],
-      "updatedAt": "2026-12-03",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "0.7.2",
-          "date": "2026-11-17",
-          "size": "21.8 MB",
-          "file": "com.yahya.khayal-v0.7.2.apk",
-          "url": "apps\/com.yahya.khayal-v0.7.2.apk",
-          "sha256": "76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608"
-        }
-      ]
-    },
-    {
-      "id": "app-copier-629650",
-      "name": "ناسخ التطبيقات",
-      "package": "com.yahya.app629650",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "165 KB",
-      "sizeBytes": 168946,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app629650.png",
-      "iconClass": "icon-cyan",
-      "description": "ينسخ ويشارك التطبيقات ويثبت APK",
-      "features": [
-        "ينسخ ويشارك التطبيقات ويثبت APK"
-      ],
-      "download": "apps\/com.yahya.app629650-v1.0.apk",
-      "sha256": "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app629650-1795012581487-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app629650-1795012581487-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app629650-1795012581487-3.jpg"
-      ],
-      "updatedAt": "2026-11-18",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-11-18",
-          "size": "165 KB",
-          "file": "com.yahya.app629650-v1.0.apk",
-          "url": "apps\/com.yahya.app629650-v1.0.apk",
-          "sha256": "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d"
-        }
-      ]
-    },
-    {
-      "id": "noor-al-fajr",
-      "name": "نور الفجر",
-      "package": "com.yahya.app755963",
-      "developer": "يحيى الحمزة",
-      "category": "islamic",
-      "categoryLabel": "أذكار",
-      "version": "1.3.4",
-      "size": "12.4 MB",
-      "sizeBytes": 13010890,
-      "platform": "Android 4.4+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-app755963-1796382596869.png",
-      "iconClass": "icon-gold",
-      "description": "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.",
-      "features": [
-        "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة",
-        "مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها"
-      ],
-      "download": "apps\/NoorAlFajr-v1.3.4.apk",
-      "sha256": "d284e03da5f80afbf139628703eb18f05fcae0f1899f21aee3ceb7ba1dbba2b9",
-      "screenshots": [
-        "assets\/uploads\/screens\/-1795071776331-1.jpg",
-        "assets\/uploads\/screens\/-1795071776331-2.jpg",
-        "assets\/uploads\/screens\/-1795071776331-3.jpg"
-      ],
-      "updatedAt": "2026-12-04",
-      "external": "https:\/\/ehea1973com-star.github.io\/apps\/NoorAlFajr-v1.3.4.apk",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.3.4",
-          "date": "2026-11-29",
-          "size": "12.4 MB",
-          "file": "NoorAlFajr-v1.3.4.apk",
-          "url": "apps\/NoorAlFajr-v1.3.4.apk",
-          "sha256": "d284e03da5f80afbf139628703eb18f05fcae0f1899f21aee3ceb7ba1dbba2b9"
-        },
-        {
-          "version": "1.3.3",
-          "date": "2026-11-24",
-          "size": "10.6 MB",
-          "file": "NoorAlFajr-v1.3.3.apk",
-          "url": "apps\/NoorAlFajr-v1.3.3.apk",
-          "sha256": "c68a66dde6d85eaa50a26b24c3a5d09dbb7a7dbc0c109120ce46d534b8b307c0"
-        },
-        {
-          "version": "1.3.2",
-          "date": "2026-11-24",
-          "size": "10.6 MB",
-          "file": "NoorAlFajr-v1.3.2.apk",
-          "url": "apps\/NoorAlFajr-v1.3.2.apk",
-          "sha256": "c428d8b80e10e6d99a70efa1b8093e4f7fed12fd298c56a7a2ffbdcbf8c0e135"
-        },
-        {
-          "version": "1.3.1",
-          "date": "2026-11-17",
-          "size": "10.6 MB",
-          "file": "NoorAlFajr-v1.3.1.apk",
-          "url": "apps\/NoorAlFajr-v1.3.1.apk",
-          "sha256": "702d048bfb939d103c0054d651afdf84b0bdcd54ff988ac76461d0c0ae49f291"
-        }
-      ]
-    },
-    {
-      "id": "yahya-manager-2",
-      "name": "Yahya Manager 2",
-      "package": "Yahya Manager 2",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "2.0.0",
-      "size": "3.9 MB",
-      "sizeBytes": 0,
-      "platform": "Android 8.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/yahya-manager-2-1796312042017.png",
-      "iconClass": "icon-violet",
-      "description": "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
-      "features": [
-        "أدوات إدارة وتشخيص متقدمة للأجهزة",
-        "مع واجهة تقنية موجهة للمستخدم المتقدم"
-      ],
-      "download": "apps\/YahyaManager2-v2.0.0-release.apk",
-      "sha256": "fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
-      "screenshots": [
-        "assets\/uploads\/screens\/yahya-manager-2-1795071957577-1.jpg",
-        "assets\/uploads\/screens\/yahya-manager-2-1795071957577-2.jpg",
-        "assets\/uploads\/screens\/yahya-manager-2-1795071957577-3.jpg"
-      ],
-      "updatedAt": "2026-12-03",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "2.0.0",
-          "date": "2026-11-17",
-          "size": "3.9 MB",
-          "file": "YahyaManager2-v2.0.0-release.apk",
-          "url": "apps\/YahyaManager2-v2.0.0-release.apk",
-          "sha256": "fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629"
-        }
-      ]
-    },
-    {
-      "id": "yahya-repairlive",
-      "name": "Yahya RepairLive",
-      "package": "Yahya RepairLive",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.6.1",
-      "size": "13.4 MB",
-      "sizeBytes": 14040200,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/icons\/repair.svg",
-      "iconClass": "icon-rose",
-      "description": "تطبيق إصلاح وبث مباشر مستقل، مع محادثة داخل الفيديو وتحسينات اتصال TURN.",
-      "features": [
-        "تطبيق إصلاح وبث مباشر مستقل",
-        "مع محادثة داخل الفيديو وتحسينات اتصال TURN"
-      ],
-      "download": "apps\/Yahya-1.6.1.apk",
-      "sha256": "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16",
-      "screenshots": [
-        "assets\/uploads\/screens\/yahya-repairlive-1795072156910-1.jpg",
-        "assets\/uploads\/screens\/yahya-repairlive-1795072156910-2.jpg"
-      ],
-      "updatedAt": "2026-11-19",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.6.1",
-          "date": "2026-11-19",
-          "size": "13.4 MB",
-          "file": "Yahya-1.6.1.apk",
-          "url": "apps\/Yahya-1.6.1.apk",
-          "sha256": "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16"
-        }
-      ]
-    },
-    {
-      "id": "yahya-shield",
-      "name": "Yahya Shield",
-      "package": "Yahya Shield",
-      "developer": "يحيى الحمزة",
-      "category": "security",
-      "categoryLabel": "حماية",
-      "version": "2.0",
-      "size": "7.2 MB",
-      "sizeBytes": 0,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/yahya-shield-1796312300372.png",
-      "iconClass": "icon-green",
-      "description": "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
-      "features": [
-        "درع حماية شامل: فحص الروابط عبر VirusTotal",
-        "موسوعة أعطال أوفلاين",
-        "دليل تفاعلي",
-        "وسبعة أيقونات للشاشة الرئيسية"
-      ],
-      "download": "apps\/YahyaShield-v2.0-system.apk",
-      "sha256": "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
-      "screenshots": [
-        "assets\/uploads\/screens\/yahya-shield-1795072462893-1.jpg",
-        "assets\/uploads\/screens\/yahya-shield-1795072462893-2.jpg",
-        "assets\/uploads\/screens\/yahya-shield-1795072462893-3.jpg"
-      ],
-      "updatedAt": "2026-12-03",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "2.0",
-          "date": "2026-11-17",
-          "size": "7.2 MB",
-          "file": "YahyaShield-v2.0-system.apk",
-          "url": "apps\/YahyaShield-v2.0-system.apk",
-          "sha256": "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412"
-        }
-      ]
-    },
-    {
-      "id": "yahya-account-help",
-      "name": "Yahya Account Help",
-      "package": "Yahya Account Help",
-      "developer": "يحيى الحمزة",
-      "category": "security",
-      "categoryLabel": "حماية",
-      "version": "2.0",
-      "size": "7.2 MB",
-      "sizeBytes": 0,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "icon": "assets\/icons\/account.svg",
-      "iconClass": "icon-blue",
-      "description": "دليل استعادة وحماية الحسابات: خطوات استعادة منظمة، قائمة تحقق للمصادقة الثنائية، نصائح أمان، دليل أوفلاين.",
-      "features": [
-        "دليل استعادة وحماية الحسابات: خطوات استعادة منظمة",
-        "قائمة تحقق للمصادقة الثنائية",
-        "نصائح أمان",
-        "دليل أوفلاين"
-      ],
-      "download": "apps\/YahyaAccountHelp-v2.0-system.apk",
-      "sha256": "8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7",
-      "screenshots": [
-        "assets\/uploads\/screens\/yahya-account-help-1795072643703-1.jpg",
-        "assets\/uploads\/screens\/yahya-account-help-1795072643703-2.jpg",
-        "assets\/uploads\/screens\/yahya-account-help-1795072643703-3.jpg"
-      ],
-      "updatedAt": "2026-11-19",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "2.0",
-          "date": "2026-11-18",
-          "size": "7.2 MB",
-          "file": "YahyaAccountHelp-v2.0-system.apk",
-          "url": "apps\/YahyaAccountHelp-v2.0-system.apk",
-          "sha256": "8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7"
-        }
-      ]
-    },
-    {
-      "id": "ehya-apk-bridge",
-      "name": "خزنة APK يحيى حمزة",
-      "package": "com.ehyahmza.apkbridge",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "165 KB",
-      "sizeBytes": 168946,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-ehyahmza-apkbridge-1796240725751.png",
-      "iconClass": "icon-cyan",
-      "description": "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256، وجسر تبادل عبر GitHub (inbox\/outbox) مع تثبيت بعد الموافقة.",
-      "features": [
-        "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256",
-        "وجسر تبادل عبر GitHub (inbox\/outbox) مع تثبيت بعد الموافقة"
-      ],
-      "download": "apps\/com.ehyahmza.apkbridge-v1.0.apk",
-      "sha256": "18105300c352021937f5c3d2b1609658da6d632df8e2d7f30cb788f5095e6b99",
-      "screenshots": [],
-      "updatedAt": "2026-12-02",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-11-19",
-          "size": "165 KB",
-          "file": "com.ehyahmza.apkbridge-v1.0.apk",
-          "url": "apps\/com.ehyahmza.apkbridge-v1.0.apk",
-          "sha256": "18105300c352021937f5c3d2b1609658da6d632df8e2d7f30cb788f5095e6b99"
-        }
-      ]
-    },
-    {
-      "id": "ehya-super-calc",
-      "name": "حاسبة يحيى برو",
-      "package": "com.ehyahmza.supercalc",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "65 KB",
-      "sizeBytes": 66079,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-ehyahmza-supercalc-1796248007638.png",
-      "iconClass": "icon-cyan",
-      "description": "حاسبة شاملة بخمس واجهات: أساسية، علمية، مبرمج، مالية وحياة، ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة.",
-      "features": [
-        "حاسبة شاملة بخمس واجهات: أساسية",
-        "مالية وحياة",
-        "ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة"
-      ],
-      "download": "apps\/com.ehyahmza.supercalc-v1.0.apk",
-      "sha256": "79f1cf369427c01be2dcbbafb9a2d95163e3a456ea2dd98c2587991ce231683b",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.ehyahmza.supercalc-1795124521120-1.jpg",
-        "assets\/uploads\/screens\/com.ehyahmza.supercalc-1795124521120-2.jpg",
-        "assets\/uploads\/screens\/com.ehyahmza.supercalc-1795124521120-3.jpg"
-      ],
-      "updatedAt": "2026-12-03",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-11-20",
-          "size": "65 KB",
-          "file": "com.ehyahmza.supercalc-v1.0.apk",
-          "url": "apps\/com.ehyahmza.supercalc-v1.0.apk",
-          "sha256": "79f1cf369427c01be2dcbbafb9a2d95163e3a456ea2dd98c2587991ce231683b"
-        }
-      ]
-    },
-    {
-      "id": "com.yahya.studio",
-      "name": "استوديو يحيى",
-      "package": "com.yahya.studio",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0.66",
-      "size": "1.3 MB",
-      "sizeBytes": 1310898,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-studio-1796247585683.png",
-      "iconClass": "icon-cyan",
-      "description": "استوديو يحيى: محرر فيديو وصور وصوت، قوالب جاهزة، ضاغط فيديو، ثيمات خشبية وبلورية، وحفظ مباشر في المعرض.",
-      "features": [
-        "استوديو يحيى: محرر فيديو وصور وصوت",
-        "قوالب جاهزة",
-        "ضاغط فيديو",
-        "ثيمات خشبية وبلورية",
-        "وحفظ مباشر في المعرض"
-      ],
-      "download": "apps\/com.yahya.studio-v1.0.66.apk",
-      "sha256": "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",
-      "screenshots": [],
-      "updatedAt": "2026-12-03",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0.66",
-          "date": "",
-          "size": "1.3 MB",
-          "file": "com.yahya.studio-v1.0.66.apk",
-          "url": "apps\/com.yahya.studio-v1.0.66.apk",
-          "sha256": "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec"
-        }
-      ]
-    },
-    {
-      "id": "smart-phone-detective",
-      "name": "Smart Phone Detective",
-      "package": "",
-      "developer": "يحيى الحمزة",
-      "category": "diagnostics",
-      "categoryLabel": "تشخيص",
-      "version": "1.3.1",
-      "size": "117 KB",
-      "sizeBytes": 0,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "25$",
-      "icon": "assets\/icons\/detective.svg",
-      "iconClass": "icon-cyan",
-      "description": "أداة تشخيص هواتف أوفلاين: USB\/OTG، الحساسات، الصوت، Fastboot، وموسوعة 31 عطلًا بمخططات داخلية تفاعلية.",
-      "features": [
-        "أداة تشخيص هواتف أوفلاين: USB\/OTG",
-        "وموسوعة 31 عطلًا بمخططات داخلية تفاعلية"
-      ],
-      "download": "apps\/SmartPhoneDetective-v1.3.1.apk",
-      "sha256": "346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa",
-      "screenshots": [],
-      "updatedAt": "2026-11-17",
-      "external": "",
-      "type": "APK",
-      "activation": {
-        "price": 25,
-        "whatsapp": "https:\/\/wa.me\/963935150431",
-        "note": "بعد التثبيت افتح التطبيق، انسخ كود الجهاز، ثم أرسله عبر واتساب لطلب كود التفعيل."
+   "apps" : [
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.proide-v2.0.9.apk",
+         "external" : "",
+         "features" : [
+            "محرر كود متعدد التبويبات مع أرقام أسطر وإكمال أقواس",
+            "معاينة حية للتصميمات",
+            "بحث واستبدال وتنسيق JSON",
+            "فتح وحفظ الملفات عبر SAF والوصول للتخزين الداخلي",
+            "شاشة حول التطبيق مع روابط المطور"
+         ],
+         "icon" : "assets/uploads/com-yahya-proide-1796366672645.png",
+         "iconClass" : "icon-cyan",
+         "id" : "yahya-pro-ide",
+         "languages" : "عربي/English",
+         "name" : "محرر يحيى Pro IDE",
+         "package" : "com.yahya.proide",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-01",
+               "file" : "com.yahya.proide-v2.0.9.apk",
+               "sha256" : "af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835",
+               "size" : "477.7 KB",
+               "url" : "apps/com.yahya.proide-v2.0.9.apk",
+               "version" : "2.0.9"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835",
+         "size" : "477.7 KB",
+         "sizeBytes" : 489198,
+         "type" : "APK",
+         "updatedAt" : "2026-12-04",
+         "version" : "2.0.9"
       },
-      "releases": [
-        {
-          "version": "1.3.1",
-          "date": "2026-11-17",
-          "size": "117 KB",
-          "file": "SmartPhoneDetective-v1.3.1.apk",
-          "url": "apps\/SmartPhoneDetective-v1.3.1.apk",
-          "sha256": "346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa"
-        },
-        {
-          "version": "1.3.0",
-          "date": "2026-11-17",
-          "size": "109 KB",
-          "file": "SmartPhoneDetective-v1.3.0.apk",
-          "url": "apps\/SmartPhoneDetective-v1.3.0.apk",
-          "sha256": "a64a74907cfba15272fc2ee32a10644e151b1aef050afdff081f98b33b423527"
-        }
-      ]
-    },
-    {
-      "id": "yahya-games-topup",
-      "name": "Yahya Games Topup",
-      "package": "",
-      "developer": "يحيى الحمزة",
-      "category": "games",
-      "categoryLabel": "شحن ألعاب",
-      "version": "2.0",
-      "size": "7.3 MB",
-      "sizeBytes": 0,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "icon": "assets\/icons\/games.svg",
-      "iconClass": "icon-cyan",
-      "description": "تطبيق شحن الألعاب بواجهة عربية واضحة، رابط واتساب مباشر، دليل أوفلاين، خلفيات، ومضاهاة بصمة اختيارية مع سبعة لانشرات.",
-      "features": [
-        "تطبيق شحن الألعاب بواجهة عربية واضحة",
-        "رابط واتساب مباشر",
-        "دليل أوفلاين",
-        "ومضاهاة بصمة اختيارية مع سبعة لانشرات"
-      ],
-      "download": "apps\/YahyaGamesTopup-v2.0-system.apk",
-      "sha256": "3c3f600d73ffd69c006b5d5c237f72a998e4d058a0a25b575623f81e829341a2",
-      "screenshots": [],
-      "updatedAt": "2026-11-17",
-      "external": "https:\/\/wa.me\/963935150431",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "2.0",
-          "date": "2026-11-17",
-          "size": "7.3 MB",
-          "file": "YahyaGamesTopup-v2.0-system.apk",
-          "url": "apps\/YahyaGamesTopup-v2.0-system.apk",
-          "sha256": "3c3f600d73ffd69c006b5d5c237f72a998e4d058a0a25b575623f81e829341a2"
-        }
-      ]
-    },
-    {
-      "id": "yahya-system-module",
-      "name": "Yahya System Module",
-      "package": "",
-      "developer": "يحيى الحمزة",
-      "category": "system",
-      "categoryLabel": "نظامي",
-      "version": "2.0",
-      "size": "22 MB",
-      "sizeBytes": 0,
-      "platform": "Magisk",
-      "languages": "3 تطبيقات",
-      "price": "مجاني",
-      "icon": "assets\/icons\/system.svg",
-      "iconClass": "icon-cyan",
-      "description": "وحدة Magisk لتثبيت التطبيقات الثلاثة في \/system\/priv-app مع صلاحيات صحيحة ودليل تحديث. مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا.",
-      "features": [
-        "وحدة Magisk لتثبيت التطبيقات الثلاثة في \/system\/priv-app مع صلاحيات صحيحة ودليل تحديث",
-        "مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا"
-      ],
-      "download": "apps\/YahyaApps-System-v2.0-Magisk.zip",
-      "sha256": "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
-      "screenshots": [],
-      "updatedAt": "2026-11-17",
-      "external": "",
-      "type": "Magisk",
-      "activation": null,
-      "releases": [
-        {
-          "version": "2.0",
-          "date": "2026-11-17",
-          "size": "22 MB",
-          "file": "YahyaApps-System-v2.0-Magisk.zip",
-          "url": "apps\/YahyaApps-System-v2.0-Magisk.zip",
-          "sha256": "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474"
-        }
-      ]
-    },
-    {
-      "id": "com-yahya-ziprar",
-      "name": "ضاغط يحيى ZIP\/RAR",
-      "package": "com.yahya.ziprar",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "ضغط ZIP وفك ZIP\/RAR داخل الهاتف مع اختيار الملفات وحفظ النتائج.",
-      "icon": "assets\/uploads\/com-yahya-ziprar-icon.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-04",
-      "size": "708.5 KB",
-      "sizeBytes": 725553,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "ضغط ZIP وفك ZIP\/RAR داخل الهاتف مع اختيار الملفات وحفظ النتائج.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com-yahya-ziprar-v1.0.apk",
-      "sha256": "9d0e89e493cf699865bc488898f0ee01d9eb17901fd581d8cc3ea73868f298b7",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": []
-    },
-    {
-      "id": "com-yahya-videoplayer",
-      "name": "مشغل فيديو يحيى",
-      "package": "com.yahya.videoplayer",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "مشغل فيديو مع اختيار ملف من الجهاز وتكرار وشاشة كاملة واستئناف التشغيل.",
-      "icon": "assets\/uploads\/com-yahya-videoplayer-1796414776699.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-04",
-      "size": "1016.5 KB",
-      "sizeBytes": 1040943,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "مشغل فيديو مع اختيار ملف من الجهاز وتكرار وشاشة كاملة واستئناف التشغيل.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com-yahya-videoplayer-v1.0.apk",
-      "sha256": "fe56dab811315353c865f10f9d6d90b504957ddb991f058a005df3e7a95b95b3",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": []
-    },
-    {
-      "id": "com-yahya-videodownloader",
-      "name": "تحميل فيديو",
-      "package": "com.yahya.videodownloader",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.1",
-      "description": "تحميل فيديو هات من النيت بسرعة الصق الرابط وانقر على السهم",
-      "icon": "assets\/uploads\/com.yahya.videodownloader-1796486643242.jpg",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.videodownloader-1796486650881-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.videodownloader-1796486655580-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.videodownloader-1796486660968-3.jpg"
-      ],
-      "updatedAt": "2026-12-05",
-      "size": "549 KB",
-      "sizeBytes": 561853,
-      "platform": "Android 5.0+",
-      "languages": "عربي\/English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "تحميل فيديوهات من الروابط المباشرة مع 12 تحميلاً متزامناً وإدارة التنزيلات.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com.yahya.videodownloader-v1.1.apk",
-      "sha256": "5df6d343120e576715f69ff90d567d1e38ced05459b0308d57742c3ed13fc02b",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.1",
-          "date": "2026-12-05",
-          "size": "549 KB",
-          "file": "com.yahya.videodownloader-v1.1.apk",
-          "url": "apps\/com.yahya.videodownloader-v1.1.apk",
-          "sha256": "5df6d343120e576715f69ff90d567d1e38ced05459b0308d57742c3ed13fc02b"
-        }
-      ]
-    },
-    {
-      "id": "com-yahya-speakercleaner",
-      "name": "منظف صوت الهاتف",
-      "package": "com.yahya.speakercleaner",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "مولد موجات صوتية لتنظيف فتحة السماعة من الغبار والماء.",
-      "icon": "assets\/uploads\/com-yahya-speakercleaner-1796414689819.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-04",
-      "size": "528.5 KB",
-      "sizeBytes": 541158,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "مولد موجات صوتية لتنظيف فتحة السماعة من الغبار والماء.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com-yahya-speakercleaner-v1.0.apk",
-      "sha256": "5800c620bf6e90b4fd156ba518846205786d7020e2324c06138bfebc8647ff88",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": []
-    },
-    {
-      "id": "com-yahya-musicplayer",
-      "name": "مشغل موسيقى يحيى",
-      "package": "com.yahya.musicplayer",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "مشغل موسيقى عربي\/إنجليزي مع قائمة ملفات وبحث وتحكم كامل وتصميم داكن.",
-      "icon": "assets\/uploads\/com-yahya-musicplayer-1796414452376.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-04",
-      "size": "584.5 KB",
-      "sizeBytes": 598502,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "مشغل موسيقى عربي\/إنجليزي مع قائمة ملفات وبحث وتحكم كامل وتصميم داكن.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com-yahya-musicplayer-v1.0.apk",
-      "sha256": "eb58e0576ffbce54475eaa74d5e2d2dbd11ef780ccd3b6a574af50989c570aca",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": []
-    },
-    {
-      "id": "com-yahya-clockneon",
-      "name": "ساعة نيون خلفية للهاتف",
-      "package": "com.yahya.clockneon",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "ساعة نيون خلفية مباشرة للهاتف الشهر واليوم والسنة مع الوقت",
-      "icon": "assets\/uploads\/com.yahya.clockneon-1796487787304.png",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.clockneon-1796487791774-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.clockneon-1796487796884-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.clockneon-1796487800140-3.jpg"
-      ],
-      "updatedAt": "2026-12-05",
-      "size": "509 KB",
-      "sizeBytes": 520893,
-      "platform": "Android 5.0+",
-      "languages": "عربي\/English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "ساعة رقمية بتصميم نيون متوهج مع عرض دائم ووضع ليلٍ مريح.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com.yahya.clockneon-v1.0.apk",
-      "sha256": "f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-12-05",
-          "size": "509 KB",
-          "file": "com.yahya.clockneon-v1.0.apk",
-          "url": "apps\/com.yahya.clockneon-v1.0.apk",
-          "sha256": "f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6"
-        }
-      ]
-    },
-    {
-      "id": "com-yahya-clockcolor",
-      "name": "ساعة خلفية للهاتف",
-      "package": "com.yahya.clockcolor",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "ساعة خلفية مباشرة للهاتف بنمط جميل انظر للقطات الشاشة",
-      "icon": "assets\/uploads\/com.yahya.clockcolor-1796487362591.jpg",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.clockcolor-1796487365326-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.clockcolor-1796487368784-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.clockcolor-1796487371885-3.jpg"
-      ],
-      "updatedAt": "2026-12-05",
-      "size": "501 KB",
-      "sizeBytes": 512701,
-      "platform": "Android 5.0+",
-      "languages": "عربي\/English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "ساعة ملونة بتدرجات متحركة وتصميم عصري.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com.yahya.clockcolor-v1.0.apk",
-      "sha256": "ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-12-05",
-          "size": "501 KB",
-          "file": "com.yahya.clockcolor-v1.0.apk",
-          "url": "apps\/com.yahya.clockcolor-v1.0.apk",
-          "sha256": "ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b"
-        }
-      ]
-    },
-    {
-      "id": "com-yahya-fastdownloader",
-      "name": "تحميل الملفات السريع",
-      "package": "com.yahya.fastdownloader",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "تحميل ملفات كبيرة بسرعة عبر 8 أجزاء متوازية ودعم استئناف التنزيل.",
-      "icon": "assets\/uploads\/com-yahya-fastdownloader-icon.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-06",
-      "size": "936.8 KB",
-      "sizeBytes": 959241,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "تحميل ملفات كبيرة بسرعة عبر 8 أجزاء متوازية ودعم استئناف التنزيل.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com-yahya-fastdownloader-v1.0.apk",
-      "sha256": "74c9a8ea5eb230c9d79a9f685e12f828c3bcc324ad4ff348f0968a0316ff98d5",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": []
-    },
-    {
-      "id": "com-yahya-clockgold",
-      "name": "الساعة الذهبية",
-      "package": "com.yahya.clockgold",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "الساعة الذهبية خلفية للهاتف مباشرة",
-      "icon": "assets\/uploads\/com.yahya.clockgold-1796489223882.jpg",
-      "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.clockgold-1796489227162-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.clockgold-1796489230411-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.clockgold-1796489233740-3.jpg"
-      ],
-      "updatedAt": "2026-12-05",
-      "size": "985 KB",
-      "sizeBytes": 1008393,
-      "platform": "Android 5.0+",
-      "languages": "عربي\/English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "ساعة أنيقة بتصميم ذهبي فاخر مع عرض الوقت والتاريخ.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com.yahya.clockgold-v1.0.apk",
-      "sha256": "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-12-05",
-          "size": "985 KB",
-          "file": "com.yahya.clockgold-v1.0.apk",
-          "url": "apps\/com.yahya.clockgold-v1.0.apk",
-          "sha256": "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba"
-        }
-      ]
-    },
-    {
-      "id": "com-yahya-clockminimal",
-      "name": "ساعة يحيى المينيمال",
-      "package": "com.yahya.clockminimal",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "ساعة بسيطة بتصميم مينيمال هادئ وواضح للقراءة.",
-      "icon": "assets\/uploads\/com-yahya-clockminimal-1796414377785.png",
-      "screenshots": [],
-      "updatedAt": "2026-12-05",
-      "size": "968.8 KB",
-      "sizeBytes": 992009,
-      "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "ساعة بسيطة بتصميم مينيمال هادئ وواضح للقراءة.",
-        "واجهة عربية \/ English",
-        "حقوق يحيى الحمزة"
-      ],
-      "download": "apps\/com-yahya-clockminimal-v1.0.apk",
-      "sha256": "dc05e79ce966d7b8039711a4d968ba2601631ca0469430ffd2726bd698aae309",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": []
-    },
-    {
-      "id": "yahya-file-yahyascificlockdesktop",
-      "name": "YahyaSciFiClockDesktop",
-      "package": "com.yahya.file.yahyascificlockdesktop",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "10.1 KB",
-      "sizeBytes": 10377,
-      "platform": "ملف",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "icon": "assets\/icons\/system.svg",
-      "iconClass": "icon-cyan",
-      "description": "ساعة خلفية للحاسوب جميلة",
-      "features": [
-        "تحميل مباشر من موقع يحيى.",
-        "الصيغة: BIN",
-        "بصمة SHA-256 موثّقة.",
-        "متوافق مع جميع الأجهزة."
-      ],
-      "download": "apps\/yahya-file-yahyascificlockdesktop-v1.0.bin",
-      "sha256": "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a",
-      "updatedAt": "2026-12-05",
-      "external": "",
-      "type": "BIN",
-      "activation": null,
-      "screenshots": [],
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-12-05",
-          "size": "10.1 KB",
-          "file": "yahya-file-yahyascificlockdesktop-v1.0.bin",
-          "url": "apps\/yahya-file-yahyascificlockdesktop-v1.0.bin",
-          "sha256": "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a"
-        }
-      ]
-    },
-    {
-      "id": "yahya-file-yahya-scifi-clock-desktop",
-      "name": "Yahya-SciFi-Clock-Desktop",
-      "package": "com.yahya.file.yahya-scifi-clock-desktop",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "size": "12.8 KB",
-      "sizeBytes": 13085,
-      "platform": "ملف",
-      "languages": "عربي \/ English",
-      "price": "مجاني",
-      "icon": "assets\/icons\/system.svg",
-      "iconClass": "icon-cyan",
-      "description": "فك الضغط ساعة للحاسوب",
-      "features": [
-        "تحميل مباشر من موقع يحيى.",
-        "الصيغة: BIN",
-        "بصمة SHA-256 موثّقة.",
-        "متوافق مع جميع الأجهزة."
-      ],
-      "download": "apps\/yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
-      "sha256": "3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3",
-      "updatedAt": "2026-12-05",
-      "external": "",
-      "type": "BIN",
-      "activation": null,
-      "screenshots": [],
-      "releases": [
-        {
-          "version": "1.0",
-          "date": "2026-12-05",
-          "size": "12.8 KB",
-          "file": "yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
-          "url": "apps\/yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
-          "sha256": "3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3"
-        }
-      ]
-    },
-    {
-      "id": "com-yahya-aicompressor",
-      "name": "Download\/app-yahya-icon-1796510478983.apk",
-      "package": "com.yahya.aicompressor",
-      "developer": "يحيى الحمزة",
-      "category": "tools",
-      "categoryLabel": "أدوات",
-      "version": "1.0",
-      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-      "icon": "",
-      "screenshots": [],
-      "updatedAt": "2026-12-06",
-      "size": "1.5 MB",
-      "sizeBytes": 1524272,
-      "platform": "Android 5.0+",
-      "languages": "عربي",
-      "price": "مجاني",
-      "iconClass": "icon-cyan",
-      "features": [
-        "تطبيق أُضيف حديثاً إلى مرفع يحيى."
-      ],
-      "download": "apps\/com-yahya-aicompressor-v1.0.apk",
-      "sha256": "c28c9b763e199a8b8c8fba2bbe8503c0750ea2469cb6ab5df73d1ea21e27874c",
-      "external": "",
-      "type": "APK",
-      "activation": null,
-      "releases": []
-    }
-  ]
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "تحرير التطبيقات عربي إنكليزي   \nمحرر APK",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
+         "external" : "",
+         "features" : [
+            "تحرير التطبيقات عربي إنكليزي"
+         ],
+         "icon" : "assets/uploads/com.gmail.heagoo.apkeditor.pro.jpg",
+         "iconClass" : "icon-cyan",
+         "id" : "com.gmail.heagoo.apkeditor.pro",
+         "languages" : "عربي",
+         "name" : "محرر التطبيقات",
+         "package" : "com.gmail.heagoo.apkeditor.pro",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "",
+               "file" : "com.gmail.heagoo.apkeditor.pro-v4.2.apk",
+               "sha256" : "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda",
+               "size" : "5.7 MB",
+               "url" : "apps/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
+               "version" : "4.2"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda",
+         "size" : "5.7 MB",
+         "sizeBytes" : 5956955,
+         "type" : "APK",
+         "updatedAt" : "2026-11-24",
+         "version" : "4.2"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.universalcopy-v1.9.1.apk",
+         "external" : "",
+         "features" : [
+            "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي"
+         ],
+         "icon" : "assets/uploads/com-yahya-universalcopy-1796366812878.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.universalcopy",
+         "languages" : "عربي",
+         "name" : "ناسخ شامل",
+         "package" : "com.yahya.universalcopy",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "",
+               "file" : "com.yahya.universalcopy-v1.9.1.apk",
+               "sha256" : "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
+               "size" : "43.3 MB",
+               "url" : "apps/com.yahya.universalcopy-v1.9.1.apk",
+               "version" : "1.9.1"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
+         "size" : "43.3 MB",
+         "sizeBytes" : 45442554,
+         "type" : "APK",
+         "updatedAt" : "2026-12-04",
+         "version" : "1.9.1"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
+         "external" : "https://ehea1973com-star.github.io/go/mt-manager-competitor/",
+         "features" : [
+            "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali",
+            "بحث عميق لكل المصفوفات",
+            "توقيع سريع V1/V2/V3",
+            "إصلاح تثبيت صامت",
+            "تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات"
+         ],
+         "icon" : "assets/uploads/com-yahya-apkeditor-pro-1796366491836.png",
+         "iconClass" : "icon-cyan",
+         "id" : "yahya-apk-editor-pro",
+         "languages" : "عربي/English/لغات متعددة",
+         "name" : "محرر APK برو — منافس MT Manager",
+         "package" : "com.yahya.apkeditor.pro",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-29",
+               "file" : "com.yahya.apkeditor.pro-v9.0.58.apk",
+               "sha256" : "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
+               "size" : "3.3 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
+               "version" : "9.0.58"
+            },
+            {
+               "date" : "2026-11-29",
+               "file" : "com.yahya.apkeditor.pro-v9.0.57.apk",
+               "sha256" : "53cc42e765ca0ee9708e6c650e8f069c1c160cb4b1c30d2c29ab7c82714481af",
+               "size" : "3.3 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v9.0.57.apk",
+               "version" : "9.0.57"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.9.apk",
+               "sha256" : "07fc1e6042dcfb415eb77189574666d868c76617e3b9831c7cfc5da3569ee143",
+               "size" : "1.7 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.9.apk",
+               "version" : "8.9"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.8.apk",
+               "sha256" : "eb33776ce59d8c7f2ab670d7af9e532ae5f97ede1597d32d77dc68e617142ddf",
+               "size" : "1.7 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.8.apk",
+               "version" : "8.8"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.7.apk",
+               "sha256" : "630c2f2458b1b4d930fd7af5f56a859b09c25c21af6a88b43c9e7e117f14009f",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.7.apk",
+               "version" : "8.7"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.6.apk",
+               "sha256" : "717635f60c07c1a972aba7330124652b30cb2eaf377ba3288f48520647b88673",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.6.apk",
+               "version" : "8.6"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.5.apk",
+               "sha256" : "66eeb0d91d82b33d82bcfd31d7a560f6e302bc76765dab0fdf35b7b1351b908d",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.5.apk",
+               "version" : "8.5"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.4.apk",
+               "sha256" : "e218b43f262ca0fd002f51011da5e1daea1182584f692d34705d259ae91c5477",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.4.apk",
+               "version" : "8.4"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.3.apk",
+               "sha256" : "dc99f40fab1881c77273ee66dc4d601f57739fa78c2b78248d56d466696db063",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.3.apk",
+               "version" : "8.3"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.2.apk",
+               "sha256" : "59249be9343569d34fc7b200c5b6d1783fee4f9849366a926a45e3f8f2350213",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.2.apk",
+               "version" : "8.2"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.1.apk",
+               "sha256" : "2227c844a65d0f690fb4f9b5ffa2c180585d0cfed4ccd9fa74c117e0f6e24260",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.1.apk",
+               "version" : "8.1"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v8.0.apk",
+               "sha256" : "6c609b6d5aa84b5816eacbc2c88e9814d24c0f6d5f6d8af91aaa7a1aa36dc1dc",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v8.0.apk",
+               "version" : "8.0"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.9.apk",
+               "sha256" : "b26bd116457bcf3dc7dee692f6049d09b8992a0954ed925c8a362facde4f65e4",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.9.apk",
+               "version" : "7.9"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.8.apk",
+               "sha256" : "42f74933fb12063fe7bf5b3ef8970fde6b404db3e003a7d81f886184f9e2e79c",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.8.apk",
+               "version" : "7.8"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.7.apk",
+               "sha256" : "9bcdfe3d20b7285e8730586ae358de8fceb951cf5abbe6870692a5615b218371",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.7.apk",
+               "version" : "7.7"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.6.apk",
+               "sha256" : "05c5ead2ec168b348f5f4d8e0fae40a0179a1e6345d1fa1f1a1bf64e95c894ae",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.6.apk",
+               "version" : "7.6"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.5.apk",
+               "sha256" : "e7560547e34f4134f9aa19c7d8295abe465efa118162c6d43f90573d1e9c9f89",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.5.apk",
+               "version" : "7.5"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.4.apk",
+               "sha256" : "90f0bfd2485074e4ae79bcd272c8d06e742358082a19988b57cdc5960d98efb0",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.4.apk",
+               "version" : "7.4"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.3.apk",
+               "sha256" : "54940b5077168347b9bd7ef1065be0eba35e12a3bbe54a3f238ed291a2c4a1e3",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.3.apk",
+               "version" : "7.3"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.2.apk",
+               "sha256" : "2d60a7b466dc8dd8238b163d5b328258ca3f163f4c77e6891dbb488be5eef545",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.2.apk",
+               "version" : "7.2"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.1.apk",
+               "sha256" : "a41ab40a9621a731d838eee54f14be1b5c777d271dd92dcae4aab9fc57c29445",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.1.apk",
+               "version" : "7.1"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v7.0.apk",
+               "sha256" : "dfcc18861a7d8a3775865ce06b562772c8378ec8a5694211296e9c86ecb20e53",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v7.0.apk",
+               "version" : "7.0"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.9.apk",
+               "sha256" : "596db1bf3186284b4d850eecf2d9f21e80104790c80e331fa729f260c55321df",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.9.apk",
+               "version" : "6.9"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.8.apk",
+               "sha256" : "7e837b38d87f57bb04844914839696ead778e87271309dfc1d517fba1986c638",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.8.apk",
+               "version" : "6.8"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.7.apk",
+               "sha256" : "94d632958d3e3231074d18a37deb78698b09c553f3987d39eb42ebf040c837ee",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.7.apk",
+               "version" : "6.7"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.6.apk",
+               "sha256" : "c0f9c75bae337292cacc39de1dbbd098587b0a483953cfae6ec474eac0999198",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.6.apk",
+               "version" : "6.6"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.5.apk",
+               "sha256" : "4b723f1d4fdd3f866f5d303fc9d514ca53dbb479577d44bc3b3217c13c80f504",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.5.apk",
+               "version" : "6.5"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.4.apk",
+               "sha256" : "1b271bd3654a299860ad21004e97971a2065719b1eb4b3832d19f62007915255",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.4.apk",
+               "version" : "6.4"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.3.apk",
+               "sha256" : "a0efe026d0cc700fa8dfe2f0d29bff3d3325c4c6e8f317227210b587787d1dde",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.3.apk",
+               "version" : "6.3"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.2.apk",
+               "sha256" : "aa1c2bedf651fea8df2806dd5e35b013c29450ae6526bb39e7e4d0bc1255db3e",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.2.apk",
+               "version" : "6.2"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.1.apk",
+               "sha256" : "49bf1d60a800ada194f070091cce9b9e130552b1e626157e8fc68749f4d0e1ae",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.1.apk",
+               "version" : "6.1"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v6.0.apk",
+               "sha256" : "5c143444e717d5a75acbd0d9a744b46fa41dc1171c7eb31c09ce9066ef2f0f94",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v6.0.apk",
+               "version" : "6.0"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v5.9.apk",
+               "sha256" : "8886e8796ef9144bf82d2e43087661586139934b4a0ab2578f6955f6c3b2c170",
+               "size" : "",
+               "url" : "apps/com.yahya.apkeditor.pro-v5.9.apk",
+               "version" : "5.9"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v5.8.apk",
+               "sha256" : "d22a210365f9b90d3028d9535b7a5aca905de33447ad17e40bc6b829e68ceb79",
+               "size" : "",
+               "url" : "apps/com.yahya.apkeditor.pro-v5.8.apk",
+               "version" : "5.8"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v5.7.apk",
+               "sha256" : "c07c90e542f03743a9427799a0f354327d49eaba3fa257305aabd792f53bd902",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v5.7.apk",
+               "version" : "5.7"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v5.6.apk",
+               "sha256" : "cd82725aa2c4ae81198fc6cc96960cd078ff183476788b597258a6c56dc2a1cd",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v5.6.apk",
+               "version" : "5.6"
+            },
+            {
+               "date" : "",
+               "file" : "com.yahya.apkeditor.pro-v5.5.apk",
+               "sha256" : "eadc703f2e8e27a06086a70653b1d7eb82bd372053cca12d6e522a1474fc0129",
+               "size" : "1.6 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-v5.5.apk",
+               "version" : "5.5"
+            },
+            {
+               "date" : "2026-11-29",
+               "file" : "com.yahya.apkeditor.pro-latest.apk",
+               "sha256" : "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
+               "size" : "3.3 MB",
+               "url" : "apps/com.yahya.apkeditor.pro-latest.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-2.jpg",
+            "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-3.jpg",
+            "assets/uploads/screens/com-yahya-apkeditor-pro-1796366409674.jpg"
+         ],
+         "sha256" : "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
+         "size" : "3.3 MB",
+         "sizeBytes" : 3476469,
+         "type" : "APK",
+         "updatedAt" : "2026-12-04",
+         "version" : "9.0.58"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.app912681-v1.1-fixed.apk",
+         "external" : "",
+         "features" : [
+            "كاميرا بأزرار أيقونية",
+            "تصوير وتسجيل فيديو",
+            "تركيز باللمس",
+            "فلاتر ومحرر صور وفيديو"
+         ],
+         "icon" : "assets/uploads/com-yahya-app912681-1796246987238.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.app912681",
+         "languages" : "عربي",
+         "name" : "كاميرا",
+         "package" : "com.yahya.app912681",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-23",
+               "file" : "com.yahya.app912681-v1.1-fixed.apk",
+               "sha256" : "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
+               "size" : "48 KB",
+               "url" : "apps/com.yahya.app912681-v1.1-fixed.apk",
+               "version" : "1.1"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
+         "size" : "48 KB",
+         "sizeBytes" : 49629,
+         "type" : "APK",
+         "updatedAt" : "2026-12-03",
+         "version" : "1.1"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "آلة حاسبة معتبرة خفيفة جميلة",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.app358657-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "آلة حاسبة معتبرة خفيفة جميلة"
+         ],
+         "icon" : "assets/uploads/com.yahya.app358657.jpg",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.app358657",
+         "languages" : "عربي",
+         "name" : "آلة حاسبة",
+         "package" : "com.yahya.app358657",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-19",
+               "file" : "com.yahya.app358657-v1.0.apk",
+               "sha256" : "b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
+               "size" : "3.3 MB",
+               "url" : "apps/com.yahya.app358657-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.app358657-1.jpg",
+            "assets/uploads/screens/com.yahya.app358657-2.jpg",
+            "assets/uploads/screens/com.yahya.app358657-3.jpg"
+         ],
+         "sha256" : "b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
+         "size" : "3.3 MB",
+         "sizeBytes" : 3457948,
+         "type" : "APK",
+         "updatedAt" : "2026-11-19",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "كيبورد  برتقالي👑👑👑👑👑",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.app932375-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "كيبورد  برتقالي👑👑👑👑👑"
+         ],
+         "icon" : "assets/uploads/com-yahya-app932375-1796240079261.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.app932375",
+         "languages" : "عربي",
+         "name" : "كيبورد برتقالي",
+         "package" : "com.yahya.app932375",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-18",
+               "file" : "com.yahya.app932375-v1.0.apk",
+               "sha256" : "33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e",
+               "size" : "14.2 MB",
+               "url" : "apps/com.yahya.app932375-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.app932375-1.jpg",
+            "assets/uploads/screens/com.yahya.app932375-2.jpg",
+            "assets/uploads/screens/com.yahya.app932375-3.jpg"
+         ],
+         "sha256" : "33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e",
+         "size" : "14.2 MB",
+         "sizeBytes" : 14904120,
+         "type" : "APK",
+         "updatedAt" : "2026-12-02",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "متصفح  كروم  2",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.app482165-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "متصفح  كروم  2"
+         ],
+         "icon" : "assets/uploads/com.yahya.app482165.jpg",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.app482165",
+         "languages" : "عربي",
+         "name" : "متصفح كروم  2",
+         "package" : "com.yahya.app482165",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-18",
+               "file" : "com.yahya.app482165-v1.0.apk",
+               "sha256" : "be148c369a42c8432ac441af126505fe34a8df77dc71214d8055031299e3415c",
+               "size" : "3.3 MB",
+               "url" : "apps/com.yahya.app482165-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.app482165-1.jpg",
+            "assets/uploads/screens/com.yahya.app482165-2.jpg"
+         ],
+         "sha256" : "be148c369a42c8432ac441af126505fe34a8df77dc71214d8055031299e3415c",
+         "size" : "3.3 MB",
+         "sizeBytes" : 3457948,
+         "type" : "APK",
+         "updatedAt" : "2026-11-18",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "يكشف لك مكان الدوال للتطبيقات",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.app243086-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "يكشف لك مكان الدوال للتطبيقات"
+         ],
+         "icon" : "assets/uploads/com-yahya-app243086-1796281409970.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.app243086",
+         "languages" : "عربي",
+         "name" : "كاشف الدوال",
+         "package" : "com.yahya.app243086",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-18",
+               "file" : "com.yahya.app243086-v1.0.apk",
+               "sha256" : "0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026",
+               "size" : "24 KB",
+               "url" : "apps/com.yahya.app243086-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.app243086-1.jpg",
+            "assets/uploads/screens/com.yahya.app243086-2.jpg",
+            "assets/uploads/screens/com.yahya.app243086-3.jpg"
+         ],
+         "sha256" : "0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026",
+         "size" : "24 KB",
+         "sizeBytes" : 25063,
+         "type" : "APK",
+         "updatedAt" : "2026-12-03",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.royalkeyboard-v6.1.apk",
+         "external" : "",
+         "features" : [
+            "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅"
+         ],
+         "icon" : "assets/uploads/com-yahya-royalkeyboard-1796318964640.png",
+         "iconClass" : "icon-violet",
+         "id" : "yahya-royal-keyboard",
+         "languages" : "عربي / English",
+         "name" : "كيبورد يحيى الملكي",
+         "package" : "com.yahya.royalkeyboard",
+         "platform" : "Android 6.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-18",
+               "file" : "com.yahya.royalkeyboard-v6.1.apk",
+               "sha256" : "d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09",
+               "size" : "14.8 MB",
+               "url" : "apps/com.yahya.royalkeyboard-v6.1.apk",
+               "version" : "6.1"
+            },
+            {
+               "date" : "2026-11-18",
+               "file" : "com.yahya.royalkeyboard-v4.1.apk",
+               "sha256" : "79ebc539203bde244eceb96c26d99b906db7f28a24987d6b79f08b64da8059d9",
+               "size" : "14.2 MB",
+               "url" : "apps/com.yahya.royalkeyboard-v4.1.apk",
+               "version" : "4.1"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.royalkeyboard-1.jpg",
+            "assets/uploads/screens/com.yahya.royalkeyboard-2.jpg",
+            "assets/uploads/screens/com.yahya.royalkeyboard-3.jpg"
+         ],
+         "sha256" : "d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09",
+         "size" : "14.8 MB",
+         "sizeBytes" : 15481678,
+         "type" : "APK",
+         "updatedAt" : "2026-12-04",
+         "version" : "6.1"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.app324196-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق"
+         ],
+         "icon" : "assets/uploads/com-yahya-app324196-1796281557051.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.app324196",
+         "languages" : "عربي",
+         "name" : "vip n ehya",
+         "package" : "com.yahya.app324196",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-17",
+               "file" : "com.yahya.app324196-v1.0.apk",
+               "sha256" : "4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58",
+               "size" : "14.5 MB",
+               "url" : "apps/com.yahya.app324196-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.app324196-1.jpg",
+            "assets/uploads/screens/com.yahya.app324196-2.jpg",
+            "assets/uploads/screens/com.yahya.app324196-3.jpg"
+         ],
+         "sha256" : "4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58",
+         "size" : "14.5 MB",
+         "sizeBytes" : 15242191,
+         "type" : "APK",
+         "updatedAt" : "2026-12-03",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.khayal-v0.7.2.apk",
+         "external" : "",
+         "features" : [
+            "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي"
+         ],
+         "icon" : "assets/uploads/com-yahya-khayal-1796248736630.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.khayal",
+         "languages" : "عربي",
+         "name" : "خيال",
+         "package" : "com.yahya.khayal",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-17",
+               "file" : "com.yahya.khayal-v0.7.2.apk",
+               "sha256" : "76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608",
+               "size" : "21.8 MB",
+               "url" : "apps/com.yahya.khayal-v0.7.2.apk",
+               "version" : "0.7.2"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.khayal-1795072816328-1.jpg",
+            "assets/uploads/screens/com.yahya.khayal-1795072816328-2.jpg",
+            "assets/uploads/screens/com.yahya.khayal-1795072816328-3.jpg"
+         ],
+         "sha256" : "76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608",
+         "size" : "21.8 MB",
+         "sizeBytes" : 22811452,
+         "type" : "APK",
+         "updatedAt" : "2026-12-03",
+         "version" : "0.7.2"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "ينسخ ويشارك التطبيقات ويثبت APK",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.app629650-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "ينسخ ويشارك التطبيقات ويثبت APK"
+         ],
+         "icon" : "assets/uploads/com.yahya.app629650.png",
+         "iconClass" : "icon-cyan",
+         "id" : "app-copier-629650",
+         "languages" : "عربي",
+         "name" : "ناسخ التطبيقات",
+         "package" : "com.yahya.app629650",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-18",
+               "file" : "com.yahya.app629650-v1.0.apk",
+               "sha256" : "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d",
+               "size" : "165 KB",
+               "url" : "apps/com.yahya.app629650-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.app629650-1795012581487-1.jpg",
+            "assets/uploads/screens/com.yahya.app629650-1795012581487-2.jpg",
+            "assets/uploads/screens/com.yahya.app629650-1795012581487-3.jpg"
+         ],
+         "sha256" : "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d",
+         "size" : "165 KB",
+         "sizeBytes" : 168946,
+         "type" : "APK",
+         "updatedAt" : "2026-11-18",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "islamic",
+         "categoryLabel" : "أذكار",
+         "description" : "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/NoorAlFajr-v1.3.4.apk",
+         "external" : "https://ehea1973com-star.github.io/apps/NoorAlFajr-v1.3.4.apk",
+         "features" : [
+            "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة",
+            "مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها"
+         ],
+         "icon" : "assets/uploads/com-yahya-app755963-1796382596869.png",
+         "iconClass" : "icon-gold",
+         "id" : "noor-al-fajr",
+         "languages" : "عربي",
+         "name" : "نور الفجر",
+         "package" : "com.yahya.app755963",
+         "platform" : "Android 4.4+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-29",
+               "file" : "NoorAlFajr-v1.3.4.apk",
+               "sha256" : "d284e03da5f80afbf139628703eb18f05fcae0f1899f21aee3ceb7ba1dbba2b9",
+               "size" : "12.4 MB",
+               "url" : "apps/NoorAlFajr-v1.3.4.apk",
+               "version" : "1.3.4"
+            },
+            {
+               "date" : "2026-11-24",
+               "file" : "NoorAlFajr-v1.3.3.apk",
+               "sha256" : "c68a66dde6d85eaa50a26b24c3a5d09dbb7a7dbc0c109120ce46d534b8b307c0",
+               "size" : "10.6 MB",
+               "url" : "apps/NoorAlFajr-v1.3.3.apk",
+               "version" : "1.3.3"
+            },
+            {
+               "date" : "2026-11-24",
+               "file" : "NoorAlFajr-v1.3.2.apk",
+               "sha256" : "c428d8b80e10e6d99a70efa1b8093e4f7fed12fd298c56a7a2ffbdcbf8c0e135",
+               "size" : "10.6 MB",
+               "url" : "apps/NoorAlFajr-v1.3.2.apk",
+               "version" : "1.3.2"
+            },
+            {
+               "date" : "2026-11-17",
+               "file" : "NoorAlFajr-v1.3.1.apk",
+               "sha256" : "702d048bfb939d103c0054d651afdf84b0bdcd54ff988ac76461d0c0ae49f291",
+               "size" : "10.6 MB",
+               "url" : "apps/NoorAlFajr-v1.3.1.apk",
+               "version" : "1.3.1"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/-1795071776331-1.jpg",
+            "assets/uploads/screens/-1795071776331-2.jpg",
+            "assets/uploads/screens/-1795071776331-3.jpg"
+         ],
+         "sha256" : "d284e03da5f80afbf139628703eb18f05fcae0f1899f21aee3ceb7ba1dbba2b9",
+         "size" : "12.4 MB",
+         "sizeBytes" : 13010890,
+         "type" : "APK",
+         "updatedAt" : "2026-12-04",
+         "version" : "1.3.4"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/YahyaManager2-v2.0.0-release.apk",
+         "external" : "",
+         "features" : [
+            "أدوات إدارة وتشخيص متقدمة للأجهزة",
+            "مع واجهة تقنية موجهة للمستخدم المتقدم"
+         ],
+         "icon" : "assets/uploads/yahya-manager-2-1796312042017.png",
+         "iconClass" : "icon-violet",
+         "id" : "yahya-manager-2",
+         "languages" : "عربي / English",
+         "name" : "Yahya Manager 2",
+         "package" : "Yahya Manager 2",
+         "platform" : "Android 8.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-17",
+               "file" : "YahyaManager2-v2.0.0-release.apk",
+               "sha256" : "fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
+               "size" : "3.9 MB",
+               "url" : "apps/YahyaManager2-v2.0.0-release.apk",
+               "version" : "2.0.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/yahya-manager-2-1795071957577-1.jpg",
+            "assets/uploads/screens/yahya-manager-2-1795071957577-2.jpg",
+            "assets/uploads/screens/yahya-manager-2-1795071957577-3.jpg"
+         ],
+         "sha256" : "fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
+         "size" : "3.9 MB",
+         "sizeBytes" : 0,
+         "type" : "APK",
+         "updatedAt" : "2026-12-03",
+         "version" : "2.0.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "تطبيق إصلاح وبث مباشر مستقل، مع محادثة داخل الفيديو وتحسينات اتصال TURN.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/Yahya-1.6.1.apk",
+         "features" : [
+            "تطبيق إصلاح وبث مباشر مستقل",
+            "مع محادثة داخل الفيديو وتحسينات اتصال TURN"
+         ],
+         "icon" : "assets/icons/repair.svg",
+         "iconClass" : "icon-rose",
+         "id" : "yahya-repairlive",
+         "languages" : "عربي",
+         "name" : "Yahya RepairLive",
+         "package" : "Yahya RepairLive",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-19",
+               "file" : "Yahya-1.6.1.apk",
+               "sha256" : "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16",
+               "size" : "13.4 MB",
+               "url" : "apps/Yahya-1.6.1.apk",
+               "version" : "1.6.1"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/yahya-repairlive-1795072156910-1.jpg",
+            "assets/uploads/screens/yahya-repairlive-1795072156910-2.jpg"
+         ],
+         "sha256" : "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16",
+         "size" : "13.4 MB",
+         "sizeBytes" : 14040200,
+         "type" : "APK",
+         "updatedAt" : "2026-11-19",
+         "version" : "1.6.1"
+      },
+      {
+         "activation" : null,
+         "category" : "security",
+         "categoryLabel" : "حماية",
+         "description" : "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/YahyaShield-v2.0-system.apk",
+         "external" : "",
+         "features" : [
+            "درع حماية شامل: فحص الروابط عبر VirusTotal",
+            "موسوعة أعطال أوفلاين",
+            "دليل تفاعلي",
+            "وسبعة أيقونات للشاشة الرئيسية"
+         ],
+         "icon" : "assets/uploads/yahya-shield-1796312300372.png",
+         "iconClass" : "icon-green",
+         "id" : "yahya-shield",
+         "languages" : "عربي / English",
+         "name" : "Yahya Shield",
+         "package" : "Yahya Shield",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-17",
+               "file" : "YahyaShield-v2.0-system.apk",
+               "sha256" : "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
+               "size" : "7.2 MB",
+               "url" : "apps/YahyaShield-v2.0-system.apk",
+               "version" : "2.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/yahya-shield-1795072462893-1.jpg",
+            "assets/uploads/screens/yahya-shield-1795072462893-2.jpg",
+            "assets/uploads/screens/yahya-shield-1795072462893-3.jpg"
+         ],
+         "sha256" : "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
+         "size" : "7.2 MB",
+         "sizeBytes" : 0,
+         "type" : "APK",
+         "updatedAt" : "2026-12-03",
+         "version" : "2.0"
+      },
+      {
+         "activation" : null,
+         "category" : "security",
+         "categoryLabel" : "حماية",
+         "description" : "دليل استعادة وحماية الحسابات: خطوات استعادة منظمة، قائمة تحقق للمصادقة الثنائية، نصائح أمان، دليل أوفلاين.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/YahyaAccountHelp-v2.0-system.apk",
+         "external" : "",
+         "features" : [
+            "دليل استعادة وحماية الحسابات: خطوات استعادة منظمة",
+            "قائمة تحقق للمصادقة الثنائية",
+            "نصائح أمان",
+            "دليل أوفلاين"
+         ],
+         "icon" : "assets/icons/account.svg",
+         "iconClass" : "icon-blue",
+         "id" : "yahya-account-help",
+         "languages" : "عربي / English",
+         "name" : "Yahya Account Help",
+         "package" : "Yahya Account Help",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-18",
+               "file" : "YahyaAccountHelp-v2.0-system.apk",
+               "sha256" : "8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7",
+               "size" : "7.2 MB",
+               "url" : "apps/YahyaAccountHelp-v2.0-system.apk",
+               "version" : "2.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/yahya-account-help-1795072643703-1.jpg",
+            "assets/uploads/screens/yahya-account-help-1795072643703-2.jpg",
+            "assets/uploads/screens/yahya-account-help-1795072643703-3.jpg"
+         ],
+         "sha256" : "8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7",
+         "size" : "7.2 MB",
+         "sizeBytes" : 0,
+         "type" : "APK",
+         "updatedAt" : "2026-11-19",
+         "version" : "2.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256، وجسر تبادل عبر GitHub (inbox/outbox) مع تثبيت بعد الموافقة.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.ehyahmza.apkbridge-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256",
+            "وجسر تبادل عبر GitHub (inbox/outbox) مع تثبيت بعد الموافقة"
+         ],
+         "icon" : "assets/uploads/com-ehyahmza-apkbridge-1796240725751.png",
+         "iconClass" : "icon-cyan",
+         "id" : "ehya-apk-bridge",
+         "languages" : "عربي",
+         "name" : "خزنة APK يحيى حمزة",
+         "package" : "com.ehyahmza.apkbridge",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-19",
+               "file" : "com.ehyahmza.apkbridge-v1.0.apk",
+               "sha256" : "18105300c352021937f5c3d2b1609658da6d632df8e2d7f30cb788f5095e6b99",
+               "size" : "165 KB",
+               "url" : "apps/com.ehyahmza.apkbridge-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "18105300c352021937f5c3d2b1609658da6d632df8e2d7f30cb788f5095e6b99",
+         "size" : "165 KB",
+         "sizeBytes" : 168946,
+         "type" : "APK",
+         "updatedAt" : "2026-12-02",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "حاسبة شاملة بخمس واجهات: أساسية، علمية، مبرمج، مالية وحياة، ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.ehyahmza.supercalc-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "حاسبة شاملة بخمس واجهات: أساسية",
+            "مالية وحياة",
+            "ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة"
+         ],
+         "icon" : "assets/uploads/com-ehyahmza-supercalc-1796248007638.png",
+         "iconClass" : "icon-cyan",
+         "id" : "ehya-super-calc",
+         "languages" : "عربي / English",
+         "name" : "حاسبة يحيى برو",
+         "package" : "com.ehyahmza.supercalc",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-20",
+               "file" : "com.ehyahmza.supercalc-v1.0.apk",
+               "sha256" : "79f1cf369427c01be2dcbbafb9a2d95163e3a456ea2dd98c2587991ce231683b",
+               "size" : "65 KB",
+               "url" : "apps/com.ehyahmza.supercalc-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.ehyahmza.supercalc-1795124521120-1.jpg",
+            "assets/uploads/screens/com.ehyahmza.supercalc-1795124521120-2.jpg",
+            "assets/uploads/screens/com.ehyahmza.supercalc-1795124521120-3.jpg"
+         ],
+         "sha256" : "79f1cf369427c01be2dcbbafb9a2d95163e3a456ea2dd98c2587991ce231683b",
+         "size" : "65 KB",
+         "sizeBytes" : 66079,
+         "type" : "APK",
+         "updatedAt" : "2026-12-03",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "استوديو يحيى: محرر فيديو وصور وصوت، قوالب جاهزة، ضاغط فيديو، ثيمات خشبية وبلورية، وحفظ مباشر في المعرض.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.studio-v1.0.66.apk",
+         "external" : "",
+         "features" : [
+            "استوديو يحيى: محرر فيديو وصور وصوت",
+            "قوالب جاهزة",
+            "ضاغط فيديو",
+            "ثيمات خشبية وبلورية",
+            "وحفظ مباشر في المعرض"
+         ],
+         "icon" : "assets/uploads/com-yahya-studio-1796247585683.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com.yahya.studio",
+         "languages" : "عربي",
+         "name" : "استوديو يحيى",
+         "package" : "com.yahya.studio",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "",
+               "file" : "com.yahya.studio-v1.0.66.apk",
+               "sha256" : "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",
+               "size" : "1.3 MB",
+               "url" : "apps/com.yahya.studio-v1.0.66.apk",
+               "version" : "1.0.66"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",
+         "size" : "1.3 MB",
+         "sizeBytes" : 1310898,
+         "type" : "APK",
+         "updatedAt" : "2026-12-03",
+         "version" : "1.0.66"
+      },
+      {
+         "activation" : {
+            "note" : "بعد التثبيت افتح التطبيق، انسخ كود الجهاز، ثم أرسله عبر واتساب لطلب كود التفعيل.",
+            "price" : 25,
+            "whatsapp" : "https://wa.me/963935150431"
+         },
+         "category" : "diagnostics",
+         "categoryLabel" : "تشخيص",
+         "description" : "أداة تشخيص هواتف أوفلاين: USB/OTG، الحساسات، الصوت، Fastboot، وموسوعة 31 عطلًا بمخططات داخلية تفاعلية.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/SmartPhoneDetective-v1.3.1.apk",
+         "external" : "",
+         "features" : [
+            "أداة تشخيص هواتف أوفلاين: USB/OTG",
+            "وموسوعة 31 عطلًا بمخططات داخلية تفاعلية"
+         ],
+         "icon" : "assets/icons/detective.svg",
+         "iconClass" : "icon-cyan",
+         "id" : "smart-phone-detective",
+         "languages" : "عربي / English",
+         "name" : "Smart Phone Detective",
+         "package" : "",
+         "platform" : "Android 5.0+",
+         "price" : "25$",
+         "releases" : [
+            {
+               "date" : "2026-11-17",
+               "file" : "SmartPhoneDetective-v1.3.1.apk",
+               "sha256" : "346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa",
+               "size" : "117 KB",
+               "url" : "apps/SmartPhoneDetective-v1.3.1.apk",
+               "version" : "1.3.1"
+            },
+            {
+               "date" : "2026-11-17",
+               "file" : "SmartPhoneDetective-v1.3.0.apk",
+               "sha256" : "a64a74907cfba15272fc2ee32a10644e151b1aef050afdff081f98b33b423527",
+               "size" : "109 KB",
+               "url" : "apps/SmartPhoneDetective-v1.3.0.apk",
+               "version" : "1.3.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa",
+         "size" : "117 KB",
+         "sizeBytes" : 0,
+         "type" : "APK",
+         "updatedAt" : "2026-11-17",
+         "version" : "1.3.1"
+      },
+      {
+         "activation" : null,
+         "category" : "games",
+         "categoryLabel" : "شحن ألعاب",
+         "description" : "تطبيق شحن الألعاب بواجهة عربية واضحة، رابط واتساب مباشر، دليل أوفلاين، خلفيات، ومضاهاة بصمة اختيارية مع سبعة لانشرات.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/YahyaGamesTopup-v2.0-system.apk",
+         "external" : "https://wa.me/963935150431",
+         "features" : [
+            "تطبيق شحن الألعاب بواجهة عربية واضحة",
+            "رابط واتساب مباشر",
+            "دليل أوفلاين",
+            "ومضاهاة بصمة اختيارية مع سبعة لانشرات"
+         ],
+         "icon" : "assets/icons/games.svg",
+         "iconClass" : "icon-cyan",
+         "id" : "yahya-games-topup",
+         "languages" : "عربي / English",
+         "name" : "Yahya Games Topup",
+         "package" : "",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-17",
+               "file" : "YahyaGamesTopup-v2.0-system.apk",
+               "sha256" : "3c3f600d73ffd69c006b5d5c237f72a998e4d058a0a25b575623f81e829341a2",
+               "size" : "7.3 MB",
+               "url" : "apps/YahyaGamesTopup-v2.0-system.apk",
+               "version" : "2.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "3c3f600d73ffd69c006b5d5c237f72a998e4d058a0a25b575623f81e829341a2",
+         "size" : "7.3 MB",
+         "sizeBytes" : 0,
+         "type" : "APK",
+         "updatedAt" : "2026-11-17",
+         "version" : "2.0"
+      },
+      {
+         "activation" : null,
+         "category" : "system",
+         "categoryLabel" : "نظامي",
+         "description" : "وحدة Magisk لتثبيت التطبيقات الثلاثة في /system/priv-app مع صلاحيات صحيحة ودليل تحديث. مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/YahyaApps-System-v2.0-Magisk.zip",
+         "external" : "",
+         "features" : [
+            "وحدة Magisk لتثبيت التطبيقات الثلاثة في /system/priv-app مع صلاحيات صحيحة ودليل تحديث",
+            "مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا"
+         ],
+         "icon" : "assets/icons/system.svg",
+         "iconClass" : "icon-cyan",
+         "id" : "yahya-system-module",
+         "languages" : "3 تطبيقات",
+         "name" : "Yahya System Module",
+         "package" : "",
+         "platform" : "Magisk",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-11-17",
+               "file" : "YahyaApps-System-v2.0-Magisk.zip",
+               "sha256" : "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
+               "size" : "22 MB",
+               "url" : "apps/YahyaApps-System-v2.0-Magisk.zip",
+               "version" : "2.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
+         "size" : "22 MB",
+         "sizeBytes" : 0,
+         "type" : "Magisk",
+         "updatedAt" : "2026-11-17",
+         "version" : "2.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "ضغط ZIP وفك ZIP/RAR داخل الهاتف مع اختيار الملفات وحفظ النتائج.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com-yahya-ziprar-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "ضغط ZIP وفك ZIP/RAR داخل الهاتف مع اختيار الملفات وحفظ النتائج.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-ziprar-v1.0-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-ziprar",
+         "languages" : "عربي / English",
+         "name" : "ضاغط يحيى ZIP/RAR",
+         "package" : "com.yahya.ziprar",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com-yahya-ziprar-v1.0.apk",
+               "sha256" : "cd434d0a50b1a777406a2845bf323d2e5ffa2d7b57345a6412d46494a8edf6de",
+               "size" : "416.7 KB",
+               "url" : "apps/com-yahya-ziprar-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "cd434d0a50b1a777406a2845bf323d2e5ffa2d7b57345a6412d46494a8edf6de",
+         "size" : "416.7 KB",
+         "sizeBytes" : 426685,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "مشغل فيديو مع اختيار ملف من الجهاز وتكرار وشاشة كاملة واستئناف التشغيل.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.videoplayer-v2.0.apk",
+         "external" : "",
+         "features" : [
+            "مشغل فيديو مع اختيار ملف من الجهاز وتكرار وشاشة كاملة واستئناف التشغيل.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-videoplayer-v2.0-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-videoplayer",
+         "languages" : "عربي / English",
+         "name" : "مشغل فيديو يحيى",
+         "package" : "com.yahya.videoplayer",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com.yahya.videoplayer-v2.0.apk",
+               "sha256" : "e46087ac33538ceedf8e05d0b6276ae5eb1fcb923e1e37b0e3146feac91734c2",
+               "size" : "3.0 MB",
+               "url" : "apps/com.yahya.videoplayer-v2.0.apk",
+               "version" : "2.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "e46087ac33538ceedf8e05d0b6276ae5eb1fcb923e1e37b0e3146feac91734c2",
+         "size" : "3.0 MB",
+         "sizeBytes" : 3113446,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "2.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "تحميل فيديو هات من النيت بسرعة الصق الرابط وانقر على السهم",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.videodownloader-v1.1.apk",
+         "external" : "",
+         "features" : [
+            "تحميل فيديوهات من الروابط المباشرة مع 12 تحميلاً متزامناً وإدارة التنزيلات.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-videodownloader-v1.1-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-videodownloader",
+         "languages" : "عربي/English",
+         "name" : "تحميل فيديو",
+         "package" : "com.yahya.videodownloader",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com.yahya.videodownloader-v1.1.apk",
+               "sha256" : "5df6d343120e576715f69ff90d567d1e38ced05459b0308d57742c3ed13fc02b",
+               "size" : "548.7 KB",
+               "url" : "apps/com.yahya.videodownloader-v1.1.apk",
+               "version" : "1.1"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.videodownloader-1796486650881-1.jpg",
+            "assets/uploads/screens/com.yahya.videodownloader-1796486655580-2.jpg",
+            "assets/uploads/screens/com.yahya.videodownloader-1796486660968-3.jpg"
+         ],
+         "sha256" : "5df6d343120e576715f69ff90d567d1e38ced05459b0308d57742c3ed13fc02b",
+         "size" : "548.7 KB",
+         "sizeBytes" : 561853,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.1"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "مولد موجات صوتية لتنظيف فتحة السماعة من الغبار والماء.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com-yahya-speakercleaner-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "مولد موجات صوتية لتنظيف فتحة السماعة من الغبار والماء.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-speakercleaner-v1.0-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-speakercleaner",
+         "languages" : "عربي / English",
+         "name" : "منظف صوت الهاتف",
+         "package" : "com.yahya.speakercleaner",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com-yahya-speakercleaner-v1.0.apk",
+               "sha256" : "78d40824395cfc47fabb22828cafb9fd6d8a81dcd3bd26b8d2c97bc12a70adad",
+               "size" : "568.7 KB",
+               "url" : "apps/com-yahya-speakercleaner-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "78d40824395cfc47fabb22828cafb9fd6d8a81dcd3bd26b8d2c97bc12a70adad",
+         "size" : "568.7 KB",
+         "sizeBytes" : 582333,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "مشغل موسيقى عربي/إنجليزي مع قائمة ملفات وبحث وتحكم كامل وتصميم داكن.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com-yahya-musicplayer-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "مشغل موسيقى عربي/إنجليزي مع قائمة ملفات وبحث وتحكم كامل وتصميم داكن.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-musicplayer-v1.0-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-musicplayer",
+         "languages" : "عربي / English",
+         "name" : "مشغل موسيقى يحيى",
+         "package" : "com.yahya.musicplayer",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com-yahya-musicplayer-v1.0.apk",
+               "sha256" : "9869e106d232da6d314c63453ba59d89b2f4358c0f4972b04b0cff7594f5573a",
+               "size" : "624.7 KB",
+               "url" : "apps/com-yahya-musicplayer-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "9869e106d232da6d314c63453ba59d89b2f4358c0f4972b04b0cff7594f5573a",
+         "size" : "624.7 KB",
+         "sizeBytes" : 639677,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "ساعة نيون خلفية مباشرة للهاتف الشهر واليوم والسنة مع الوقت",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.clockneon-v1.1.apk",
+         "external" : "",
+         "features" : [
+            "ساعة رقمية بتصميم نيون متوهج مع عرض دائم ووضع ليلٍ مريح.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-clockneon-v1.1-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-clockneon",
+         "languages" : "عربي/English",
+         "name" : "ساعة يحيى النيون",
+         "package" : "com.yahya.clockneon",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com.yahya.clockneon-v1.1.apk",
+               "sha256" : "0188579ab1cb866259a00584ebb9b800d298668a26e527cdb24f369a5ff788e4",
+               "size" : "532.7 KB",
+               "url" : "apps/com.yahya.clockneon-v1.1.apk",
+               "version" : "1.1"
+            },
+            {
+               "date" : "2026-12-05",
+               "file" : "com.yahya.clockneon-v1.0.apk",
+               "sha256" : "f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6",
+               "size" : "509 KB",
+               "url" : "apps/com.yahya.clockneon-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.clockneon-1796487791774-1.jpg",
+            "assets/uploads/screens/com.yahya.clockneon-1796487796884-2.jpg",
+            "assets/uploads/screens/com.yahya.clockneon-1796487800140-3.jpg"
+         ],
+         "sha256" : "0188579ab1cb866259a00584ebb9b800d298668a26e527cdb24f369a5ff788e4",
+         "size" : "532.7 KB",
+         "sizeBytes" : 545469,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.1"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "ساعة خلفية مباشرة للهاتف بنمط جميل انظر للقطات الشاشة",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.clockcolor-v1.1.apk",
+         "external" : "",
+         "features" : [
+            "ساعة ملونة بتدرجات متحركة وتصميم عصري.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-clockcolor-v1.1-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-clockcolor",
+         "languages" : "عربي/English",
+         "name" : "ساعة يحيى الملونة",
+         "package" : "com.yahya.clockcolor",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com.yahya.clockcolor-v1.1.apk",
+               "sha256" : "3349cc500a8d6eeafae8c8660ccf201380df9d70a4ac00b8671368cc67abe749",
+               "size" : "524.7 KB",
+               "url" : "apps/com.yahya.clockcolor-v1.1.apk",
+               "version" : "1.1"
+            },
+            {
+               "date" : "2026-12-05",
+               "file" : "com.yahya.clockcolor-v1.0.apk",
+               "sha256" : "ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b",
+               "size" : "501 KB",
+               "url" : "apps/com.yahya.clockcolor-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.clockcolor-1796487365326-1.jpg",
+            "assets/uploads/screens/com.yahya.clockcolor-1796487368784-2.jpg",
+            "assets/uploads/screens/com.yahya.clockcolor-1796487371885-3.jpg"
+         ],
+         "sha256" : "3349cc500a8d6eeafae8c8660ccf201380df9d70a4ac00b8671368cc67abe749",
+         "size" : "524.7 KB",
+         "sizeBytes" : 537277,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.1"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "تحميل ملفات كبيرة بسرعة عبر 8 أجزاء متوازية ودعم استئناف التنزيل.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.fastdownloader-v1.2.apk",
+         "external" : "",
+         "features" : [
+            "تحميل ملفات كبيرة بسرعة عبر 8 أجزاء متوازية ودعم استئناف التنزيل.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-fastdownloader-v1.2-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-fastdownloader",
+         "languages" : "عربي / English",
+         "name" : "تحميل الملفات السريع",
+         "package" : "com.yahya.fastdownloader",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com.yahya.fastdownloader-v1.2.apk",
+               "sha256" : "7c77c800e8530294c5be37d2f7480b53436a1680a5a8fe170bc7bff4a4809afe",
+               "size" : "212.7 KB",
+               "url" : "apps/com.yahya.fastdownloader-v1.2.apk",
+               "version" : "1.2"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "7c77c800e8530294c5be37d2f7480b53436a1680a5a8fe170bc7bff4a4809afe",
+         "size" : "212.7 KB",
+         "sizeBytes" : 217789,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.2"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "الساعة الذهبية خلفية للهاتف مباشرة",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.clockgold-v1.1.apk",
+         "external" : "",
+         "features" : [
+            "ساعة أنيقة بتصميم ذهبي فاخر مع عرض الوقت والتاريخ.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-clockgold-v1.1-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-clockgold",
+         "languages" : "عربي/English",
+         "name" : "ساعة يحيى الذهبية",
+         "package" : "com.yahya.clockgold",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com.yahya.clockgold-v1.1.apk",
+               "sha256" : "7ed0ea5fef0539908acccb6c1f83e5f57f5e3a9eb1f3f440e6e269e5f530d175",
+               "size" : "212.7 KB",
+               "url" : "apps/com.yahya.clockgold-v1.1.apk",
+               "version" : "1.1"
+            },
+            {
+               "date" : "2026-12-05",
+               "file" : "com.yahya.clockgold-v1.0.apk",
+               "sha256" : "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba",
+               "size" : "985 KB",
+               "url" : "apps/com.yahya.clockgold-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [
+            "assets/uploads/screens/com.yahya.clockgold-1796489227162-1.jpg",
+            "assets/uploads/screens/com.yahya.clockgold-1796489230411-2.jpg",
+            "assets/uploads/screens/com.yahya.clockgold-1796489233740-3.jpg"
+         ],
+         "sha256" : "7ed0ea5fef0539908acccb6c1f83e5f57f5e3a9eb1f3f440e6e269e5f530d175",
+         "size" : "212.7 KB",
+         "sizeBytes" : 217789,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.1"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "ساعة بسيطة بتصميم مينيمال هادئ وواضح للقراءة.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com.yahya.clockminimal-v1.1.apk",
+         "external" : "",
+         "features" : [
+            "ساعة بسيطة بتصميم مينيمال هادئ وواضح للقراءة.",
+            "واجهة عربية / English",
+            "حقوق يحيى الحمزة"
+         ],
+         "icon" : "assets/uploads/com-yahya-clockminimal-v1.1-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-clockminimal",
+         "languages" : "عربي / English",
+         "name" : "ساعة يحيى المينيمال",
+         "package" : "com.yahya.clockminimal",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com.yahya.clockminimal-v1.1.apk",
+               "sha256" : "d949cca6c6696c3d2c4af37e0dc560a7b2c6b09a38431c014a21200e0cdd6b4b",
+               "size" : "212.7 KB",
+               "url" : "apps/com.yahya.clockminimal-v1.1.apk",
+               "version" : "1.1"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "d949cca6c6696c3d2c4af37e0dc560a7b2c6b09a38431c014a21200e0cdd6b4b",
+         "size" : "212.7 KB",
+         "sizeBytes" : 217789,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.1"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "ساعة خلفية للحاسوب جميلة",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/yahya-file-yahyascificlockdesktop-v1.0.bin",
+         "external" : "",
+         "features" : [
+            "تحميل مباشر من موقع يحيى.",
+            "الصيغة: BIN",
+            "بصمة SHA-256 موثّقة.",
+            "متوافق مع جميع الأجهزة."
+         ],
+         "icon" : "assets/icons/system.svg",
+         "iconClass" : "icon-cyan",
+         "id" : "yahya-file-yahyascificlockdesktop",
+         "languages" : "عربي / English",
+         "name" : "YahyaSciFiClockDesktop",
+         "package" : "com.yahya.file.yahyascificlockdesktop",
+         "platform" : "ملف",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-05",
+               "file" : "yahya-file-yahyascificlockdesktop-v1.0.bin",
+               "sha256" : "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a",
+               "size" : "10.1 KB",
+               "url" : "apps/yahya-file-yahyascificlockdesktop-v1.0.bin",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a",
+         "size" : "10.1 KB",
+         "sizeBytes" : 10377,
+         "type" : "BIN",
+         "updatedAt" : "2026-12-05",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "فك الضغط ساعة للحاسوب",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
+         "external" : "",
+         "features" : [
+            "تحميل مباشر من موقع يحيى.",
+            "الصيغة: BIN",
+            "بصمة SHA-256 موثّقة.",
+            "متوافق مع جميع الأجهزة."
+         ],
+         "icon" : "assets/icons/system.svg",
+         "iconClass" : "icon-cyan",
+         "id" : "yahya-file-yahya-scifi-clock-desktop",
+         "languages" : "عربي / English",
+         "name" : "Yahya-SciFi-Clock-Desktop",
+         "package" : "com.yahya.file.yahya-scifi-clock-desktop",
+         "platform" : "ملف",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-05",
+               "file" : "yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
+               "sha256" : "3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3",
+               "size" : "12.8 KB",
+               "url" : "apps/yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3",
+         "size" : "12.8 KB",
+         "sizeBytes" : 13085,
+         "type" : "BIN",
+         "updatedAt" : "2026-12-05",
+         "version" : "1.0"
+      },
+      {
+         "activation" : null,
+         "category" : "tools",
+         "categoryLabel" : "أدوات",
+         "description" : "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+         "developer" : "يحيى الحمزة",
+         "download" : "apps/com-yahya-aicompressor-v1.0.apk",
+         "external" : "",
+         "features" : [
+            "تطبيق أُضيف حديثاً إلى مرفع يحيى."
+         ],
+         "icon" : "assets/uploads/com-yahya-aicompressor-v1.0-icon.png",
+         "iconClass" : "icon-cyan",
+         "id" : "com-yahya-aicompressor",
+         "languages" : "عربي",
+         "name" : "الضغط الذكي",
+         "package" : "com.yahya.aicompressor",
+         "platform" : "Android 5.0+",
+         "price" : "مجاني",
+         "releases" : [
+            {
+               "date" : "2026-12-06",
+               "file" : "com-yahya-aicompressor-v1.0.apk",
+               "sha256" : "970a93e73d1e2c30c38334f911fa6a7728317dd689c39a4c48ccf7be4b7e2819",
+               "size" : "620.5 KB",
+               "url" : "apps/com-yahya-aicompressor-v1.0.apk",
+               "version" : "1.0"
+            }
+         ],
+         "screenshots" : [],
+         "sha256" : "970a93e73d1e2c30c38334f911fa6a7728317dd689c39a4c48ccf7be4b7e2819",
+         "size" : "620.5 KB",
+         "sizeBytes" : 635366,
+         "type" : "APK",
+         "updatedAt" : "2026-12-06",
+         "version" : "1.0"
+      }
+   ],
+   "categories" : {
+      "all" : "الكل",
+      "diagnostics" : "تشخيص",
+      "games" : "شحن ألعاب",
+      "islamic" : "أذكار",
+      "security" : "حماية",
+      "system" : "نظامي",
+      "tools" : "أدوات"
+   },
+   "developer" : "يحيى الحمزة"
 }
