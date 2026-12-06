@@ -331,16 +331,16 @@ window.YAHYA_APP_CATALOG = [
   {
     "id": "com-yahya-musicplayer",
     "name": "مشغل موسيقى يحيى",
-    "version": "1.1",
-    "size": "636.7 KB",
+    "version": "1.2",
+    "size": "640.7 KB",
     "platform": "Android 5.0+",
     "languages": "عربي",
     "category": "tools",
-    "icon": "assets/uploads/com-yahya-musicplayer-v1.1-icon.png",
+    "icon": "assets/uploads/com-yahya-musicplayer-v1.2-icon.png",
     "iconClass": "icon-cyan",
     "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    "download": "apps/com.yahya.musicplayer-v1.1.apk",
-    "sha256": "f669521fe445918e4e1131bdf60c5095e879f43107f56f2b4b5d6cf9366a11d5",
+    "download": "apps/com.yahya.musicplayer-v1.2.apk",
+    "sha256": "4b37418b5fd0dfc6aed41a78909a36e148e91f2adc96ed5a7f8be543f958681a",
     "type": "APK"
   },
   {

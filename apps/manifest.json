@@ -531,18 +531,19 @@
       {
          "category" : "tools",
          "categoryLabel" : "أدوات",
-         "description" : "مشغل صوتي عربي بواجهة نيون: سرعة تشغيل من 0.5x إلى 2.0x، معادل صوت وباس، قائمة تشغيل وروابط محفوظة.",
+         "description" : "مشغل صوتي عربي بواجهة نيون: سرعة تشغيل 0.5x-2.0x، معادل صوت وباس، قائمة تشغيل وروابط يحيى المحفوظة (الموقع/تيليجرام/يوتيوب/فيسبوك/البريد).",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com.yahya.musicplayer-v1.1.apk",
+         "download" : "apps/com.yahya.musicplayer-v1.2.apk",
          "external" : false,
          "features" : [
             "سرعة تشغيل من 0.5x إلى 2.0x",
             "معادل صوت وباس مدمج",
             "قائمة تشغيل محلية وروابط محفوظة",
+            "روابط يحيى المحفوظة (الموقع/تيليجرام/يوتيوب/فيسبوك/البريد)",
             "واجهة نيون عربية / English"
          ],
-         "filename" : "com.yahya.musicplayer-v1.1.apk",
-         "icon" : "assets/uploads/com-yahya-musicplayer-v1.1-icon.png",
+         "filename" : "com.yahya.musicplayer-v1.2.apk",
+         "icon" : "assets/uploads/com-yahya-musicplayer-v1.2-icon.png",
          "iconClass" : "icon-cyan",
          "id" : "com-yahya-musicplayer",
          "languages" : "عربي / English",
@@ -551,11 +552,11 @@
          "platform" : "Android 5.0+",
          "price" : "مجاني",
          "screenshots" : [],
-         "sha256" : "f669521fe445918e4e1131bdf60c5095e879f43107f56f2b4b5d6cf9366a11d5",
-         "size" : 651965,
+         "sha256" : "4b37418b5fd0dfc6aed41a78909a36e148e91f2adc96ed5a7f8be543f958681a",
+         "size" : 656061,
          "type" : "APK",
-         "updatedAt" : "2026-12-06T09:16:42.000Z",
-         "version" : "1.1"
+         "updatedAt" : "2026-12-06T13:04:56.000Z",
+         "version" : "1.2"
       },
       {
          "category" : "tools",
