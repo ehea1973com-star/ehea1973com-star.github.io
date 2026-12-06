@@ -331,16 +331,16 @@ window.YAHYA_APP_CATALOG = [
   {
     "id": "com-yahya-musicplayer",
     "name": "مشغل موسيقى يحيى",
-    "version": "1.0",
-    "size": "624.7 KB",
+    "version": "1.1",
+    "size": "636.7 KB",
     "platform": "Android 5.0+",
     "languages": "عربي",
     "category": "tools",
-    "icon": "assets/uploads/com-yahya-musicplayer-v1.0-icon.png",
+    "icon": "assets/uploads/com-yahya-musicplayer-v1.1-icon.png",
     "iconClass": "icon-cyan",
     "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    "download": "apps/com-yahya-musicplayer-v1.0.apk",
-    "sha256": "9869e106d232da6d314c63453ba59d89b2f4358c0f4972b04b0cff7594f5573a",
+    "download": "apps/com.yahya.musicplayer-v1.1.apk",
+    "sha256": "f669521fe445918e4e1131bdf60c5095e879f43107f56f2b4b5d6cf9366a11d5",
     "type": "APK"
   },
   {
@@ -424,31 +424,15 @@ window.YAHYA_APP_CATALOG = [
     id: "com-yahya-fastdownloader",
     name: "تحميل الملفات السريع",
     version: "1.2",
-    size: "936.8 KB",
+    size: "212.7 KB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "assets/uploads/com-yahya-fastdownloader-icon.png",
+    icon: "assets/uploads/com-yahya-fastdownloader-v1.2-icon.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com.yahya.fastdownloader-v1.2.apk",
-    sha256: "bb890e427bd82c76d4e7d217f1305943a55352641ce8842608294385818096c0",
-    type: "APK"
-  }
-,
-  {
-    id: "com-yahya-videoplayer",
-    name: "مشغل فيديو يحيى",
-    version: "2.0",
-    size: "3.9 MB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-yahya-videoplayer-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.yahya.videoplayer-v2.0.apk",
-    sha256: "59698920fe5a16cdf5d48b8e5ae004292ebd3696e5b8514b043d9558daea90dc",
+    sha256: "7c77c800e8530294c5be37d2f7480b53436a1680a5a8fe170bc7bff4a4809afe",
     type: "APK"
   }
 ];

@@ -84,3 +84,4 @@ d949cca6c6696c3d2c4af37e0dc560a7b2c6b09a38431c014a21200e0cdd6b4b  com.yahya.cloc
 78d40824395cfc47fabb22828cafb9fd6d8a81dcd3bd26b8d2c97bc12a70adad  com-yahya-speakercleaner-v1.0.apk
 e46087ac33538ceedf8e05d0b6276ae5eb1fcb923e1e37b0e3146feac91734c2  com.yahya.videoplayer-v2.0.apk
 cd434d0a50b1a777406a2845bf323d2e5ffa2d7b57345a6412d46494a8edf6de  com-yahya-ziprar-v1.0.apk
+f669521fe445918e4e1131bdf60c5095e879f43107f56f2b4b5d6cf9366a11d5  com.yahya.musicplayer-v1.1.apk
