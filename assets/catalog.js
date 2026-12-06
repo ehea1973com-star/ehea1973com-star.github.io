@@ -407,16 +407,16 @@ window.YAHYA_APP_CATALOG = [
   {
     id: "com-yahya-aicompressor",
     name: "الضغط الذكي",
-    version: "1.2",
+    version: "1.3",
     size: "628.5 KB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
-    icon: "assets/uploads/com-yahya-aicompressor-v1.2-icon.png",
+    icon: "assets/uploads/com-yahya-aicompressor-v1.3-icon.png",
     iconClass: "icon-cyan",
-    description: "ضاغط ذكي مع عارض أرشيف WinRAR: ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، بحث داخل الأرشيف، واستخراج الكل أو المحدد إلى Download/YahyaAI.",
-    download: "apps/com-yahya-aicompressor-v1.2.apk",
-    sha256: "99ae337a19e845b330017f04f81eb2c6fc7bfd2ab577660d04a23791df629051",
+    description: "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض WinRAR احترافي يعرض محتويات ZIP / RAR / 7Z / TAR، يفتح الأرشيفات مباشرة من مدير الملفات، يطلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z، ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI.",
+    download: "apps/com-yahya-aicompressor-v1.3.apk",
+    sha256: "2680e9f07bd3ee606e21f41a483fdd678b2a9f5dea2b2ec404ef8aa17eddb043",
     type: "APK"
   }
 ,
