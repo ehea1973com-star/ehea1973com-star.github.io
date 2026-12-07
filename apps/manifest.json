@@ -659,7 +659,7 @@
          "categoryLabel" : "أدوات",
          "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض WinRAR احترافي يعرض محتويات ZIP / RAR / 7Z / TAR، يفتح الأرشيفات مباشرة من مدير الملفات، يطلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP (بما فيها AES)، ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI، ويعرض أرشيفات الهاتف ككتب داخل متصفح مدمج.",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com-yahya-aicompressor-v2.0.apk",
+         "download" : "apps/com-yahya-aicompressor-v2.1.apk",
          "external" : false,
          "features" : [
             "فتح RAR / 7Z / ZIP مباشرة من أي تطبيق وإمكانية جعله الافتراضي لفتح الأرشيفات",
@@ -673,21 +673,22 @@
             "ضغط الفيديو وإخراج MP4 وإنشاء أرشيف ZIP و7Z",
             "توافق أفضل مع أندرويد الحديث وتثبيت بدون تحذير الإصدار القديم",
             "متصفح أرشيفات الهاتف: يعرض ZIP / RAR / 7Z / TAR ككتب داخل التطبيق",
-            "أيقونة كتب WinRAR جديدة وواضحة في الواجهة وقائمة الأرشيفات"
+            "أيقونة كتب WinRAR جديدة وواضحة في الواجهة وقائمة الأرشيفات",
+            "نسخة توافق 2.1 بأيقونة أخف وصيغة PNG أبسط لتجنب فشل التثبيت"
          ],
-         "filename" : "com-yahya-aicompressor-v2.0.apk",
-         "icon" : "assets/uploads/com-yahya-aicompressor-v2.0-icon.png",
+         "filename" : "com-yahya-aicompressor-v2.1.apk",
+         "icon" : "assets/uploads/com-yahya-aicompressor-v2.1-icon.png",
          "id" : "com-yahya-aicompressor",
          "languages" : "عربي",
          "name" : "الضغط الذكي",
          "package" : "com.yahya.aicompressor",
          "platform" : "Android 5.0+",
          "screenshots" : [],
-         "sha256" : "93282bc197fdf8a1b0c72961a50a1a19290902d1f6dead282c10dc781f329b4c",
-         "size" : 709094,
+         "sha256" : "78a274eea0a163b6b33c780329c6b209cc780fd6c5ede915b47c1b3a686b7501",
+         "size" : 721462,
          "type" : "APK",
-         "updatedAt" : "2026-12-07T02:25:36.000Z",
-         "version" : "2.0"
+         "updatedAt" : "2026-12-07T03:20:59.000Z",
+         "version" : "2.1"
       }
    ]
 }
