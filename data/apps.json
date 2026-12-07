@@ -1869,12 +1869,12 @@
          "categoryLabel" : "أدوات",
          "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض WinRAR احترافي يعرض محتويات ZIP / RAR / 7Z / TAR، يفتح الأرشيفات مباشرة من مدير الملفات، يطلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP (بما فيها AES)، ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI.",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com-yahya-aicompressor-v1.6.apk",
+         "download" : "apps/com-yahya-aicompressor-v1.7.apk",
          "external" : "",
          "features" : [
-            "فتح RAR / 7Z / ZIP مباشرة من مدير الملفات أو المتصفح أو واتساب وتيليجرام مع طلب الصلاحيات تلقائياً",
+            "فتح RAR / 7Z / ZIP مباشرة من أي تطبيق وإمكانية جعله الافتراضي لفتح الأرشيفات",
             "طلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP المحمية",
-            "أيقونة كتب WinRAR الحمراء والصفراء على شكل كتب مكدسة داخل القائمة",
+            "أيقونة تطبيق جديدة على شكل كتب WinRAR حمراء وصفراء بأحزمة وأبازيم",
             "عارض أرشيف WinRAR: استعراض محتويات ZIP / RAR / 7Z / TAR",
             "دعم GZ / BZ2 / XZ كملفات مفردة داخل العارض",
             "بحث فوري داخل أسماء ملفات الأرشيف",
@@ -1882,7 +1882,7 @@
             "استخراج الكل إلى Download/YahyaAI/WinRAR_...",
             "ضغط الفيديو وإخراج MP4 وإنشاء أرشيف ZIP و7Z"
          ],
-         "icon" : "assets/uploads/com-yahya-aicompressor-v1.6-icon.png",
+         "icon" : "assets/uploads/com-yahya-aicompressor-v1.7-icon.png",
          "iconClass" : "icon-cyan",
          "id" : "com-yahya-aicompressor",
          "languages" : "عربي",
@@ -1891,6 +1891,14 @@
          "platform" : "Android 5.0+",
          "price" : "مجاني",
          "releases" : [
+            {
+               "date" : "2026-12-07",
+               "file" : "com-yahya-aicompressor-v1.7.apk",
+               "sha256" : "af39f2b3b0deeea6c672c514af213e4f6fee6a02dfd33f9a7e38cd8df037bdc8",
+               "size" : "664.5 KB",
+               "url" : "apps/com-yahya-aicompressor-v1.7.apk",
+               "version" : "1.7"
+            },
             {
                "date" : "2026-12-07",
                "file" : "com-yahya-aicompressor-v1.6.apk",
@@ -1930,23 +1938,15 @@
                "size" : "628.5 KB",
                "url" : "apps/com-yahya-aicompressor-v1.2.apk",
                "version" : "1.2"
-            },
-            {
-               "date" : "2026-12-06",
-               "file" : "com-yahya-aicompressor-v1.1.apk",
-               "sha256" : "551ab364b6cd07023bdf64dfa5a53c8b5f6b931c787221033f894592b20cdd7f",
-               "size" : "628.5 KB",
-               "url" : "apps/com-yahya-aicompressor-v1.1.apk",
-               "version" : "1.1"
             }
          ],
          "screenshots" : [],
-         "sha256" : "c3242df31ad9caeab3aeeb7bbfc55d763aeb4a5ab5757cf0d8e52a8c4f25a3af",
-         "size" : "696.5 KB",
-         "sizeBytes" : 713190,
+         "sha256" : "af39f2b3b0deeea6c672c514af213e4f6fee6a02dfd33f9a7e38cd8df037bdc8",
+         "size" : "664.5 KB",
+         "sizeBytes" : 680422,
          "type" : "APK",
          "updatedAt" : "2026-12-07",
-         "version" : "1.6"
+         "version" : "1.7"
       }
    ],
    "categories" : {
