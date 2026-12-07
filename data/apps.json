@@ -1869,7 +1869,7 @@
          "categoryLabel" : "أدوات",
          "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط معظم صيغ الأرشيف الشائعة (ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ / LZMA / LZ4 / Z / AR / DEB / CPIO / ARJ / JAR / APK / EPUB / CBZ / CBR / CB7)، مع عارض WinRAR احترافي، فتح الأرشيفات مباشرة من مدير الملفات، طلب كلمة المرور تلقائياً، البحث، واستخراج الكل أو المحدد إلى Download/YahyaAI، وعرض أرشيفات الهاتف ككتب.",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com-yahya-aicompressor-v2.8.apk",
+         "download" : "apps/com-yahya-aicompressor-v2.9.apk",
          "external" : "",
          "features" : [
             "دعم صيغ: ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ / LZMA / LZ4 / Z",
@@ -1884,7 +1884,7 @@
             "ضغط الفيديو وإخراج MP4 وإنشاء أرشيف ZIP و7Z",
             "متصفح أرشيفات الهاتف: يعرض الأرشيفات ككتب داخل التطبيق",
             "أيقونة كتب WinRAR جديدة وواضحة في الواجهة",
-            "نسخة 2.8: إصلاح فشل التثبيت على Android 11+ (محاذاة resources.arsc) مع دعم الصيغ الواسع"
+            "نسخة 2.9: ربط صيغ الأرشيف الجديدة بالفتح الافتراضي من أي تطبيق"
          ],
          "icon" : "assets/uploads/com-yahya-aicompressor-v2.4-icon.png",
          "iconClass" : "icon-cyan",
@@ -1895,6 +1895,14 @@
          "platform" : "Android 5.0+",
          "price" : "مجاني",
          "releases" : [
+            {
+               "date" : "2026-12-07",
+               "file" : "com-yahya-aicompressor-v2.9.apk",
+               "sha256" : "3d99758a2b8670b34121bea094c4ef2fbce367c5f33e259389846d6545c6dd8e",
+               "size" : "708.6 KB",
+               "url" : "apps/com-yahya-aicompressor-v2.9.apk",
+               "version" : "2.9"
+            },
             {
                "date" : "2026-12-07",
                "file" : "com-yahya-aicompressor-v2.8.apk",
@@ -1945,12 +1953,12 @@
             }
          ],
          "screenshots" : [],
-         "sha256" : "44285967875c0f31fa2f94cd18bc30c56d10f8baab78c9256489580d0f73c8f5",
+         "sha256" : "3d99758a2b8670b34121bea094c4ef2fbce367c5f33e259389846d6545c6dd8e",
          "size" : "708.6 KB",
-         "sizeBytes" : 725609,
+         "sizeBytes" : 725608,
          "type" : "APK",
          "updatedAt" : "2026-12-07",
-         "version" : "2.8"
+         "version" : "2.9"
       }
    ],
    "categories" : {
