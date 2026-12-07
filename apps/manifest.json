@@ -659,12 +659,12 @@
          "categoryLabel" : "أدوات",
          "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض WinRAR احترافي يعرض محتويات ZIP / RAR / 7Z / TAR، يفتح الأرشيفات مباشرة من مدير الملفات، يطلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP (بما فيها AES)، ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI.",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com-yahya-aicompressor-v1.5.apk",
+         "download" : "apps/com-yahya-aicompressor-v1.6.apk",
          "external" : false,
          "features" : [
-            "فتح RAR / 7Z / ZIP مباشرة من مدير الملفات أو المتصفح أو واتساب وتيليجرام",
+            "فتح RAR / 7Z / ZIP مباشرة من مدير الملفات أو المتصفح أو واتساب وتيليجرام مع طلب الصلاحيات تلقائياً",
             "طلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP المحمية",
-            "أيقونة كتب WinRAR الحمراء والصفراء مع الأحزمة وصلاحيات التخزين الكاملة",
+            "أيقونة كتب WinRAR الحمراء والصفراء على شكل كتب مكدسة داخل القائمة",
             "عارض أرشيف WinRAR: استعراض محتويات ZIP / RAR / 7Z / TAR",
             "دعم GZ / BZ2 / XZ كملفات مفردة داخل العارض",
             "بحث فوري داخل أسماء ملفات الأرشيف",
@@ -672,19 +672,19 @@
             "استخراج الكل إلى Download/YahyaAI/WinRAR_...",
             "ضغط الفيديو وإخراج MP4 وإنشاء أرشيف ZIP و7Z"
          ],
-         "filename" : "com-yahya-aicompressor-v1.5.apk",
-         "icon" : "assets/uploads/com-yahya-aicompressor-v1.5-icon.png",
+         "filename" : "com-yahya-aicompressor-v1.6.apk",
+         "icon" : "assets/uploads/com-yahya-aicompressor-v1.6-icon.png",
          "id" : "com-yahya-aicompressor",
          "languages" : "عربي",
          "name" : "الضغط الذكي",
          "package" : "com.yahya.aicompressor",
          "platform" : "Android 5.0+",
          "screenshots" : [],
-         "sha256" : "c67150b231ec4b9c831f6bd526eba4845e58426b062a136c94ff7f24afdfda7d",
+         "sha256" : "c3242df31ad9caeab3aeeb7bbfc55d763aeb4a5ab5757cf0d8e52a8c4f25a3af",
          "size" : 713190,
          "type" : "APK",
-         "updatedAt" : "2026-12-07T01:08:44.000Z",
-         "version" : "1.5"
+         "updatedAt" : "2026-12-07T01:24:01.000Z",
+         "version" : "1.6"
       }
    ]
 }
