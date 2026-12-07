@@ -97,4 +97,4 @@ af39f2b3b0deeea6c672c514af213e4f6fee6a02dfd33f9a7e38cd8df037bdc8  com-yahya-aico
 c895fc8764c99f1d5ca51cfc7562bd4bab321f2aa0558b8ba978240917fee8fd  com-yahya-aicompressor-v1.8.apk
 93282bc197fdf8a1b0c72961a50a1a19290902d1f6dead282c10dc781f329b4c  com-yahya-aicompressor-v2.0.apk
 78a274eea0a163b6b33c780329c6b209cc780fd6c5ede915b47c1b3a686b7501  com-yahya-aicompressor-v2.1.apk
-e655991ad137485a1542304d0e2d019e625fd3ff77c6beafd472ae5aa9c1e286  com-yahya-aicompressor-v2.2.apk
+883e47c8aa0efd955f636e36601200182c3a69781695dee70b372e28c526a91f  com-yahya-aicompressor-v2.4.apk
