@@ -657,9 +657,9 @@
       {
          "category" : "tools",
          "categoryLabel" : "أدوات",
-         "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض WinRAR احترافي يعرض محتويات ZIP / RAR / 7Z / TAR، يفتح الأرشيفات مباشرة من مدير الملفات، يطلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP (بما فيها AES)، ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI.",
+         "description" : "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ، مع عارض WinRAR احترافي يعرض محتويات ZIP / RAR / 7Z / TAR، يفتح الأرشيفات مباشرة من مدير الملفات، يطلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP (بما فيها AES)، ويدعم البحث واستخراج الكل أو الملفات والمجلدات المحددة إلى Download/YahyaAI، ويعرض أرشيفات الهاتف ككتب داخل متصفح مدمج.",
          "developer" : "يحيى الحمزة",
-         "download" : "apps/com-yahya-aicompressor-v1.8.apk",
+         "download" : "apps/com-yahya-aicompressor-v2.0.apk",
          "external" : false,
          "features" : [
             "فتح RAR / 7Z / ZIP مباشرة من أي تطبيق وإمكانية جعله الافتراضي لفتح الأرشيفات",
@@ -671,21 +671,23 @@
             "تحديد ملفات أو مجلدات واستخراج المحدد فقط",
             "استخراج الكل إلى Download/YahyaAI/WinRAR_...",
             "ضغط الفيديو وإخراج MP4 وإنشاء أرشيف ZIP و7Z",
-            "توافق أفضل مع أندرويد الحديث وتثبيت بدون تحذير الإصدار القديم"
+            "توافق أفضل مع أندرويد الحديث وتثبيت بدون تحذير الإصدار القديم",
+            "متصفح أرشيفات الهاتف: يعرض ZIP / RAR / 7Z / TAR ككتب داخل التطبيق",
+            "أيقونة كتب WinRAR جديدة وواضحة في الواجهة وقائمة الأرشيفات"
          ],
-         "filename" : "com-yahya-aicompressor-v1.8.apk",
-         "icon" : "assets/uploads/com-yahya-aicompressor-v1.8-icon.png",
+         "filename" : "com-yahya-aicompressor-v2.0.apk",
+         "icon" : "assets/uploads/com-yahya-aicompressor-v2.0-icon.png",
          "id" : "com-yahya-aicompressor",
          "languages" : "عربي",
          "name" : "الضغط الذكي",
          "package" : "com.yahya.aicompressor",
          "platform" : "Android 5.0+",
          "screenshots" : [],
-         "sha256" : "c895fc8764c99f1d5ca51cfc7562bd4bab321f2aa0558b8ba978240917fee8fd",
-         "size" : 680422,
+         "sha256" : "93282bc197fdf8a1b0c72961a50a1a19290902d1f6dead282c10dc781f329b4c",
+         "size" : 709094,
          "type" : "APK",
-         "updatedAt" : "2026-12-07T01:57:54.000Z",
-         "version" : "1.8"
+         "updatedAt" : "2026-12-07T02:25:36.000Z",
+         "version" : "2.0"
       }
    ]
 }
