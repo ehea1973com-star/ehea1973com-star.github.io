@@ -292,120 +292,169 @@
     });
   }
 
-  function resizeScreenshotTo720x1648(file) {
+  function fileExtension(file, fallback) {
+    var name = file && file.name ? String(file.name) : "";
+    var dot = name.lastIndexOf(".");
+    var ext = dot >= 0 ? name.slice(dot + 1).toLowerCase() : "";
+    if (/^(png|jpe?g|webp|gif|bmp|svg|avif|heic|heif)$/.test(ext)) {
+      return ext === "jpeg" ? "jpg" : ext;
+    }
+    var type = file && file.type ? String(file.type).toLowerCase() : "";
+    var match = /^image\/([a-z0-9.+-]+)$/.exec(type);
+    if (match) {
+      return match[1] === "jpeg" ? "jpg" : match[1];
+    }
+    return fallback || "png";
+  }
+
+  function loadImageFile(file) {
     return new Promise(function (resolve, reject) {
-      var url = "";
-      try { url = URL.createObjectURL(file); } catch (e) {}
-      var img = new Image();
-      img.onload = function () {
-        try {
-          var targetW = 720;
-          var targetH = 1648;
-          var canvas = document.createElement("canvas");
-          canvas.width = targetW;
-          canvas.height = targetH;
-          var ctx = canvas.getContext("2d");
-          var sw = img.naturalWidth || img.width;
-          var sh = img.naturalHeight || img.height;
-          var scale = Math.max(targetW / sw, targetH / sh);
-          var dw = sw * scale;
-          var dh = sh * scale;
-          var dx = (targetW - dw) / 2;
-          var dy = (targetH - dh) / 2;
-          ctx.fillStyle = "#000";
-          ctx.fillRect(0, 0, targetW, targetH);
-          ctx.drawImage(img, dx, dy, dw, dh);
-          var dataUrl = canvas.toDataURL("image/jpeg", 0.92);
-          var comma = dataUrl.indexOf(",");
-          var base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
-          var binary = atob(base64);
-          var bytes = new Uint8Array(binary.length);
-          for (var i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
-          if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
-          resolve({ base64: base64, bytes: bytes, ext: "jpg" });
-        } catch (err) {
-          if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
-          reject(new Error("تعذر معالجة لقطة الشاشة."));
+      var settled = false;
+      var objectUrl = "";
+      var timer = setTimeout(function () {
+        finish(new Error("تعذر فتح الصورة."), null);
+      }, 15000);
+      function finish(error, image) {
+        if (settled) return;
+        settled = true;
+        clearTimeout(timer);
+        if (objectUrl) {
+          try { URL.revokeObjectURL(objectUrl); } catch (e) {}
+          objectUrl = "";
         }
-      };
-      img.onerror = function () {
-        if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
-        reject(new Error("تعذر فتح لقطة الشاشة."));
-      };
-      img.src = url || "";
-      if (!url) {
-        readFile(file).then(function (buf) {
-          var bytes = new Uint8Array(buf);
-          resolve({ base64: bytesToBase64(bytes), bytes: bytes, ext: (file.name.split(".").pop() || "jpg").toLowerCase() });
-        }).catch(reject);
+        if (error) reject(error);
+        else resolve(image);
       }
+      function loadDataUrl() {
+        var reader = new FileReader();
+        reader.onload = function () {
+          var image = new Image();
+          image.onload = function () { finish(null, image); };
+          image.onerror = function () { finish(new Error("تعذر فتح الصورة."), null); };
+          image.src = String(reader.result || "");
+        };
+        reader.onerror = function () { finish(new Error("تعذر قراءة الصورة."), null); };
+        reader.readAsDataURL(file);
+      }
+      function loadBitmap() {
+        if (!window.createImageBitmap) {
+          loadDataUrl();
+          return;
+        }
+        try {
+          window.createImageBitmap(file).then(function (bitmap) {
+            finish(null, bitmap);
+          }).catch(function () {
+            loadDataUrl();
+          });
+        } catch (e) {
+          loadDataUrl();
+        }
+      }
+      try { objectUrl = URL.createObjectURL(file); } catch (e) { objectUrl = ""; }
+      if (!objectUrl) {
+        loadBitmap();
+        return;
+      }
+      var img = new Image();
+      img.onload = function () { finish(null, img); };
+      img.onerror = function () { loadBitmap(); };
+      img.src = objectUrl;
+    });
+  }
+
+  function readRawImage(file, fallbackExt) {
+    return readFile(file).then(function (buf) {
+      var bytes = new Uint8Array(buf);
+      return {
+        base64: bytesToBase64(bytes),
+        bytes: bytes,
+        ext: fileExtension(file, fallbackExt)
+      };
+    });
+  }
+
+  function resizeScreenshotTo720x1648(file) {
+    return loadImageFile(file).then(function (img) {
+      try {
+        var targetW = 720;
+        var targetH = 1648;
+        var canvas = document.createElement("canvas");
+        canvas.width = targetW;
+        canvas.height = targetH;
+        var ctx = canvas.getContext("2d");
+        var sw = img.naturalWidth || img.width;
+        var sh = img.naturalHeight || img.height;
+        var scale = Math.max(targetW / sw, targetH / sh);
+        var dw = sw * scale;
+        var dh = sh * scale;
+        var dx = (targetW - dw) / 2;
+        var dy = (targetH - dh) / 2;
+        ctx.fillStyle = "#000";
+        ctx.fillRect(0, 0, targetW, targetH);
+        ctx.drawImage(img, dx, dy, dw, dh);
+        var dataUrl = canvas.toDataURL("image/jpeg", 0.92);
+        var comma = dataUrl.indexOf(",");
+        var base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
+        var binary = atob(base64);
+        var bytes = new Uint8Array(binary.length);
+        for (var i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
+        return { base64: base64, bytes: bytes, ext: "jpg" };
+      } catch (err) {
+        return readRawImage(file, "jpg");
+      }
+    }).catch(function () {
+      return readRawImage(file, "jpg");
     });
   }
 
   function prepareIcon(file) {
-    return new Promise(function (resolve, reject) {
-      var ext = String(file.name.split(".").pop() || "png").toLowerCase();
-      if (ext === "svg") {
-        readFile(file).then(function (buf) {
-          var bytes = new Uint8Array(buf);
-          if (bytes.length > 2 * 1024 * 1024) {
-            reject(new Error("أيقونة SVG أكبر من 2 MB. استخدم PNG أو JPG."));
-            return;
-          }
-          resolve({ base64: bytesToBase64(bytes), bytes: bytes, ext: "svg" });
-        }).catch(reject);
-        return;
-      }
-      var url = "";
-      try { url = URL.createObjectURL(file); } catch (e) {}
-      var img = new Image();
-      img.onload = function () {
-        try {
-          var size = 512;
-          var canvas = document.createElement("canvas");
-          canvas.width = size;
-          canvas.height = size;
-          var ctx = canvas.getContext("2d");
-          ctx.clearRect(0, 0, size, size);
-          var sw = img.naturalWidth || img.width;
-          var sh = img.naturalHeight || img.height;
-          var scale = Math.max(size / sw, size / sh);
-          var dw = sw * scale;
-          var dh = sh * scale;
-          ctx.drawImage(img, (size - dw) / 2, (size - dh) / 2, dw, dh);
-          var dataUrl = canvas.toDataURL("image/png");
-          var comma = dataUrl.indexOf(",");
-          var base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
-          var binary = atob(base64);
-          var bytes = new Uint8Array(binary.length);
-          for (var i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
-          if (bytes.length > 950 * 1024 && canvas.toDataURL) {
-            dataUrl = canvas.toDataURL("image/jpeg", 0.9);
-            comma = dataUrl.indexOf(",");
-            base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
-            binary = atob(base64);
-            bytes = new Uint8Array(binary.length);
-            for (var j = 0; j < binary.length; j += 1) bytes[j] = binary.charCodeAt(j);
-            ext = "jpg";
-          }
-          if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
-          resolve({ base64: base64, bytes: bytes, ext: ext === "svg" ? "png" : ext });
-        } catch (err) {
-          if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
-          reject(new Error("تعذر معالجة الأيقونة."));
+    var ext = fileExtension(file, "png");
+    if (ext === "svg") {
+      return readFile(file).then(function (buf) {
+        var bytes = new Uint8Array(buf);
+        if (bytes.length > 2 * 1024 * 1024) {
+          throw new Error("أيقونة SVG أكبر من 2 MB. استخدم PNG أو JPG.");
         }
-      };
-      img.onerror = function () {
-        if (url) { try { URL.revokeObjectURL(url); } catch (e) {} }
-        reject(new Error("تعذر فتح الأيقونة."));
-      };
-      img.src = url || "";
-      if (!url) {
-        readFile(file).then(function (buf) {
-          var bytes = new Uint8Array(buf);
-          resolve({ base64: bytesToBase64(bytes), bytes: bytes, ext: ext });
-        }).catch(reject);
+        return { base64: bytesToBase64(bytes), bytes: bytes, ext: "svg" };
+      });
+    }
+    return loadImageFile(file).then(function (img) {
+      try {
+        var size = 512;
+        var canvas = document.createElement("canvas");
+        canvas.width = size;
+        canvas.height = size;
+        var ctx = canvas.getContext("2d");
+        ctx.clearRect(0, 0, size, size);
+        var sw = img.naturalWidth || img.width;
+        var sh = img.naturalHeight || img.height;
+        var scale = Math.max(size / sw, size / sh);
+        var dw = sw * scale;
+        var dh = sh * scale;
+        ctx.drawImage(img, (size - dw) / 2, (size - dh) / 2, dw, dh);
+        var outExt = "png";
+        var dataUrl = canvas.toDataURL("image/png");
+        var comma = dataUrl.indexOf(",");
+        var base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
+        var binary = atob(base64);
+        var bytes = new Uint8Array(binary.length);
+        for (var i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
+        if (bytes.length > 950 * 1024) {
+          dataUrl = canvas.toDataURL("image/jpeg", 0.9);
+          comma = dataUrl.indexOf(",");
+          base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
+          binary = atob(base64);
+          bytes = new Uint8Array(binary.length);
+          for (var j = 0; j < binary.length; j += 1) bytes[j] = binary.charCodeAt(j);
+          outExt = "jpg";
+        }
+        return { base64: base64, bytes: bytes, ext: outExt };
+      } catch (err) {
+        return readRawImage(file, ext);
       }
+    }).catch(function () {
+      return readRawImage(file, ext);
     });
   }
 
@@ -653,8 +702,8 @@
       return setStatus("حجم الملف أكبر من 100 MB. استخدم GitHub Releases لهذا الملف.", "error");
     }
     if (iconFile) {
-      var iconExtension = iconFile.name.split(".").pop().toLowerCase();
-      if (!/^(png|jpe?g|webp|svg)$/.test(iconExtension)) {
+      var iconExtension = fileExtension(iconFile, "");
+      if (!/^(png|jpe?g|webp|gif|bmp|svg)$/.test(iconExtension)) {
         return setStatus("الأيقونة يجب أن تكون PNG أو JPG أو WEBP أو SVG.", "error");
       }
     }
@@ -663,9 +712,9 @@
     }
     for (var shotIndex = 0; shotIndex < screenshotFiles.length; shotIndex += 1) {
       var shot = screenshotFiles[shotIndex];
-      var shotExtension = shot.name.split(".").pop().toLowerCase();
-      if (!/^(png|jpe?g|webp)$/.test(shotExtension)) {
-        return setStatus("لقطات الشاشة يجب أن تكون PNG أو JPG أو WEBP.", "error");
+      var shotExtension = fileExtension(shot, "");
+      if (!/^(png|jpe?g|webp|gif|bmp)$/.test(shotExtension)) {
+        return setStatus("لقطات الشاشة يجب أن تكون PNG أو JPG أو WEBP. حوّل الصورة إذا كانت بصيغة أخرى.", "error");
       }
     }
 
@@ -927,8 +976,8 @@
     try {
       var iconPath = (app.icon && /^assets\/[A-Za-z0-9._\/-]+$/.test(app.icon) && app.icon.indexOf("..") === -1) ? app.icon : "assets/icons/system.svg";
       if (iconFile) {
-        var ext = String(iconFile.name.split(".").pop() || "png").toLowerCase();
-        if (!/^(png|jpe?g|webp|svg)$/.test(ext)) throw new Error("الأيقونة يجب أن تكون PNG أو JPG أو WEBP أو SVG.");
+        var ext = fileExtension(iconFile, "");
+        if (!/^(png|jpe?g|webp|gif|bmp|svg)$/.test(ext)) throw new Error("الأيقونة يجب أن تكون PNG أو JPG أو WEBP أو SVG.");
         var slugKey = slug(app.package || app.id || app.name || "app") || "app";
         setEditStatus("جارٍ تجهيز الأيقونة (512×512)...", "");
         var prepared = await prepareIcon(iconFile);
