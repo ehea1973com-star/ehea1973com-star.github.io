@@ -436,4 +436,20 @@ window.YAHYA_APP_CATALOG = [
     type: "APK"
   }
 
+,
+  {
+    id: "com-yahya-videodownloader",
+    name: "تحميل فيديو",
+    version: "1.1",
+    size: "1.4 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-videodownloader-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.videodownloader-v1.1.apk",
+    sha256: "f096ba14b14523c6345ae076268711359f8c0a4c65be4d8f038e4e7b4bbac498",
+    type: "APK"
+  }
 ];
