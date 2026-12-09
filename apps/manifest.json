@@ -595,7 +595,7 @@
         "حقوق يحيى الحمزة"
       ],
       "filename": "com.yahya.clockminimal-v1.1.apk",
-      "icon": "assets\/uploads\/com-yahya-clockminimal-v1.1-icon.png",
+      "icon": "assets\/uploads\/com-yahya-clockminimal-icon.png",
       "iconClass": "icon-cyan",
       "id": "com-yahya-clockminimal",
       "languages": "عربي \/ English",
@@ -604,10 +604,10 @@
       "platform": "Android 5.0+",
       "price": "مجاني",
       "screenshots": [],
-      "sha256": "d949cca6c6696c3d2c4af37e0dc560a7b2c6b09a38431c014a21200e0cdd6b4b",
-      "size": 217789,
+      "sha256": "84348a9b7a44090f2f9bc4dd6d20ad635f98807c84e657df60ee6ae6ef8eacb1",
+      "size": 332550,
       "type": "APK",
-      "updatedAt": "2026-12-06T06:39:37.000Z",
+      "updatedAt": "2026-12-09T11:28:09.870Z",
       "version": "1.1"
     },
     {
