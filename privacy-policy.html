@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>سياسة الخصوصية | يحيى لتصميم تطبيقات أندرويد</title>
+  <meta name="description" content="سياسة الخصوصية لتطبيقات أندرويد التي يطورها وينشرها يحيى الحمزة (Yahya Tech)، وتوضح كيفية التعامل مع البيانات والأذونات وخدمات الطرف الثالث.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ehea1973com-star.github.io/privacy-policy.html">
+  <script src="assets/theme.js?v=20261118-47"></script>
+  <link rel="stylesheet" href="assets/style.css?v=20261130-realphotos">
+  <link rel="stylesheet" href="assets/pages.css?v=20261129">
+  <link rel="stylesheet" href="assets/site-polish.css?v=20261201-mobilefix">
+</head>
+<body>
+  <header class="top-navbar">
+    <button class="menu-btn" type="button" onclick="toggleMenu('right-menu')" aria-label="القائمة">☰</button>
+    <div class="site-brand">يحيى لتصميم تطبيقات أندرويد</div>
+    <button class="menu-btn" type="button" onclick="toggleMenu('left-menu')" aria-label="الإعدادات">☰</button>
+  </header>
+
+  <nav id="right-menu" class="floating-vertical-menu right-pos">
+    <a href="index.html" onclick="closeMenus()">🏠 الرئيسية</a>
+    <a href="apps.html" onclick="closeMenus()">📱 التطبيقات</a>
+    <a href="explanation.html" onclick="closeMenus()">🎬 الشروحات</a>
+    <a href="reverse-engineering.html" onclick="closeMenus()">💻 الهندسة العكسية</a>
+    <a href="gallery.html" onclick="closeMenus()">🖼️ المعرض</a>
+    <a href="contact.html" onclick="closeMenus()">💬 تواصل معي</a>
+    <a href="privacy-policy.html" onclick="closeMenus()">🔒 سياسة الخصوصية</a>
+  </nav>
+
+  <aside id="left-menu" class="floating-vertical-menu left-pos">
+    <div class="setting-item">
+      <span>💡 الإضاءة</span>
+      <button type="button" onclick="changeBrightness(-10)">-</button>
+      <span id="brightness-val" data-brightness-level>110%</span>
+      <button type="button" onclick="changeBrightness(10)">+</button>
+    </div>
+    <button class="setting-btn" type="button" onclick="installPWA()">⚙️ تنزيل وتثبيت الموقع</button>
+    <button class="setting-btn" type="button" onclick="openAccount()">👤 حسابي • مالك</button>
+    <button class="setting-btn" type="button" id="themeToggle">🌓 المظهر</button>
+  </aside>
+
+  <main class="page-wrap">
+    <h1 class="page-title">سياسة الخصوصية</h1>
+    <p class="page-lead">آخر تحديث: 9 ديسمبر 2026</p>
+
+    <section class="page-box">
+      <p>تنطبق سياسة الخصوصية هذه على جميع تطبيقات أندرويد التي يطوّرها أو ينشرها <strong>يحيى الحمزة / Yahya Tech</strong>، بما في ذلك التطبيقات المنشورة على Google Play وAPKPure وأي متجر تطبيقات آخر. باستخدامك أيًا من التطبيقات فإنك توافق على الممارسات الموضحة في هذه السياسة.</p>
+
+      <h2>1. المعلومات التي نجمعها</h2>
+      <ul>
+        <li>لا نطلب منك إنشاء حساب لاستخدام معظم التطبيقات، ولا نجمع الاسم أو رقم الهاتف أو جهات الاتصال أو الرسائل بشكل تلقائي.</li>
+        <li>قد تعالج بعض التطبيقات بيانات محليًا على جهازك — مثل الملفات التي تختارها، والإعدادات، وسجل الاستخدام، ومعلومات الجهاز — وذلك فقط لتقديم الميزة التي تستخدمها. تبقى هذه البيانات على جهازك ولا تُرفع إلى خوادمنا إلا إذا ذُكر خلاف ذلك بوضوح داخل التطبيق.</li>
+        <li>إذا تواصلت معنا للدعم، فقد نستلم البيانات التي ترسلها بنفسك مثل البريد الإلكتروني ونص الرسالة والمرفقات، ونستخدمها للرد على طلبك فقط.</li>
+        <li>قد تستخدم بعض التطبيقات خدمات تابعة لجهة خارجية مثل Google Play Services أو Firebase Analytics أو Firebase Crashlytics أو Google AdMob. قد تجمع هذه الخدمات بيانات مثل معرّفات الجهاز أو التطبيق، وعنوان IP، وبيانات الاستخدام، والموقع التقريبي، وفقًا لسياسات Google الخاصة بالخصوصية.</li>
+      </ul>
+
+      <h2>2. أذونات التطبيقات</h2>
+      <p>قد تطلب بعض التطبيقات أذونات من نظام أندرويد مثل الوصول إلى الملفات/التخزين، أو الإنترنت، أو الإشعارات، أو الكاميرا، أو الميكروفون، أو الموقع، أو البلوتوث، أو أجهزة USB، أو غيرها. تُطلب هذه الأذونات فقط لتشغيل ميزة يطلبها المستخدم. يمكنك رفض أي إذن أو سحبه من إعدادات الجهاز، وقد تتوقف الميزة المرتبطة به عن العمل عند الرفض.</p>
+
+      <h2>3. كيف نستخدم المعلومات</h2>
+      <ul>
+        <li>تشغيل التطبيقات وميزاتها وتحسين الأداء وإصلاح الأخطاء.</li>
+        <li>حفظ إعداداتك وتفضيلاتك على جهازك.</li>
+        <li>الرد على رسائل الدعم والاستفسارات.</li>
+        <li>الامتثال للقوانين المعمول بها ومنع إساءة الاستخدام أو الاحتيال.</li>
+      </ul>
+
+      <h2>4. مشاركة البيانات وبيعها</h2>
+      <p>لا نبيع بياناتك الشخصية أو نؤجرها أو نتاجر بها. قد نشارك بيانات مجهولة أو مجمّعة مع مزودي الخدمات المذكورين أعلاه لتشغيل وظائف التطبيق، أو إذا طُلب منا ذلك بموجب القانون أو لحماية حقوقنا وسلامة المستخدمين.</p>
+
+      <h2>5. تخزين البيانات وحذفها</h2>
+      <p>تبقى معظم البيانات التي تنشئها التطبيقات على جهازك. حذف التطبيق أو مسح بياناته من إعدادات أندرويد يؤدي إلى إزالة البيانات المحلية المرتبطة به. إذا أرسلت إلينا بيانات عبر الدعم وتريد حذفها، راسلنا على البريد الإلكتروني أدناه وسنعالج طلبك ضمن حدود القانون. قد تحتفظ خدمات الطرف الثالث ببيانات وفقًا لسياسات الخصوصية الخاصة بها.</p>
+
+      <h2>6. أمان البيانات</h2>
+      <p>نتخذ إجراءات معقولة لحماية البيانات من الوصول أو الاستخدام غير المصرح به. ومع ذلك، لا يمكن ضمان أمان أي عملية نقل أو تخزين إلكتروني بنسبة 100%، لذا ننصحك بالاحتفاظ بنسخة احتياطية من ملفاتك المهمة وعدم مشاركة معلومات حساسة.</p>
+
+      <h2>7. خصوصية الأطفال</h2>
+      <p>التطبيقات غير موجهة للأطفال دون سن 13 عامًا (أو الحد الأدنى للسن في بلدك). لا نجمع بيانات الأطفال عن قصد. إذا اكتشفت أن طفلًا أرسل إلينا بيانات شخصية، فيمكنك التواصل معنا لحذفها.</p>
+
+      <h2>8. الروابط والمحتوى الخارجي</h2>
+      <p>قد تحتوي بعض التطبيقات على روابط لمواقع أو خدمات خارجية، أو تسمح بتنزيل ملفات من مصادر يختارها المستخدم. نحن لا نتحكم في سياسات الخصوصية أو المحتوى الخاص بتلك الجهات، ولا نتحمل مسؤوليتها. كما يتحمل المستخدم مسؤولية احترام حقوق الملكية وشروط استخدام المحتوى الذي ينزّله.</p>
+
+      <h2>9. التغييرات على هذه السياسة</h2>
+      <p>قد نحدّث سياسة الخصوصية من وقت لآخر. سيظهر تاريخ آخر تحديث أعلى الصفحة، وتُعد النسخة المنشورة هنا هي النسخة السارية. استمرارك في استخدام التطبيق بعد نشر التحديث يعني موافقتك على السياسة المحدّثة.</p>
+
+      <h2>10. التواصل معنا</h2>
+      <p>لأي سؤال متعلق بالخصوصية أو لطلب الوصول إلى بياناتك أو حذفها:</p>
+      <p><strong>المطور:</strong> يحيى الحمزة — Yahya Tech<br>
+      <strong>البريد الإلكتروني:</strong> <a href="mailto:ehea1973.com@gmail.com" dir="ltr">ehea1973.com@gmail.com</a><br>
+      <strong>الموقع:</strong> <a href="https://ehea1973com-star.github.io/" dir="ltr">https://ehea1973com-star.github.io/</a></p>
+    </section>
+
+    <section class="page-box" dir="ltr" lang="en" style="text-align:left">
+      <h2>Privacy Policy (English)</h2>
+      <p><strong>Last updated:</strong> December 9, 2026</p>
+      <p>This Privacy Policy applies to all Android applications developed or published by <strong>Yahya Al-Hamza / Yahya Tech</strong>, including apps distributed on Google Play, APKPure, or any other app store. By using any of these applications, you agree to the practices described below.</p>
+
+      <h3>1. Information We Collect</h3>
+      <ul>
+        <li>Most applications do not require an account and do not automatically collect your name, phone number, contacts, or messages.</li>
+        <li>Some applications may process data locally on your device, such as files you select, settings, usage history, and device information, solely to provide the requested feature. This data remains on your device and is not uploaded to our servers unless clearly stated in the app.</li>
+        <li>If you contact us for support, we may receive the information you choose to send, such as your email address, message content, and attachments, and we use it only to respond to your request.</li>
+        <li>Some applications may use third-party services such as Google Play Services, Firebase Analytics, Firebase Crashlytics, or Google AdMob. These services may collect device or app identifiers, IP address, usage data, and approximate location in accordance with Google's privacy policies.</li>
+      </ul>
+
+      <h3>2. App Permissions</h3>
+      <p>Applications may request Android permissions such as storage/files, internet, notifications, camera, microphone, location, Bluetooth, USB devices, or other permissions. Permissions are requested only to enable features you choose to use. You may deny or revoke any permission in your device settings; the related feature may stop working if permission is denied.</p>
+
+      <h3>3. How We Use Information</h3>
+      <ul>
+        <li>To operate and improve applications, performance, and bug fixes.</li>
+        <li>To save your settings and preferences on your device.</li>
+        <li>To respond to support requests and inquiries.</li>
+        <li>To comply with applicable laws and prevent misuse or fraud.</li>
+      </ul>
+
+      <h3>4. Data Sharing and Sale</h3>
+      <p>We do not sell, rent, or trade your personal data. We may share anonymous or aggregated data with the service providers listed above to operate app functionality, or when required by law or to protect our rights and users' safety.</p>
+
+      <h3>5. Data Storage and Deletion</h3>
+      <p>Most data created by the applications remains on your device. Uninstalling an app or clearing its data in Android settings removes associated local data. If you have sent us data through support and want it deleted, contact us at the email below and we will process your request within legal limits. Third-party services may retain data according to their own privacy policies.</p>
+
+      <h3>6. Data Security</h3>
+      <p>We take reasonable measures to protect data from unauthorized access or use. However, no electronic transmission or storage can be guaranteed to be 100% secure. We recommend keeping backups of important files and not sharing sensitive information.</p>
+
+      <h3>7. Children's Privacy</h3>
+      <p>Our applications are not directed to children under 13 (or the minimum age in your country). We do not knowingly collect children's data. If you believe a child has sent us personal information, please contact us so we can delete it.</p>
+
+      <h3>8. External Links and Content</h3>
+      <p>Some applications may contain links to external websites or services, or allow downloading files from sources selected by the user. We do not control the privacy policies or content of those third parties and are not responsible for them. Users are responsible for respecting copyright and the terms of use of downloaded content.</p>
+
+      <h3>9. Changes to This Policy</h3>
+      <p>We may update this Privacy Policy from time to time. The latest update date will appear at the top of this page, and the version published here is the effective version. Continued use of an application after an update means you accept the updated policy.</p>
+
+      <h3>10. Contact Us</h3>
+      <p><strong>Developer:</strong> Yahya Al-Hamza — Yahya Tech<br>
+      <strong>Email:</strong> <a href="mailto:ehea1973.com@gmail.com">ehea1973.com@gmail.com</a><br>
+      <strong>Website:</strong> <a href="https://ehea1973com-star.github.io/">https://ehea1973com-star.github.io/</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-col footer-about">
+        <h3>عن يحيى</h3>
+        <p>يحيى الحمزة — مطوّر تطبيقات أندرويد وأدوات تشخيص الهواتف.</p>
+      </div>
+      <div class="footer-col footer-links">
+        <h3>روابط مهمة</h3>
+        <ul>
+          <li><a href="index.html">الرئيسية</a></li>
+          <li><a href="apps.html">التطبيقات</a></li>
+          <li><a href="contact.html">تواصل معي</a></li>
+          <li><a href="privacy-policy.html">سياسة الخصوصية</a></li>
+        </ul>
+      </div>
+      <div class="footer-col footer-social">
+        <h3>تواصل</h3>
+        <p><a href="mailto:ehea1973.com@gmail.com" dir="ltr">ehea1973.com@gmail.com</a></p>
+      </div>
+    </div>
+    <div class="footer-copy">
+      <p>© <span id="year">2026</span> Yahya Al-Hamza. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="assets/site-header-shell.js?v=20261130-allpages" defer></script>
+</body>
+</html>
