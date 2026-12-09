@@ -48,14 +48,14 @@ const appsData = [
     id: "yahya-apk-editor-pro",
     name: "محرر APK برو — منافس MT Manager",
     version: "v9.0.58",
-    size: "3.3 MB",
-    icon: "assets/uploads/com-yahya-apkeditor-pro-1796366491836.png",
+    size: "7.4 MB",
+    icon: "assets/uploads/com-yahya-apkeditor-pro-icon.png",
     shortDesc: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير",
-    fullDesc: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد\n\nالمميزات:\n- محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali\n- بحث عميق لكل المصفوفات\n- توقيع سريع V1/V2/V3\n- إصلاح تثبيت صامت\n- تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/لغات متعددة\n\nالسعر: مجاني\n\nSHA-256: fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
+    fullDesc: "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد\n\nالمميزات:\n- محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali\n- بحث عميق لكل المصفوفات\n- توقيع سريع V1/V2/V3\n- إصلاح تثبيت صامت\n- تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/لغات متعددة\n\nالسعر: مجاني\n\nSHA-256: 504bf97faa87e34db5d28b8e79dab3422e40984f4919579a1d090e77e85afe47",
     downloadUrl: "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
     category: "tools",
     package: "com.yahya.apkeditor.pro",
-    sha256: "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
+    sha256: "504bf97faa87e34db5d28b8e79dab3422e40984f4919579a1d090e77e85afe47",
     oldVersions: [
       { ver: "v9.0.57", date: "2026-11-29", size: "3.3 MB", url: "apps/com.yahya.apkeditor.pro-v9.0.57.apk", sha256: "53cc42e765ca0ee9708e6c650e8f069c1c160cb4b1c30d2c29ab7c82714481af" },
       { ver: "v8.9", date: "2026-11-30", size: "1.7 MB", url: "apps/com.yahya.apkeditor.pro-v8.9.apk", sha256: "07fc1e6042dcfb415eb77189574666d868c76617e3b9831c7cfc5da3569ee143" },
@@ -93,7 +93,7 @@ const appsData = [
       { ver: "v5.7", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v5.7.apk", sha256: "c07c90e542f03743a9427799a0f354327d49eaba3fa257305aabd792f53bd902" },
       { ver: "v5.6", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v5.6.apk", sha256: "cd82725aa2c4ae81198fc6cc96960cd078ff183476788b597258a6c56dc2a1cd" },
       { ver: "v5.5", date: "2026-11-30", size: "1.6 MB", url: "apps/com.yahya.apkeditor.pro-v5.5.apk", sha256: "eadc703f2e8e27a06086a70653b1d7eb82bd372053cca12d6e522a1474fc0129" },
-      { ver: "v1.0", date: "2026-11-29", size: "3.3 MB", url: "apps/com.yahya.apkeditor.pro-latest.apk", sha256: "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7" }
+      { ver: "v1.0", date: "2026-11-29", size: "3.3 MB", url: "apps/com.yahya.apkeditor.pro-latest.apk", sha256: "504bf97faa87e34db5d28b8e79dab3422e40984f4919579a1d090e77e85afe47" }
     ]
   },
   {
