@@ -448,4 +448,20 @@ window.YAHYA_APP_CATALOG = [
     "sha256": "f096ba14b14523c6345ae076268711359f8c0a4c65be4d8f038e4e7b4bbac498",
     "type": "APK"
   }
+,
+  {
+    id: "com-yahya-clockgold",
+    name: "ساعة يحيى الذهبية",
+    version: "1.1",
+    size: "996.8 KB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-clockgold-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.clockgold-v1.1.apk",
+    sha256: "7cefe060ca54ca8f11901e2f4f5a450ece65c72a558ce66387503216199e8ab8",
+    type: "APK"
+  }
 ];
