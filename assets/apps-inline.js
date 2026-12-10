@@ -976,7 +976,23 @@ function renderExtras() {
 function openAppDetails(id) {
   var app = null;
   for (var i = 0; i < appsData.length; i += 1) {
-    if (appsData[i].id === id) { app = appsData[i]; break; }
+    if (appsData[i].id === id) { app = appsData[i,
+  {
+    id: "com-yahya-cloningapps",
+    name: "Download/app-yahya-icon-1796912700800.apk",
+    version: "1.1",
+    size: "3.2 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-cloningapps-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com-yahya-cloningapps-v1.1.apk",
+    sha256: "5c17504284c4a5fc6b46c85977bbcf63f923889505bc39f264f3cd4d43e86335",
+    type: "APK"
+  }
+]; break; }
   }
   if (!app) return;
   var modal = document.getElementById("appDetailsModal");
