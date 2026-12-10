@@ -509,7 +509,7 @@ window.YAHYA_APP_CATALOG = [
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com.yahya.musicplayer-v1.3.1.apk",
-    sha256: "c98609ad938ee5212d785050ef3ede32271074d028dc06fe65226225f667a958",
+    sha256: "094bd6e408343929f34c4aca8d0600de31029435bc2fe14cd6d1a7d96b7e0f05",
     type: "APK"
   }
 ,
