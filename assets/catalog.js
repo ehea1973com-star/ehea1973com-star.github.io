@@ -553,4 +553,20 @@ window.YAHYA_APP_CATALOG = [
     "sha256": "5c17504284c4a5fc6b46c85977bbcf63f923889505bc39f264f3cd4d43e86335",
     "type": "APK"
   }
+,
+  {
+    id: "com-yahya-cloningapps",
+    name: "ناسخ التطبيقات العملاق",
+    version: "1.1",
+    size: "3.2 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-cloningapps-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.cloningapps-v1.1.apk",
+    sha256: "3c6612824a0100714cbe27ef3d4817b17fccaf26862a4b8b1e38c52712977745",
+    type: "APK"
+  }
 ];
