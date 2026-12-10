@@ -429,7 +429,7 @@ const appsData = [
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com.yahya.videoplayer-v2.0.apk",
-    sha256: "2c0cc044104f80cd512ce368bbe985d2a792b989f83401482db12a306fba84f7",
+    sha256: "8b685bc9368bb49a40a55f9350576eae5b38fd607c00c4029483495f8a7841c9",
     type: "APK"
   }
 ,
