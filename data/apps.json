@@ -1381,18 +1381,18 @@
         {
           "date": "2026-12-06",
           "file": "com.yahya.videoplayer-v2.0.apk",
-          "sha256": "59698920fe5a16cdf5d48b8e5ae004292ebd3696e5b8514b043d9558daea90dc",
-          "size": "3.9 MB",
+          "sha256": "2c0cc044104f80cd512ce368bbe985d2a792b989f83401482db12a306fba84f7",
+          "size": "3.7 MB",
           "url": "apps\/com.yahya.videoplayer-v2.0.apk",
           "version": "2.0"
         }
       ],
       "screenshots": [],
-      "sha256": "59698920fe5a16cdf5d48b8e5ae004292ebd3696e5b8514b043d9558daea90dc",
-      "size": "3.9 MB",
-      "sizeBytes": 4043311,
+      "sha256": "2c0cc044104f80cd512ce368bbe985d2a792b989f83401482db12a306fba84f7",
+      "size": "3.7 MB",
+      "sizeBytes": 3830319,
       "type": "APK",
-      "updatedAt": "2026-12-06",
+      "updatedAt": "2026-12-10",
       "version": "2.0"
     },
     {
