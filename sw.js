@@ -1,4 +1,4 @@
-var SW_VERSION = "uc-20261210-publishfix";
+var SW_VERSION = "uc-20261211-featured";
 
 self.addEventListener("install", function (event) {
   event.waitUntil(self.skipWaiting());
