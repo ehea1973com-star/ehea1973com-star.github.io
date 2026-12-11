@@ -23,7 +23,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/site-icon-1796381434919-apple.png?v=cb1796381434919">
   <link rel="shortcut icon" type="image/x-icon" href="assets/icons/site-icon-1796381434919.ico?v=cb1796381434919">
 </head>
-<body>
+<body data-content-page="admin">
   <div class="page-glow" aria-hidden="true"></div>
   <header class="top-navbar">
     <button class="menu-btn" type="button" onclick="toggleMenu('right-menu')" aria-label="القائمة">☰</button>
@@ -34,9 +34,15 @@
   <nav id="right-menu" class="floating-vertical-menu right-pos">
     <a href="index.html" onclick="closeMenus()">🏠 الرئيسية</a>
     <a href="apps.html" onclick="closeMenus()">📱 التطبيقات</a>
+    <a href="go/mt-manager-competitor/" onclick="closeMenus()">🧰 منافس MT Manager</a>
     <a href="explanation.html" onclick="closeMenus()">🎬 الشروحات</a>
     <a href="reverse-engineering.html" onclick="closeMenus()">💻 الهندسة العكسية</a>
     <a href="gallery.html" onclick="closeMenus()">🖼️ المعرض</a>
+    <a href="search.html" onclick="closeMenus()">🔎 البحث</a>
+    <a href="clock.html" onclick="closeMenus()">🕐 الساعة</a>
+    <a href="live.html" onclick="closeMenus()">📡 البث</a>
+    <a href="services.html" onclick="closeMenus()">🛠️ الخدمات</a>
+    <a href="about.html" onclick="closeMenus()">ℹ️ عنّي</a>
     <a href="contact.html" onclick="closeMenus()">💬 تواصل معي</a>
     <a href="privacy-policy.html" onclick="closeMenus()">🔒 سياسة الخصوصية</a>
   </nav>
@@ -213,6 +219,112 @@
           <p class="admin-status" id="adFormStatus" hidden></p>
         </form>
         <div class="ad-admin-list" id="adAdminList"></div>
+      </div>
+
+      <div class="admin-card content-card">
+        <span class="eyebrow">محرر الصفحات</span>
+        <h1>عدّل نصوص الصفحات وألوان الخطوط</h1>
+        <p class="muted">اختر الصفحة، عدّل عنوانها ونصها التعريفي، وغيّر ألوان الخطوط لكل الموقع. بعد الحفظ تُنشر التعديلات في <span dir="ltr">data/site-content.json</span> وتظهر بعد دقائق.</p>
+
+        <form id="contentForm" class="admin-form" novalidate>
+          <div class="field">
+            <label for="contentPage">الصفحة</label>
+            <select id="contentPage">
+              <option value="index">الرئيسية</option>
+              <option value="sections">صفحة الأقسام</option>
+              <option value="apps">التطبيقات</option>
+              <option value="gallery">المعرض</option>
+              <option value="download">تحميل التطبيق</option>
+              <option value="search">البحث</option>
+              <option value="clock">الساعة</option>
+              <option value="live">البث</option>
+              <option value="services">الخدمات</option>
+              <option value="reverse-engineering">الهندسة العكسية</option>
+              <option value="explanation">الشروحات</option>
+              <option value="about">عنّي</option>
+            </select>
+          </div>
+
+          <div class="field field-wide">
+            <label for="contentBrand">اسم الموقع (يظهر أعلى كل الصفحات)</label>
+            <input id="contentBrand" type="text" maxlength="120" placeholder="يحيى لتصميم تطبيقات أندرويد">
+          </div>
+
+          <div class="field field-wide">
+            <label for="contentTitle">العنوان الرئيسي للصفحة (سطر جديد = سطر جديد)</label>
+            <textarea id="contentTitle" rows="3" placeholder="عنوان الصفحة..."></textarea>
+          </div>
+
+          <div class="field field-wide">
+            <label for="contentLead">النص التعريفي للصفحة</label>
+            <textarea id="contentLead" rows="4" placeholder="وصف مختصر يظهر تحت العنوان..."></textarea>
+          </div>
+
+          <div class="field">
+            <label for="colorText">لون النص الأساسي</label>
+            <input id="colorText" type="color" value="#eef4ff">
+          </div>
+          <div class="field">
+            <label for="colorHeading">لون العناوين</label>
+            <input id="colorHeading" type="color" value="#eef4ff">
+          </div>
+          <div class="field">
+            <label for="colorMuted">لون النص الثانوي</label>
+            <input id="colorMuted" type="color" value="#9aa9c2">
+          </div>
+          <div class="field">
+            <label for="colorAccent">لون التمييز (الأزرار والروابط)</label>
+            <input id="colorAccent" type="color" value="#22d3ee">
+          </div>
+          <div class="field">
+            <label for="colorBackground">لون الخلفية (اختياري)</label>
+            <input id="colorBackground" type="color" value="#050914">
+          </div>
+
+          <div class="field field-wide">
+            <label for="profilePhoto">صورتك الشخصية (اختياري)</label>
+            <input id="profilePhoto" type="file" accept="image/png,image/jpeg,image/webp,image/svg+xml">
+            <small>تُقص وتُضغط تلقائيًا إلى 512×512. بعد الحفظ تظهر في المكان الذي تختاره.</small>
+          </div>
+          <div class="field">
+            <label for="profilePlacement">مكان ظهور الصورة</label>
+            <select id="profilePlacement">
+              <option value="hero">أعلى الصفحة الرئيسية</option>
+              <option value="header">شريط الهيدر (كل الصفحات)</option>
+              <option value="about">صفحة «عنّي»</option>
+              <option value="footer">الفوتر (كل الصفحات)</option>
+              <option value="floating">زر/صورة عائمة أسفل الشاشة</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="profileSize">حجم الصورة (بكسل)</label>
+            <input id="profileSize" type="number" min="48" max="320" step="8" value="120">
+          </div>
+          <div class="field">
+            <label for="profileShape">شكل الصورة</label>
+            <select id="profileShape">
+              <option value="circle">دائري</option>
+              <option value="rounded">زوايا ناعمة</option>
+              <option value="square">مربع</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="profileLink">رابط عند الضغط على الصورة (اختياري)</label>
+            <input id="profileLink" type="url" dir="ltr" placeholder="https://...">
+          </div>
+          <div class="field field-wide">
+            <label><input id="profileRemove" type="checkbox"> إزالة الصورة الشخصية الحالية</label>
+          </div>
+          <div class="field field-wide">
+            <img id="profilePreview" src="assets/logo.svg" alt="معاينة الصورة الشخصية" style="width:96px;height:96px;object-fit:cover;border-radius:50%;border:1px solid rgba(255,255,255,0.2)">
+          </div>
+
+          <div class="field field-wide admin-actions">
+            <button class="btn" type="button" id="contentSaveBtn">حفظ ونشر التعديلات</button>
+            <button class="btn btn-ghost" type="button" id="contentReloadBtn">إعادة تحميل النصوص</button>
+          </div>
+        </form>
+        <p class="admin-status" id="contentStatus" hidden></p>
       </div>
 
       <div class="admin-card upload-card">
@@ -415,8 +527,8 @@
   <script src="assets/firebase-config.js?v=20261118-46" defer></script>
   <script src="assets/analytics.js?v=20261118-46" defer></script>
   <script src="assets/auth.js?v=20261118-46" defer></script>
-  <script src="assets/catalog.js?v=20261211-featured" defer></script>
-  <script src="assets/admin.js?v=20261211-featured" defer></script>
+  <script src="assets/catalog.js?v=20261212-content" defer></script>
+  <script src="assets/admin.js?v=20261212-content" defer></script>
   <script src="assets/dashboard.js?v=20261118-46" defer></script>
   <script src="assets/site-notifications.js?v=20261124-06" defer></script>
   <script src="assets/ads.js?v=20261124-06" defer></script>
@@ -428,6 +540,7 @@
     <a href="index.html#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 3z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg><span>تواصل معي</span></a>
   </nav>
 
-<script src="assets/site-header-shell.js?v=20261130-allpages" defer></script>
+<script src="assets/site-header-shell.js?v=20261212-content" defer></script>
+  <script src="assets/site-content.js?v=20261212-content" defer></script>
 </body>
 </html>
