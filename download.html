@@ -20,7 +20,43 @@
   <script src="assets/site-time.js?v=20261130-060000" defer></script>
 <link rel="stylesheet" href="assets/site-polish.css?v=20261201-mobilefix">
   <script defer src="assets/site-polish.js?v=20261130-030000"></script>
-  </head>
+  <style>
+    .download-card .download-green,
+    .download-card a.download-green,
+    .download-card button.download-green {
+      display:inline-flex; align-items:center; justify-content:center; gap:8px;
+      background:linear-gradient(135deg,#16a34a,#22c55e) !important;
+      border:1px solid rgba(134,239,172,.55) !important;
+      color:#04130a !important; font-weight:800;
+      box-shadow:0 12px 34px rgba(34,197,94,.35);
+    }
+    .download-card .download-green:hover { filter:brightness(1.07); }
+    .download-card .download-green[disabled] { opacity:.65; cursor:progress; }
+    .download-progress { margin:16px 0 0; padding:16px; border-radius:16px; border:1px solid rgba(34,197,94,.32); background:rgba(8,24,16,.72); }
+    .download-progress[hidden] { display:none; }
+    .download-progress-head { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; color:#dcfce7; font-weight:700; }
+    .download-progress-bar { height:12px; border-radius:999px; background:rgba(255,255,255,.12); overflow:hidden; }
+    .download-progress-fill { height:100%; width:0; border-radius:999px; background:linear-gradient(90deg,#22c55e,#86efac); transition:width .18s ease; }
+    .download-progress-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:8px; margin-top:12px; color:#bbf7d0; font-size:.88rem; }
+    .download-progress-stats b { color:#fff; display:block; font-size:1rem; }
+    .download-progress-error { color:#fecaca; margin-top:10px; font-weight:700; }
+    .download-featured { margin:18px 0; }
+    .download-featured img { width:100%; max-height:420px; object-fit:cover; border-radius:18px; border:1px solid rgba(255,255,255,.12); }
+    .download-shot { cursor:zoom-in; }
+    .download-older-list { display:grid; gap:12px; margin-top:16px; }
+    .download-older-item { padding:14px 16px; border-radius:14px; border:1px solid rgba(255,255,255,.12); background:rgba(255,255,255,.045); }
+    .download-older-item h3 { margin:0 0 6px; font-size:1.05rem; }
+    .download-older-item .muted { margin:4px 0 10px; }
+    .release-actions { display:flex; flex-wrap:wrap; gap:8px; }
+    .download-lightbox { position:fixed; inset:0; z-index:10000; background:rgba(2,6,16,.97); display:flex; flex-direction:column; }
+    .download-lightbox[hidden] { display:none; }
+    body.download-lightbox-open { overflow:hidden; }
+    .download-lightbox-tools { display:flex; gap:8px; justify-content:center; padding:12px; background:rgba(2,6,16,.86); border-bottom:1px solid rgba(255,255,255,.1); }
+    .download-lightbox-tools button { min-width:44px; height:42px; border-radius:12px; border:1px solid rgba(255,255,255,.18); background:rgba(255,255,255,.08); color:#fff; font-size:20px; cursor:pointer; }
+    .download-lightbox-stage { flex:1; overflow:auto; padding:18px; text-align:center; }
+    .download-lightbox-stage img { display:block; margin:0 auto; max-width:none; width:auto; height:auto; }
+  </style>
+</head>
 <body>
   <div class="page-glow" aria-hidden="true"></div>
   <header class="top-navbar">
@@ -133,12 +169,24 @@ adb devices</code></pre></article>
 
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="downloadLightbox" class="download-lightbox" hidden>
+    <div class="download-lightbox-tools">
+      <button type="button" id="downloadLightboxClose" aria-label="إغلاق">×</button>
+      <button type="button" id="downloadZoomOut" aria-label="تصغير">−</button>
+      <span id="downloadZoomLabel">100%</span>
+      <button type="button" id="downloadZoomIn" aria-label="تكبير">+</button>
+      <button type="button" id="downloadZoomReset" aria-label="الحجم الطبيعي">1:1</button>
+    </div>
+    <div class="download-lightbox-stage" id="downloadLightboxStage">
+      <img id="downloadLightboxImage" alt="">
+    </div>
+  </div>
   <script src="assets/i18n.js?v=20261129-220000" defer></script>
   <script src="assets/analytics.js?v=20261118-46" defer></script>
   <script src="assets/firebase-config.js?v=20261118-46" defer></script>
   <script src="assets/auth.js?v=20261118-46" defer></script>
-  <script src="assets/catalog.js?v=cb1796915631016" defer></script>
-  <script src="assets/download.js?v=20261129-220000" defer></script>
+  <script src="assets/catalog.js?v=cb20261211-featured" defer></script>
+  <script src="assets/download.js?v=20261211-downloadpage" defer></script>
   <script src="assets/ads.js?v=20261124-06" defer></script>
   <script src="assets/pwa.js?v=20261118-46" defer></script>
   <nav class="bottom-nav" aria-label="التنقل السفلي">
