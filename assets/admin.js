@@ -5,7 +5,7 @@
   var API = "https://api.github.com/repos/" + OWNER + "/" + REPO + "/contents/";
   var TOKEN_KEY = "yahya_site_upload_token";
   var MAX_SIZE = 100 * 1024 * 1024;
-  var MAX_SCREENSHOTS = 3;
+  var MAX_SCREENSHOTS = 5;
   var MAX_SCREENSHOT_SIZE = 1024 * 1024;
   var CATEGORY_NAMES = {
     tools: "أدوات",
@@ -76,6 +76,7 @@
   var statusBox = document.getElementById("status");
   var categoryInput = document.getElementById("category");
   var screenshotInput = document.getElementById("screenshotFiles");
+  var featuredInput = document.getElementById("featuredFile");
   var replacePackageInput = document.getElementById("replacePackage");
   var adminGate = document.getElementById("adminGate");
   var adminContent = document.getElementById("adminContent");
@@ -429,6 +430,40 @@
     });
   }
 
+  function resizeFeaturedTo1280x720(file) {
+    return loadImageFile(file).then(function (img) {
+      try {
+        var targetW = 1280;
+        var targetH = 720;
+        var canvas = document.createElement("canvas");
+        canvas.width = targetW;
+        canvas.height = targetH;
+        var ctx = canvas.getContext("2d");
+        var sw = img.naturalWidth || img.width;
+        var sh = img.naturalHeight || img.height;
+        var scale = Math.max(targetW / sw, targetH / sh);
+        var dw = sw * scale;
+        var dh = sh * scale;
+        var dx = (targetW - dw) / 2;
+        var dy = (targetH - dh) / 2;
+        ctx.fillStyle = "#000";
+        ctx.fillRect(0, 0, targetW, targetH);
+        ctx.drawImage(img, dx, dy, dw, dh);
+        var dataUrl = canvas.toDataURL("image/jpeg", 0.9);
+        var comma = dataUrl.indexOf(",");
+        var base64 = comma >= 0 ? dataUrl.slice(comma + 1) : dataUrl;
+        var binary = atob(base64);
+        var bytes = new Uint8Array(binary.length);
+        for (var i = 0; i < binary.length; i += 1) bytes[i] = binary.charCodeAt(i);
+        return { base64: base64, bytes: bytes, ext: "jpg" };
+      } catch (err) {
+        return readRawImage(file, "jpg");
+      }
+    }).catch(function () {
+      return readRawImage(file, "jpg");
+    });
+  }
+
   function prepareIcon(file) {
     var ext = fileExtension(file, "png");
     if (ext === "svg") {
@@ -590,6 +625,8 @@
       if (app.package) entry.package = app.package;
       if (app.external) entry.external = app.external;
       if (app.activation) entry.activation = app.activation;
+      if (app.featured) entry.featured = app.featured;
+      if (Array.isArray(app.screenshots) && app.screenshots.length) entry.screenshots = app.screenshots.slice();
       return entry;
     });
   }
@@ -637,6 +674,8 @@
         category: app.category || "tools",
         package: app.package || "",
         sha256: app.sha256 || "",
+        featured: app.featured || "",
+        screenshots: Array.isArray(app.screenshots) ? app.screenshots.slice() : [],
         oldVersions: oldVersions
       };
     });
@@ -674,6 +713,7 @@
         features: app.features || [],
         download: app.download,
         sha256: app.sha256,
+        featured: app.featured || "",
         screenshots: Array.isArray(app.screenshots) ? app.screenshots : [],
         updatedAt: today,
         external: "",
@@ -697,6 +737,8 @@
           if (!merged.external && cur.external) merged.external = cur.external;
           if (merged.activation == null && cur.activation != null) merged.activation = cur.activation;
           if ((!merged.features || !merged.features.length) && cur.features && cur.features.length) merged.features = cur.features;
+          if (!merged.featured && cur.featured) merged.featured = cur.featured;
+          if ((!merged.screenshots || !merged.screenshots.length) && cur.screenshots && cur.screenshots.length) merged.screenshots = cur.screenshots;
           var releases = Array.isArray(cur.releases) ? cur.releases.slice() : [];
           var hasRel = releases.some(function (r) { return r && String(r.version) === String(app.version); });
           if (!hasRel && app.version) releases.unshift(dataEntry.releases[0]);
@@ -738,7 +780,7 @@
     } catch (e) { results.push("assets/apps-inline.js (فشل)"); }
 
     var stamp = "cb" + Date.now();
-    var pages = ["index.html", "sections.html", "apps.html", "app.html", "admin.html"];
+    var pages = ["index.html", "sections.html", "apps.html", "app.html", "admin.html", "download.html"];
     for (var p = 0; p < pages.length; p += 1) {
       try {
         var pageFile = await getFile(pages[p], token);
@@ -795,6 +837,7 @@
     var screenshotFiles = screenshotInput && screenshotInput.files
       ? Array.prototype.slice.call(screenshotInput.files)
       : [];
+    var featuredFile = featuredInput && featuredInput.files ? featuredInput.files[0] : null;
     var replacePackage = replacePackageInput ? replacePackageInput.value : "";
 
     if (!token) return setStatus("أدخل GitHub Token أولًا.", "error");
@@ -823,6 +866,12 @@
       var shotExtension = fileExtension(shot, "");
       if (!/^(png|jpe?g|webp|gif|bmp)$/.test(shotExtension)) {
         return setStatus("لقطات الشاشة يجب أن تكون PNG أو JPG أو WEBP. حوّل الصورة إذا كانت بصيغة أخرى.", "error");
+      }
+    }
+    if (featuredFile) {
+      var featuredExtension = fileExtension(featuredFile, "");
+      if (!/^(png|jpe?g|webp|gif|bmp)$/.test(featuredExtension)) {
+        return setStatus("الصورة المميزة يجب أن تكون PNG أو JPG أو WEBP.", "error");
       }
     }
 
@@ -897,6 +946,25 @@
         }
       }
 
+      var featuredPath = existingEntry && /^assets\/[A-Za-z0-9._\/-]+$/.test(existingEntry.featured || "") &&
+        (existingEntry.featured || "").indexOf("..") === -1
+        ? existingEntry.featured
+        : "";
+      if (featuredFile) {
+        setStatus("جارٍ تجهيز الصورة المميزة (1280×720)...");
+        var preparedFeatured = await resizeFeaturedTo1280x720(featuredFile);
+        var featuredName = slug(packageName) + "-" + Date.now() + "." + (preparedFeatured.ext || "jpg");
+        featuredPath = "assets/uploads/" + featuredName;
+        setStatus("جارٍ رفع الصورة المميزة...");
+        await putFile(
+          featuredPath,
+          preparedFeatured.base64,
+          "Upload featured image for " + name,
+          null,
+          token
+        );
+      }
+
       setStatus("جارٍ تحديث قائمة التطبيقات...");
       var entry = {
         name: name,
@@ -909,6 +977,7 @@
         sha256: hash,
         updatedAt: new Date().toISOString(),
         icon: iconPath,
+        featured: featuredPath,
         screenshots: screenshots
       };
       manifest.apps = manifest.apps.filter(function (app) {
@@ -943,6 +1012,7 @@
         download: "apps/" + filename,
         filename: filename,
         sha256: hash,
+        featured: featuredPath,
         screenshots: screenshots,
         updatedAt: new Date().toISOString()
       }, token, replacePackage);
@@ -955,6 +1025,7 @@
         "القسم: " + (CATEGORY_NAMES[category] || category) + "\n" +
         "الحجم: " + formatSize(file.size) + "\n" +
         "لقطات الشاشة: " + screenshots.length + "\n" +
+        "الصورة المميزة: " + (featuredPath ? "نعم" : "لا") + "\n" +
         "SHA-256: " + hash + "\n" +
         "مزامنة: " + synced.join("، ") + "\n" +
         "انتظر دقيقة تقريبًا ثم افتح الصفحة الرئيسية.",
@@ -975,6 +1046,8 @@
   var editAppSelect = document.getElementById("editAppSelect");
   var editIconPreview = document.getElementById("editIconPreview");
   var editIconFile = document.getElementById("editIconFile");
+  var editFeaturedPreview = document.getElementById("editFeaturedPreview");
+  var editFeaturedFile = document.getElementById("editFeaturedFile");
   var editDescription = document.getElementById("editDescription");
   var editSaveBtn = document.getElementById("editSaveBtn");
   var editReloadBtn = document.getElementById("editReloadBtn");
@@ -1062,14 +1135,18 @@
     if (!app) {
       if (editDescription) editDescription.value = "";
       if (editIconPreview) editIconPreview.src = "assets/icons/system.svg";
+      if (editFeaturedPreview) editFeaturedPreview.src = "assets/logo.svg";
       if (editAppMeta) editAppMeta.textContent = "";
       if (editIconFile) editIconFile.value = "";
+      if (editFeaturedFile) editFeaturedFile.value = "";
       return;
     }
     if (editDescription) editDescription.value = app.description || "";
     if (editIconPreview) editIconPreview.src = (app.icon && typeof app.icon === "string") ? app.icon : "assets/icons/system.svg";
+    if (editFeaturedPreview) editFeaturedPreview.src = (app.featured && typeof app.featured === "string") ? app.featured : "assets/logo.svg";
     if (editAppMeta) editAppMeta.textContent = [app.package || app.id || "", app.version || "", app.category || ""].filter(Boolean).join(" • ");
     if (editIconFile) editIconFile.value = "";
+    if (editFeaturedFile) editFeaturedFile.value = "";
   }
 
   async function saveEditApp() {
@@ -1081,6 +1158,7 @@
     if (!token) return setEditStatus("أدخل GitHub Token أولًا (في حقل التوكن بالأعلى) بصلاحية Contents: Read and write.", "error");
     var newDesc = editDescription ? String(editDescription.value || "").trim() : (app.description || "");
     var iconFile = editIconFile && editIconFile.files ? editIconFile.files[0] : null;
+    var featuredFile = editFeaturedFile && editFeaturedFile.files ? editFeaturedFile.files[0] : null;
     if (editSaveBtn) { editSaveBtn.disabled = true; editSaveBtn.textContent = "جارٍ الحفظ..."; }
     try {
       var iconPath = (app.icon && /^assets\/[A-Za-z0-9._\/-]+$/.test(app.icon) && app.icon.indexOf("..") === -1) ? app.icon : "assets/icons/system.svg";
@@ -1128,6 +1206,7 @@
           sha256: app.sha256 || "",
           updatedAt: new Date().toISOString(),
           icon: iconPath,
+          featured: app.featured || "",
           screenshots: Array.isArray(app.screenshots) ? app.screenshots : []
         };
         manifest.apps.push(entry);
@@ -1137,6 +1216,20 @@
         entry.updatedAt = new Date().toISOString();
         if (!entry.category && app.category) entry.category = app.category;
       }
+
+      var currentFeatured = entry.featured || app.featured || "";
+      var featuredPath = /^assets\/[A-Za-z0-9._\/-]+$/.test(currentFeatured) && currentFeatured.indexOf("..") === -1 ? currentFeatured : "";
+      if (featuredFile) {
+        var featuredExt = fileExtension(featuredFile, "");
+        if (!/^(png|jpe?g|webp|gif|bmp)$/.test(featuredExt)) throw new Error("الصورة المميزة يجب أن تكون PNG أو JPG أو WEBP.");
+        var featuredSlug = slug(app.package || app.id || app.name || "app") || "app";
+        setEditStatus("جارٍ تجهيز الصورة المميزة (1280×720)...", "");
+        var preparedFeatured = await resizeFeaturedTo1280x720(featuredFile);
+        featuredPath = "assets/uploads/" + featuredSlug + "-featured-" + Date.now() + "." + (preparedFeatured.ext || "jpg");
+        setEditStatus("جارٍ رفع الصورة المميزة...", "");
+        await putFile(featuredPath, preparedFeatured.base64, "Update featured image for " + (app.name || featuredSlug), null, token);
+      }
+      entry.featured = featuredPath;
       var manifestText = JSON.stringify({ apps: manifest.apps }, null, 2) + "\n";
       await putFile("apps/manifest.json", encodeText(manifestText), "Update app details: " + (app.name || key), manifest.file ? manifest.file.sha : null, token);
 
@@ -1155,12 +1248,14 @@
         download: entry.download || app.download || (entry.filename ? "apps/" + entry.filename : (app.filename ? "apps/" + app.filename : "")),
         filename: entry.filename || app.filename || "",
         sha256: entry.sha256 || app.sha256 || "",
+        featured: featuredPath,
         screenshots: Array.isArray(entry.screenshots) ? entry.screenshots : (Array.isArray(app.screenshots) ? app.screenshots : []),
         updatedAt: entry.updatedAt || new Date().toISOString()
       }, token);
 
-      app.description = newDesc; app.icon = iconPath;
+      app.description = newDesc; app.icon = iconPath; app.featured = featuredPath;
       if (editIconPreview) editIconPreview.src = iconPath;
+      if (editFeaturedPreview) editFeaturedPreview.src = featuredPath || "assets/logo.svg";
       setEditStatus("تم حفظ التعديلات لـ " + (app.name || key) + " وتحديث بقية الصفحات.\nالمزامنة: " + synced.join("، ") + "\nقد تحتاج دقيقة أو دقيقتين بعد نشر GitHub Pages.", "ok");
       editLoaded = false;
     } catch (err) {
@@ -1177,6 +1272,12 @@
     var f = editIconFile.files && editIconFile.files[0];
     if (f && editIconPreview) {
       try { editIconPreview.src = URL.createObjectURL(f); } catch(e){}
+    }
+  });
+  if (editFeaturedFile) editFeaturedFile.addEventListener("change", function(){
+    var f = editFeaturedFile.files && editFeaturedFile.files[0];
+    if (f && editFeaturedPreview) {
+      try { editFeaturedPreview.src = URL.createObjectURL(f); } catch(e){}
     }
   });
   function maybeLoadEdit() {
