@@ -711,10 +711,15 @@
     body.appendChild(appElement("p", "app-desc", app.description || ""));
 
     var actions = appElement("div", "card-actions");
-    var downloadLink = appElement("a", "btn btn-small btn-download", t("action.downloadApk", "تحميل APK"));
-    downloadLink.href = app.download || ("apps/" + app.id + ".apk");
-    downloadLink.setAttribute("data-i18n", "action.downloadApk");
+    var downloadLink = appElement("a", "btn btn-small btn-download", t("action.downloadPage", "صفحة التحميل"));
+    downloadLink.href = "download.html?app=" + encodeURIComponent(app.id || app.package || app.name);
+    downloadLink.setAttribute("data-i18n", "action.downloadPage");
     actions.appendChild(downloadLink);
+    if (Array.isArray(app.releases) && app.releases.length > 1) {
+      var olderLink = appElement("a", "mini-link", "النسخ الأقدم");
+      olderLink.href = "download.html?app=" + encodeURIComponent(app.id || app.package || app.name) + "&older=1";
+      actions.appendChild(olderLink);
+    }
     body.appendChild(actions);
 
     card.appendChild(icon);
