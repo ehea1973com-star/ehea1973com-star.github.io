@@ -31,7 +31,7 @@
     .release-actions { display:flex; flex-wrap:wrap; gap:8px; }
   </style>
 </head>
-<body>
+<body data-content-page="app">
   <header class="top-navbar">
     <button class="menu-btn" type="button" onclick="toggleMenu('right-menu')" aria-label="القائمة">☰</button>
     <div class="site-brand">يحيى لتصميم تطبيقات أندرويد</div>
@@ -41,9 +41,15 @@
   <nav id="right-menu" class="floating-vertical-menu right-pos">
     <a href="index.html" onclick="closeMenus()">🏠 الرئيسية</a>
     <a href="apps.html" onclick="closeMenus()">📱 التطبيقات</a>
+    <a href="go/mt-manager-competitor/" onclick="closeMenus()">🧰 منافس MT Manager</a>
     <a href="explanation.html" onclick="closeMenus()">🎬 الشروحات</a>
     <a href="reverse-engineering.html" onclick="closeMenus()">💻 الهندسة العكسية</a>
     <a href="gallery.html" onclick="closeMenus()">🖼️ المعرض</a>
+    <a href="search.html" onclick="closeMenus()">🔎 البحث</a>
+    <a href="clock.html" onclick="closeMenus()">🕐 الساعة</a>
+    <a href="live.html" onclick="closeMenus()">📡 البث</a>
+    <a href="services.html" onclick="closeMenus()">🛠️ الخدمات</a>
+    <a href="about.html" onclick="closeMenus()">ℹ️ عنّي</a>
     <a href="contact.html" onclick="closeMenus()">💬 تواصل معي</a>
     <a href="privacy-policy.html" onclick="closeMenus()">🔒 سياسة الخصوصية</a>
   </nav>
@@ -134,7 +140,7 @@
       <img id="shotLightboxImage" alt="">
     </div>
   </div>
-  <script src="assets/catalog.js?v=20261211-featured"></script>
+  <script src="assets/catalog.js?v=20261212-content"></script>
   <script>
   (function () {
     var loading = document.getElementById("appDetailLoading");
@@ -546,9 +552,10 @@
     load();
   })();
   </script>
-<script src="assets/site-header-shell.js?v=20261130-allpages" defer></script>
+<script src="assets/site-header-shell.js?v=20261212-content" defer></script>
 <script src="assets/firebase-config.js?v=20261118-47" defer></script>
 <script src="assets/auth.js?v=20261118-47" defer></script>
 <script src="assets/pwa.js?v=20261118-47" defer></script>
+  <script src="assets/site-content.js?v=20261212-content" defer></script>
 </body>
 </html>
