@@ -382,7 +382,7 @@
   var UPLOAD_TOKEN_KEY = "yahya_site_upload_token";
   var GITHUB_API = "https://api.github.com/repos/ehea1973com-star/ehea1973com-star.github.io/contents/";
   var GITHUB_BRANCH = "main";
-  var MAX_SCREENSHOTS = 3;
+  var MAX_SCREENSHOTS = 5;
   var MAX_SCREENSHOT_BYTES = 1024 * 1024;
 
   var STATIC_META = {
@@ -972,7 +972,7 @@
       screenshotInput.value = "";
     }
     if (!canAdd) {
-      setScreenshotStatus(data && remaining <= 0 ? "الحد الأقصى 3 لقطات لهذا التطبيق." : "");
+      setScreenshotStatus(data && remaining <= 0 ? "الحد الأقصى 5 لقطات لهذا التطبيق." : "");
       return;
     }
     var hasToken = !!getUploadToken();
@@ -1017,7 +1017,7 @@
     var existing = data.screenshots.slice();
     var remaining = MAX_SCREENSHOTS - existing.length;
     if (remaining <= 0) {
-      showToast("وصل هذا التطبيق إلى الحد الأقصى: 3 لقطات.");
+      showToast("وصل هذا التطبيق إلى الحد الأقصى: 5 لقطات.");
       updateScreenshotManager(card);
       return;
     }
