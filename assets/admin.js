@@ -83,6 +83,157 @@
   var adminLogin = document.getElementById("adminLogin");
   var adminLogout = document.getElementById("adminLogout");
   var adminGateMessage = document.getElementById("adminGateMessage");
+  var contentForm = document.getElementById("contentForm");
+  var contentPageSelect = document.getElementById("contentPage");
+  var contentBrandInput = document.getElementById("contentBrand");
+  var contentTitleInput = document.getElementById("contentTitle");
+  var contentLeadInput = document.getElementById("contentLead");
+  var colorTextInput = document.getElementById("colorText");
+  var colorHeadingInput = document.getElementById("colorHeading");
+  var colorMutedInput = document.getElementById("colorMuted");
+  var colorAccentInput = document.getElementById("colorAccent");
+  var colorBackgroundInput = document.getElementById("colorBackground");
+  var contentSaveBtn = document.getElementById("contentSaveBtn");
+  var contentReloadBtn = document.getElementById("contentReloadBtn");
+  var contentStatus = document.getElementById("contentStatus");
+  var profilePhotoInput = document.getElementById("profilePhoto");
+  var profilePlacementSelect = document.getElementById("profilePlacement");
+  var profileSizeInput = document.getElementById("profileSize");
+  var profileShapeSelect = document.getElementById("profileShape");
+  var profileLinkInput = document.getElementById("profileLink");
+  var profileRemoveInput = document.getElementById("profileRemove");
+  var profilePreview = document.getElementById("profilePreview");
+  var contentData = null;
+
+  function setContentStatus(message, type) {
+    if (!contentStatus) return;
+    contentStatus.textContent = message || "";
+    contentStatus.className = "admin-status" + (type ? " " + type : "");
+    contentStatus.hidden = !message;
+  }
+
+  function normalizeContent(data) {
+    var normalized = data && typeof data === "object" ? data : {};
+    if (!normalized.global || typeof normalized.global !== "object") normalized.global = {};
+    if (!normalized.global.colors || typeof normalized.global.colors !== "object") normalized.global.colors = {};
+    if (!normalized.pages || typeof normalized.pages !== "object") normalized.pages = {};
+    return normalized;
+  }
+
+  function fillContentForm() {
+    if (!contentData) return;
+    var global = contentData.global || {};
+    var colors = global.colors || {};
+    if (contentBrandInput) contentBrandInput.value = global.brand || "";
+    if (colorTextInput) colorTextInput.value = colors.text || "#eef4ff";
+    if (colorHeadingInput) colorHeadingInput.value = colors.heading || "#eef4ff";
+    if (colorMutedInput) colorMutedInput.value = colors.muted || "#9aa9c2";
+    if (colorAccentInput) colorAccentInput.value = colors.accent || "#22d3ee";
+    if (colorBackgroundInput) colorBackgroundInput.value = colors.background || "#050914";
+
+    var profile = global.profile || {};
+    if (profilePlacementSelect) profilePlacementSelect.value = profile.placement || "hero";
+    if (profileSizeInput) profileSizeInput.value = profile.size || 120;
+    if (profileShapeSelect) profileShapeSelect.value = profile.shape || "circle";
+    if (profileLinkInput) profileLinkInput.value = profile.link || "";
+    if (profileRemoveInput) profileRemoveInput.checked = false;
+    if (profilePhotoInput) profilePhotoInput.value = "";
+    if (profilePreview) profilePreview.src = profile.image || "assets/logo.svg";
+
+    fillContentPageFields();
+  }
+
+  function fillContentPageFields() {
+    if (!contentData || !contentPageSelect) return;
+    var key = contentPageSelect.value || "index";
+    var page = (contentData.pages && contentData.pages[key]) || {};
+    if (contentTitleInput) contentTitleInput.value = page.title || "";
+    if (contentLeadInput) contentLeadInput.value = page.lead || "";
+  }
+
+  function loadContentData() {
+    if (!contentForm) return;
+    fetch("data/site-content.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (response) { return response.ok ? response.json() : null; })
+      .then(function (data) {
+        contentData = normalizeContent(data);
+        fillContentForm();
+        setContentStatus("تم تحميل النصوص الحالية. عدّلها ثم اضغط حفظ.", "ok");
+      })
+      .catch(function (err) {
+        contentData = normalizeContent(null);
+        fillContentForm();
+        setContentStatus("تعذر تحميل ملف النصوص: " + (err && err.message ? err.message : String(err)), "error");
+      });
+  }
+
+  async function saveContentData() {
+    if (!contentData) contentData = normalizeContent(null);
+    var token = persistToken(tokenInput ? tokenInput.value : "");
+    if (!token) return setContentStatus("أدخل GitHub Token أولًا (في حقل التوكن بالأعلى) بصلاحية Contents: Read and write.", "error");
+
+    var key = contentPageSelect ? (contentPageSelect.value || "index") : "index";
+    contentData.global = contentData.global || {};
+    contentData.global.brand = contentBrandInput ? String(contentBrandInput.value || "").trim() : "";
+    contentData.global.colors = {
+      text: colorTextInput ? colorTextInput.value : "#eef4ff",
+      heading: colorHeadingInput ? colorHeadingInput.value : "#eef4ff",
+      muted: colorMutedInput ? colorMutedInput.value : "#9aa9c2",
+      accent: colorAccentInput ? colorAccentInput.value : "#22d3ee",
+      background: colorBackgroundInput ? colorBackgroundInput.value : ""
+    };
+    contentData.pages = contentData.pages || {};
+    contentData.pages[key] = {
+      title: contentTitleInput ? String(contentTitleInput.value || "") : "",
+      lead: contentLeadInput ? String(contentLeadInput.value || "") : ""
+    };
+
+    if (contentSaveBtn) { contentSaveBtn.disabled = true; contentSaveBtn.textContent = "جارٍ الحفظ..."; }
+    try {
+      var currentProfile = (contentData.global && contentData.global.profile) ? contentData.global.profile : {};
+      var profileImage = profileRemoveInput && profileRemoveInput.checked ? "" : (currentProfile.image || "");
+      var profileFile = profilePhotoInput && profilePhotoInput.files ? profilePhotoInput.files[0] : null;
+      if (profileFile) {
+        var profileExt = fileExtension(profileFile, "");
+        if (!/^(png|jpe?g|webp|svg)$/.test(profileExt)) throw new Error("الصورة الشخصية يجب أن تكون PNG أو JPG أو WEBP أو SVG.");
+        setContentStatus("جارٍ تجهيز الصورة الشخصية (512×512)...", "");
+        var preparedProfile = await prepareIcon(profileFile);
+        profileImage = "assets/uploads/profile-" + Date.now() + "." + (preparedProfile.ext || "png");
+        setContentStatus("جارٍ رفع الصورة الشخصية...", "");
+        await putFile(profileImage, preparedProfile.base64, "Update owner profile photo", null, token);
+      }
+      contentData.global.profile = {
+        image: profileImage,
+        placement: profilePlacementSelect ? profilePlacementSelect.value : "hero",
+        size: profileSizeInput ? Number(profileSizeInput.value) || 120 : 120,
+        shape: profileShapeSelect ? profileShapeSelect.value : "circle",
+        link: profileLinkInput ? String(profileLinkInput.value || "").trim() : ""
+      };
+
+      setContentStatus("جارٍ قراءة الملف من GitHub...", "");
+      var file = await getFile("data/site-content.json", token);
+      var sha = file ? file.sha : null;
+      var text = JSON.stringify(contentData, null, 2) + "\n";
+      setContentStatus("جارٍ حفظ النصوص والألوان...", "");
+      await putFile("data/site-content.json", encodeText(text), "Update site content and font colors", sha, token);
+      setContentStatus("تم حفظ التعديلات ونشرها. قد تحتاج دقيقة أو دقيقتين لظهورها بعد تحديث GitHub Pages.", "ok");
+    } catch (err) {
+      setContentStatus("فشل الحفظ: " + (err && err.message ? err.message : String(err)), "error");
+    } finally {
+      if (contentSaveBtn) { contentSaveBtn.disabled = false; contentSaveBtn.textContent = "حفظ ونشر التعديلات"; }
+    }
+  }
+
+  if (contentPageSelect) contentPageSelect.addEventListener("change", fillContentPageFields);
+  if (contentSaveBtn) contentSaveBtn.addEventListener("click", function () { saveContentData(); });
+  if (contentReloadBtn) contentReloadBtn.addEventListener("click", loadContentData);
+  if (profilePhotoInput) profilePhotoInput.addEventListener("change", function () {
+    var file = profilePhotoInput.files && profilePhotoInput.files[0];
+    if (file && profilePreview) {
+      try { profilePreview.src = URL.createObjectURL(file); } catch (e) {}
+    }
+  });
+  loadContentData();
 
   function showAdminGate(message, showLogout) {
     if (adminGate) adminGate.hidden = false;
