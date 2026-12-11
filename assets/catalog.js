@@ -690,4 +690,20 @@ window.YAHYA_APP_CATALOG = [
       "assets/uploads/screens/com.yahya.cloningapps-1796914834130-3.jpg"
     ]
   }
+,
+  {
+    id: "com.yahya.app324196",
+    name: "vip n ehya",
+    version: "1.0",
+    size: "15.5 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-app324196-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.app324196-v1.0.apk",
+    sha256: "74db48b6d011123d5745fb29d7a35fa54fdcf515be162dddd9d108ece48910d1",
+    type: "APK"
+  }
 ];

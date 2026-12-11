@@ -1361,7 +1361,23 @@ function renderExtras() {
 function openAppDetails(id) {
   var app = null;
   for (var i = 0; i < appsData.length; i += 1) {
-    if (appsData[i].id === id) { app = appsData[i]; break; }
+    if (appsData[i].id === id) { app = appsData[i,
+  {
+    id: "com.yahya.app324196",
+    name: "vip n ehya",
+    version: "1.0",
+    size: "15.5 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-app324196-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.app324196-v1.0.apk",
+    sha256: "74db48b6d011123d5745fb29d7a35fa54fdcf515be162dddd9d108ece48910d1",
+    type: "APK"
+  }
+]; break; }
   }
   if (!app) return;
   var modal = document.getElementById("appDetailsModal");
