@@ -1090,109 +1090,6 @@ const explanationsData = [
   }
 ];
 window.explanationsData = explanationsData;
-const galleryData = [
-  { src: "https://picsum.photos/seed/yahya-gallery-1/640/480", title: "معرض الصور 1" },
-  { src: "https://picsum.photos/seed/yahya-gallery-2/640/480", title: "معرض الصور 2" },
-  { src: "https://picsum.photos/seed/yahya-gallery-3/640/480", title: "معرض الصور 3" },
-  { src: "https://picsum.photos/seed/yahya-gallery-4/640/480", title: "معرض الصور 4" },
-  { src: "https://picsum.photos/seed/yahya-gallery-5/640/480", title: "معرض الصور 5" },
-  { src: "https://picsum.photos/seed/yahya-gallery-6/640/480", title: "معرض الصور 6" },
-  { src: "https://picsum.photos/seed/yahya-gallery-7/640/480", title: "معرض الصور 7" },
-  { src: "https://picsum.photos/seed/yahya-gallery-8/640/480", title: "معرض الصور 8" },
-  { src: "https://picsum.photos/seed/yahya-gallery-9/640/480", title: "معرض الصور 9" },
-  { src: "https://picsum.photos/seed/yahya-gallery-10/640/480", title: "معرض الصور 10" },
-  { src: "https://picsum.photos/seed/yahya-gallery-11/640/480", title: "معرض الصور 11" },
-  { src: "https://picsum.photos/seed/yahya-gallery-12/640/480", title: "معرض الصور 12" },
-  { src: "https://picsum.photos/seed/yahya-gallery-13/640/480", title: "معرض الصور 13" },
-  { src: "https://picsum.photos/seed/yahya-gallery-14/640/480", title: "معرض الصور 14" },
-  { src: "https://picsum.photos/seed/yahya-gallery-15/640/480", title: "معرض الصور 15" },
-  { src: "https://picsum.photos/seed/yahya-gallery-16/640/480", title: "معرض الصور 16" },
-  { src: "https://picsum.photos/seed/yahya-gallery-17/640/480", title: "معرض الصور 17" },
-  { src: "https://picsum.photos/seed/yahya-gallery-18/640/480", title: "معرض الصور 18" },
-  { src: "https://picsum.photos/seed/yahya-gallery-19/640/480", title: "معرض الصور 19" },
-  { src: "https://picsum.photos/seed/yahya-gallery-20/640/480", title: "معرض الصور 20" },
-  { src: "https://picsum.photos/seed/yahya-gallery-21/640/480", title: "معرض الصور 21" },
-  { src: "https://picsum.photos/seed/yahya-gallery-22/640/480", title: "معرض الصور 22" },
-  { src: "https://picsum.photos/seed/yahya-gallery-23/640/480", title: "معرض الصور 23" },
-  { src: "https://picsum.photos/seed/yahya-gallery-24/640/480", title: "معرض الصور 24" },
-  { src: "https://picsum.photos/seed/yahya-gallery-25/640/480", title: "معرض الصور 25" },
-  { src: "https://picsum.photos/seed/yahya-gallery-26/640/480", title: "معرض الصور 26" },
-  { src: "https://picsum.photos/seed/yahya-gallery-27/640/480", title: "معرض الصور 27" },
-  { src: "https://picsum.photos/seed/yahya-gallery-28/640/480", title: "معرض الصور 28" },
-  { src: "https://picsum.photos/seed/yahya-gallery-29/640/480", title: "معرض الصور 29" },
-  { src: "https://picsum.photos/seed/yahya-gallery-30/640/480", title: "معرض الصور 30" },
-  { src: "https://picsum.photos/seed/yahya-gallery-31/640/480", title: "معرض الصور 31" },
-  { src: "https://picsum.photos/seed/yahya-gallery-32/640/480", title: "معرض الصور 32" },
-  { src: "https://picsum.photos/seed/yahya-gallery-33/640/480", title: "معرض الصور 33" },
-  { src: "https://picsum.photos/seed/yahya-gallery-34/640/480", title: "معرض الصور 34" },
-  { src: "https://picsum.photos/seed/yahya-gallery-35/640/480", title: "معرض الصور 35" },
-  { src: "https://picsum.photos/seed/yahya-gallery-36/640/480", title: "معرض الصور 36" },
-  { src: "https://picsum.photos/seed/yahya-gallery-37/640/480", title: "معرض الصور 37" },
-  { src: "https://picsum.photos/seed/yahya-gallery-38/640/480", title: "معرض الصور 38" },
-  { src: "https://picsum.photos/seed/yahya-gallery-39/640/480", title: "معرض الصور 39" },
-  { src: "https://picsum.photos/seed/yahya-gallery-40/640/480", title: "معرض الصور 40" },
-  { src: "https://picsum.photos/seed/yahya-gallery-41/640/480", title: "معرض الصور 41" },
-  { src: "https://picsum.photos/seed/yahya-gallery-42/640/480", title: "معرض الصور 42" },
-  { src: "https://picsum.photos/seed/yahya-gallery-43/640/480", title: "معرض الصور 43" },
-  { src: "https://picsum.photos/seed/yahya-gallery-44/640/480", title: "معرض الصور 44" },
-  { src: "https://picsum.photos/seed/yahya-gallery-45/640/480", title: "معرض الصور 45" },
-  { src: "https://picsum.photos/seed/yahya-gallery-46/640/480", title: "معرض الصور 46" },
-  { src: "https://picsum.photos/seed/yahya-gallery-47/640/480", title: "معرض الصور 47" },
-  { src: "https://picsum.photos/seed/yahya-gallery-48/640/480", title: "معرض الصور 48" },
-  { src: "https://picsum.photos/seed/yahya-gallery-49/640/480", title: "معرض الصور 49" },
-  { src: "https://picsum.photos/seed/yahya-gallery-50/640/480", title: "معرض الصور 50" },
-  { src: "https://picsum.photos/seed/yahya-gallery-51/640/480", title: "معرض الصور 51" },
-  { src: "https://picsum.photos/seed/yahya-gallery-52/640/480", title: "معرض الصور 52" },
-  { src: "https://picsum.photos/seed/yahya-gallery-53/640/480", title: "معرض الصور 53" },
-  { src: "https://picsum.photos/seed/yahya-gallery-54/640/480", title: "معرض الصور 54" },
-  { src: "https://picsum.photos/seed/yahya-gallery-55/640/480", title: "معرض الصور 55" },
-  { src: "https://picsum.photos/seed/yahya-gallery-56/640/480", title: "معرض الصور 56" },
-  { src: "https://picsum.photos/seed/yahya-gallery-57/640/480", title: "معرض الصور 57" },
-  { src: "https://picsum.photos/seed/yahya-gallery-58/640/480", title: "معرض الصور 58" },
-  { src: "https://picsum.photos/seed/yahya-gallery-59/640/480", title: "معرض الصور 59" },
-  { src: "https://picsum.photos/seed/yahya-gallery-60/640/480", title: "معرض الصور 60" },
-  { src: "https://picsum.photos/seed/yahya-gallery-61/640/480", title: "معرض الصور 61" },
-  { src: "https://picsum.photos/seed/yahya-gallery-62/640/480", title: "معرض الصور 62" },
-  { src: "https://picsum.photos/seed/yahya-gallery-63/640/480", title: "معرض الصور 63" },
-  { src: "https://picsum.photos/seed/yahya-gallery-64/640/480", title: "معرض الصور 64" },
-  { src: "https://picsum.photos/seed/yahya-gallery-65/640/480", title: "معرض الصور 65" },
-  { src: "https://picsum.photos/seed/yahya-gallery-66/640/480", title: "معرض الصور 66" },
-  { src: "https://picsum.photos/seed/yahya-gallery-67/640/480", title: "معرض الصور 67" },
-  { src: "https://picsum.photos/seed/yahya-gallery-68/640/480", title: "معرض الصور 68" },
-  { src: "https://picsum.photos/seed/yahya-gallery-69/640/480", title: "معرض الصور 69" },
-  { src: "https://picsum.photos/seed/yahya-gallery-70/640/480", title: "معرض الصور 70" },
-  { src: "https://picsum.photos/seed/yahya-gallery-71/640/480", title: "معرض الصور 71" },
-  { src: "https://picsum.photos/seed/yahya-gallery-72/640/480", title: "معرض الصور 72" },
-  { src: "https://picsum.photos/seed/yahya-gallery-73/640/480", title: "معرض الصور 73" },
-  { src: "https://picsum.photos/seed/yahya-gallery-74/640/480", title: "معرض الصور 74" },
-  { src: "https://picsum.photos/seed/yahya-gallery-75/640/480", title: "معرض الصور 75" },
-  { src: "https://picsum.photos/seed/yahya-gallery-76/640/480", title: "معرض الصور 76" },
-  { src: "https://picsum.photos/seed/yahya-gallery-77/640/480", title: "معرض الصور 77" },
-  { src: "https://picsum.photos/seed/yahya-gallery-78/640/480", title: "معرض الصور 78" },
-  { src: "https://picsum.photos/seed/yahya-gallery-79/640/480", title: "معرض الصور 79" },
-  { src: "https://picsum.photos/seed/yahya-gallery-80/640/480", title: "معرض الصور 80" },
-  { src: "https://picsum.photos/seed/yahya-gallery-81/640/480", title: "معرض الصور 81" },
-  { src: "https://picsum.photos/seed/yahya-gallery-82/640/480", title: "معرض الصور 82" },
-  { src: "https://picsum.photos/seed/yahya-gallery-83/640/480", title: "معرض الصور 83" },
-  { src: "https://picsum.photos/seed/yahya-gallery-84/640/480", title: "معرض الصور 84" },
-  { src: "https://picsum.photos/seed/yahya-gallery-85/640/480", title: "معرض الصور 85" },
-  { src: "https://picsum.photos/seed/yahya-gallery-86/640/480", title: "معرض الصور 86" },
-  { src: "https://picsum.photos/seed/yahya-gallery-87/640/480", title: "معرض الصور 87" },
-  { src: "https://picsum.photos/seed/yahya-gallery-88/640/480", title: "معرض الصور 88" },
-  { src: "https://picsum.photos/seed/yahya-gallery-89/640/480", title: "معرض الصور 89" },
-  { src: "https://picsum.photos/seed/yahya-gallery-90/640/480", title: "معرض الصور 90" },
-  { src: "https://picsum.photos/seed/yahya-gallery-91/640/480", title: "معرض الصور 91" },
-  { src: "https://picsum.photos/seed/yahya-gallery-92/640/480", title: "معرض الصور 92" },
-  { src: "https://picsum.photos/seed/yahya-gallery-93/640/480", title: "معرض الصور 93" },
-  { src: "https://picsum.photos/seed/yahya-gallery-94/640/480", title: "معرض الصور 94" },
-  { src: "https://picsum.photos/seed/yahya-gallery-95/640/480", title: "معرض الصور 95" },
-  { src: "https://picsum.photos/seed/yahya-gallery-96/640/480", title: "معرض الصور 96" },
-  { src: "https://picsum.photos/seed/yahya-gallery-97/640/480", title: "معرض الصور 97" },
-  { src: "https://picsum.photos/seed/yahya-gallery-98/640/480", title: "معرض الصور 98" },
-  { src: "https://picsum.photos/seed/yahya-gallery-99/640/480", title: "معرض الصور 99" },
-  { src: "https://picsum.photos/seed/yahya-gallery-100/640/480", title: "معرض الصور 100" }
-];
-window.galleryData = galleryData;
 function htmlEscape(value) {
   return String(value == null ? "" : value)
     .replace(/&/g, "&amp;")
@@ -1310,13 +1207,6 @@ function renderExtras() {
         '<span>' + htmlEscape(item.summary) + '</span>' +
         '<small>شرح عملي</small></a>';
     }).join("");
-  }
-  var gallery = document.getElementById("gallery-grid");
-  if (gallery && typeof galleryData !== "undefined") {
-    var preview = galleryData.slice(0, 12);
-    gallery.innerHTML = preview.map(function (image) {
-      return '<figure class="gallery-data-item"><img src="' + htmlEscape(image.src) + '" alt="' + htmlEscape(image.title) + '" loading="lazy" decoding="async" referrerpolicy="no-referrer"><figcaption>' + htmlEscape(image.title) + '</figcaption></figure>';
-    }).join("") + '<p class="gallery-more"><a class="text-link" href="gallery.html">عرض كل الصور في المعرض</a></p>';
   }
 }
 
