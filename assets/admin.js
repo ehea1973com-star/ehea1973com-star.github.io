@@ -76,6 +76,7 @@
   var statusBox = document.getElementById("status");
   var categoryInput = document.getElementById("category");
   var screenshotInput = document.getElementById("screenshotFiles");
+  var replacePackageInput = document.getElementById("replacePackage");
   var adminGate = document.getElementById("adminGate");
   var adminContent = document.getElementById("adminContent");
   var adminLogin = document.getElementById("adminLogin");
@@ -163,6 +164,26 @@
 
   // reflect saved state on load
   persistToken(tokenInput.value || "");
+
+  function loadReplaceOptions() {
+    if (!replacePackageInput) return;
+    fetch("data/apps.json?t=" + Date.now(), { cache: "no-store" })
+      .then(function (response) { return response.ok ? response.json() : null; })
+      .then(function (data) {
+        var apps = data && Array.isArray(data.apps) ? data.apps.slice() : [];
+        apps = apps.filter(function (app) { return app && (app.package || app.id); });
+        apps.sort(function (a, b) {
+          return String(a.name || "").localeCompare(String(b.name || ""), "ar");
+        });
+        replacePackageInput.innerHTML = '<option value="">تطبيق جديد / بدون استبدال</option>' + apps.map(function (app) {
+          var pkg = app.package || app.id || "";
+          var label = (app.name || pkg) + " — " + pkg;
+          return '<option value="' + escapeHtml(pkg) + '">' + escapeHtml(label) + '</option>';
+        }).join("");
+      })
+      .catch(function () {});
+  }
+  loadReplaceOptions();
 
   if (toggleToken) {
     toggleToken.addEventListener("click", function () {
@@ -511,154 +532,240 @@
     );
   }
 
-  function mergeIntoArray(arr, app, kind) {
-    if (!Array.isArray(arr)) return arr;
-    var idx = -1;
-    for (var i = 0; i < arr.length; i += 1) {
-      var item = arr[i];
-      if (!item) continue;
-      if ((item.package && item.package === app.package) || (item.id && item.id === app.id) || (item.name && item.name === app.name)) { idx = i; break; }
-    }
-    var base = idx >= 0 ? arr[idx] : {};
-    var next = Object.assign({}, base);
-    if (kind === "catalog") {
-      next.id = next.id || app.id || app.package;
-      next.name = app.name;
-      next.version = app.version;
-      next.size = app.size;
-      next.platform = next.platform || "Android 5.0+";
-      next.languages = next.languages || "عربي / English";
-      next.category = app.category || next.category || "tools";
-      next.icon = app.icon || next.icon || "assets/icons/system.svg";
-      next.iconClass = next.iconClass || "icon-cyan";
-      next.description = app.description || next.description || "";
-      next.download = app.download || app.downloadUrl || next.download || "";
-      next.sha256 = app.sha256 || next.sha256 || "";
-      next.type = next.type || "APK";
-    } else {
-      next.id = next.id || app.id || app.package;
-      next.name = app.name;
-      next.version = app.version;
-      next.size = app.size;
-      next.icon = app.icon || next.icon || "assets/icons/system.svg";
-      next.shortDesc = next.shortDesc || (app.description || "").slice(0, 120);
-      next.fullDesc = app.description || next.fullDesc || "";
-      next.downloadUrl = app.download || app.downloadUrl || next.downloadUrl || "";
-      next.category = app.category || next.category || "tools";
-      next.package = app.package || next.package || "";
-      next.sha256 = app.sha256 || next.sha256 || "";
-      next.oldVersions = next.oldVersions || [];
-    }
-    if (idx >= 0) arr[idx] = next;
-    else arr.unshift(next);
-    return arr;
+  function escapeHtml(value) {
+    return String(value == null ? "" : value).replace(/[&<>"']/g, function (ch) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[ch];
+    });
   }
 
-  async function syncSiteData(app, token) {
+  function findArrayAssignment(text, name) {
+    var re = new RegExp("(?:const|var|let)\\s+" + name + "\\s*=\\s*", "m");
+    var match = re.exec(text);
+    if (!match) return null;
+    var start = match.index + match[0].length;
+    if (text.charAt(start) !== "[") return null;
+    var depth = 0;
+    var quote = "";
+    var escaped = false;
+    for (var index = start; index < text.length; index += 1) {
+      var ch = text.charAt(index);
+      if (quote) {
+        if (escaped) escaped = false;
+        else if (ch === "\\") escaped = true;
+        else if (ch === quote) quote = "";
+        continue;
+      }
+      if (ch === '"' || ch === "'" || ch === "`") {
+        quote = ch;
+        continue;
+      }
+      if (ch === "[") depth += 1;
+      else if (ch === "]") {
+        depth -= 1;
+        if (depth === 0) return { start: start, end: index + 1, text: text.slice(start, index + 1) };
+      }
+    }
+    return null;
+  }
+
+  function buildCatalogFromData(apps) {
+    return (Array.isArray(apps) ? apps : []).filter(function (app) {
+      return app && app.name && (app.download || app.external);
+    }).map(function (app) {
+      var entry = {
+        id: app.id || app.package || slug(app.name),
+        name: app.name,
+        version: app.version || "",
+        size: app.size || "",
+        platform: app.platform || "Android 5.0+",
+        languages: app.languages || "عربي / English",
+        category: app.category || "tools",
+        icon: app.icon || "assets/icons/system.svg",
+        iconClass: app.iconClass || "icon-cyan",
+        description: app.description || "",
+        download: app.download || "",
+        sha256: app.sha256 || "",
+        type: app.type || "APK"
+      };
+      if (app.package) entry.package = app.package;
+      if (app.external) entry.external = app.external;
+      if (app.activation) entry.activation = app.activation;
+      return entry;
+    });
+  }
+
+  function buildInlineFromData(apps) {
+    return (Array.isArray(apps) ? apps : []).filter(function (app) {
+      return app && app.name && (app.download || app.external);
+    }).map(function (app) {
+      var description = app.description || "";
+      var features = Array.isArray(app.features) ? app.features.filter(Boolean) : [];
+      var fullDesc = description;
+      if (features.length) {
+        fullDesc += (fullDesc ? "\n\n" : "") + "المميزات:\n" + features.map(function (feature) {
+          return "- " + feature;
+        }).join("\n");
+      }
+      if (app.platform) fullDesc += "\n\nالمنصة: " + app.platform;
+      if (app.languages) fullDesc += "\n\nاللغات: " + app.languages;
+      if (app.price) fullDesc += "\n\nالسعر: " + app.price;
+      if (app.sha256) fullDesc += "\n\nSHA-256: " + app.sha256;
+
+      var oldVersions = [];
+      if (Array.isArray(app.releases)) {
+        app.releases.forEach(function (release) {
+          if (!release || String(release.version || "") === String(app.version || "")) return;
+          oldVersions.push({
+            ver: release.version || "",
+            date: release.date || "",
+            size: release.size || "",
+            url: release.url || "",
+            sha256: release.sha256 || ""
+          });
+        });
+      }
+
+      return {
+        id: app.id || app.package || slug(app.name),
+        name: app.name,
+        version: app.version || "",
+        size: app.size || "",
+        icon: app.icon || "assets/icons/system.svg",
+        shortDesc: description.slice(0, 120),
+        fullDesc: fullDesc,
+        downloadUrl: app.download || app.external || "",
+        category: app.category || "tools",
+        package: app.package || "",
+        sha256: app.sha256 || "",
+        oldVersions: oldVersions
+      };
+    });
+  }
+
+  async function syncSiteData(app, token, replacePackage) {
     var results = [];
+    var dataObj = null;
+    var oldPackage = String(replacePackage || "").trim();
+
     try {
       var dataFile = await getFile("data/apps.json", token);
-      if (dataFile) {
-        var dataObj = JSON.parse(decodeContent(dataFile));
-        if (dataObj && Array.isArray(dataObj.apps)) {
-          var cat = dataObj.categories || null;
-          var dataEntry = {
-            id: app.id || app.package,
-            name: app.name,
-            package: app.package,
-            developer: app.developer || "يحيى الحمزة",
-            category: app.category || "tools",
-            categoryLabel: (CATEGORY_NAMES[app.category] || app.category || "أدوات"),
-            version: app.version,
-            size: app.size,
-            sizeBytes: app.sizeBytes || 0,
-            platform: "Android 5.0+",
-            languages: "عربي/English",
-            price: "مجاني",
-            icon: app.icon,
-            iconClass: "icon-cyan",
-            description: app.description || "",
-            features: app.features || [],
-            download: app.download,
-            sha256: app.sha256,
-            screenshots: Array.isArray(app.screenshots) ? app.screenshots : [],
-            updatedAt: (app.updatedAt || new Date().toISOString()).slice(0, 10),
-            external: "",
-            type: "APK",
-            activation: null,
-            releases: [{ version: app.version, date: (app.updatedAt || new Date().toISOString()).slice(0, 10), size: app.size, file: app.filename || "", url: app.download, sha256: app.sha256 }]
-          };
-          var matched = false;
-          for (var i = 0; i < dataObj.apps.length; i += 1) {
-            var cur = dataObj.apps[i];
-            if (cur && (cur.package === app.package || cur.id === app.id)) {
-              var merged = Object.assign({}, cur, dataEntry);
-              merged.id = cur.id || dataEntry.id;
-              if (!merged.external && cur.external) merged.external = cur.external;
-              if (merged.activation == null && cur.activation != null) merged.activation = cur.activation;
-              if ((!merged.features || !merged.features.length) && cur.features && cur.features.length) merged.features = cur.features;
-              var releases = Array.isArray(cur.releases) ? cur.releases.slice() : [];
-              var hasRel = releases.some(function (r) { return r && String(r.version) === String(app.version); });
-              if (!hasRel && app.version) releases.unshift(dataEntry.releases[0]);
-              merged.releases = releases;
-              dataObj.apps[i] = merged;
-              matched = true;
-              break;
-            }
-          }
-          if (!matched) dataObj.apps.unshift(dataEntry);
-          if (cat) dataObj.categories = cat;
-          var text = JSON.stringify(dataObj, null, 2) + "\n";
-          await putFile("data/apps.json", encodeText(text), "Sync data/apps.json: " + app.name, dataFile.sha, token);
-          results.push("data/apps.json");
+      if (!dataFile) throw new Error("data/apps.json غير موجود");
+      dataObj = JSON.parse(decodeContent(dataFile));
+      if (!dataObj || !Array.isArray(dataObj.apps)) throw new Error("بنية data/apps.json غير صحيحة");
+
+      var cat = dataObj.categories || null;
+      var today = (app.updatedAt || new Date().toISOString()).slice(0, 10);
+      var dataEntry = {
+        id: app.id || app.package,
+        name: app.name,
+        package: app.package,
+        developer: app.developer || "يحيى الحمزة",
+        category: app.category || "tools",
+        categoryLabel: (CATEGORY_NAMES[app.category] || app.category || "أدوات"),
+        version: app.version,
+        size: app.size,
+        sizeBytes: app.sizeBytes || 0,
+        platform: "Android 5.0+",
+        languages: "عربي/English",
+        price: "مجاني",
+        icon: app.icon,
+        iconClass: "icon-cyan",
+        description: app.description || "",
+        features: app.features || [],
+        download: app.download,
+        sha256: app.sha256,
+        screenshots: Array.isArray(app.screenshots) ? app.screenshots : [],
+        updatedAt: today,
+        external: "",
+        type: "APK",
+        activation: null,
+        releases: [{ version: app.version, date: today, size: app.size, file: app.filename || "", url: app.download, sha256: app.sha256 }]
+      };
+
+      if (oldPackage && oldPackage !== app.package) {
+        dataObj.apps = dataObj.apps.filter(function (cur) {
+          return !(cur && (cur.package === oldPackage || cur.id === oldPackage));
+        });
+      }
+
+      var matched = false;
+      for (var i = 0; i < dataObj.apps.length; i += 1) {
+        var cur = dataObj.apps[i];
+        if (cur && (cur.package === app.package || cur.id === app.id)) {
+          var merged = Object.assign({}, cur, dataEntry);
+          merged.id = cur.id || dataEntry.id;
+          if (!merged.external && cur.external) merged.external = cur.external;
+          if (merged.activation == null && cur.activation != null) merged.activation = cur.activation;
+          if ((!merged.features || !merged.features.length) && cur.features && cur.features.length) merged.features = cur.features;
+          var releases = Array.isArray(cur.releases) ? cur.releases.slice() : [];
+          var hasRel = releases.some(function (r) { return r && String(r.version) === String(app.version); });
+          if (!hasRel && app.version) releases.unshift(dataEntry.releases[0]);
+          merged.releases = releases;
+          dataObj.apps[i] = merged;
+          matched = true;
+          break;
         }
       }
-    } catch (e) { results.push("data/apps.json (فشل)"); }
+      if (!matched) dataObj.apps.unshift(dataEntry);
+      if (cat) dataObj.categories = cat;
+
+      var text = JSON.stringify(dataObj, null, 2) + "\n";
+      await putFile("data/apps.json", encodeText(text), "Sync data/apps.json: " + app.name, dataFile.sha, token);
+      results.push("data/apps.json");
+    } catch (e) {
+      results.push("data/apps.json (فشل)");
+      return results;
+    }
 
     try {
       var catFile = await getFile("assets/catalog.js", token);
-      if (catFile) {
-        var catText = decodeContent(catFile);
-        var m = /window\.YAHYA_APP_CATALOG\s*=\s*(\[[\s\S]*?\])\s*;?/.exec(catText);
-        if (m) {
-          var catArr = new Function("return (" + m[1] + ");")();
-          catArr = mergeIntoArray(catArr, app, "catalog");
-          var newCat = catText.replace(m[1], JSON.stringify(catArr, null, 2));
-          await putFile("assets/catalog.js", encodeText(newCat), "Sync catalog.js: " + app.name, catFile.sha, token);
-          results.push("assets/catalog.js");
-        }
-      }
+      var catalog = buildCatalogFromData(dataObj.apps);
+      var catalogText = "window.YAHYA_APP_CATALOG = " + JSON.stringify(catalog, null, 2) + ";\n";
+      await putFile("assets/catalog.js", encodeText(catalogText), "Rebuild catalog.js: " + app.name, catFile ? catFile.sha : null, token);
+      results.push("assets/catalog.js");
     } catch (e) { results.push("assets/catalog.js (فشل)"); }
 
     try {
       var inlineFile = await getFile("assets/apps-inline.js", token);
-      if (inlineFile) {
-        var inlineText = decodeContent(inlineFile);
-        var mi = /(const|var|let)\s+appsData\s*=\s*(\[[\s\S]*?\])\s*;?/.exec(inlineText);
-        if (mi) {
-          var inlineArr = new Function("return (" + mi[2] + ");")();
-          inlineArr = mergeIntoArray(inlineArr, app, "inline");
-          var newInline = inlineText.replace(mi[2], JSON.stringify(inlineArr, null, 2));
-          await putFile("assets/apps-inline.js", encodeText(newInline), "Sync apps-inline.js: " + app.name, inlineFile.sha, token);
-          results.push("assets/apps-inline.js");
-        }
-      }
+      if (!inlineFile) throw new Error("assets/apps-inline.js غير موجود");
+      var inlineText = decodeContent(inlineFile);
+      var range = findArrayAssignment(inlineText, "appsData");
+      if (!range) throw new Error("appsData غير موجود");
+      var inlineArr = buildInlineFromData(dataObj.apps);
+      var newInline = inlineText.slice(0, range.start) + JSON.stringify(inlineArr, null, 2) + inlineText.slice(range.end);
+      await putFile("assets/apps-inline.js", encodeText(newInline), "Rebuild apps-inline.js: " + app.name, inlineFile.sha, token);
+      results.push("assets/apps-inline.js");
     } catch (e) { results.push("assets/apps-inline.js (فشل)"); }
 
     var stamp = "cb" + Date.now();
-    var pages = ["index.html", "sections.html", "apps.html", "app.html"];
+    var pages = ["index.html", "sections.html", "apps.html", "app.html", "admin.html"];
     for (var p = 0; p < pages.length; p += 1) {
       try {
         var pageFile = await getFile(pages[p], token);
         if (!pageFile) continue;
         var pageText = decodeContent(pageFile);
-        var nextText = pageText.replace(/(assets\/(?:catalog|apps-inline)\.js\?v=)[^"']+/g, "$1" + stamp);
+        var nextText = pageText
+          .replace(/(assets\/(?:catalog|apps-inline)\.js\?v=)[^"']+/g, "$1" + stamp)
+          .replace(/(assets\/admin\.js\?v=)[^"']+/g, "$1" + stamp);
         if (nextText !== pageText) {
           await putFile(pages[p], encodeText(nextText), "Bust cache: " + pages[p], pageFile.sha, token);
           results.push(pages[p] + " (cache)");
         }
       } catch (e) { results.push(pages[p] + " (كاش فشل)"); }
     }
+
+    try {
+      var swFile = await getFile("sw.js", token);
+      if (swFile) {
+        var swText = decodeContent(swFile);
+        var swStamp = "uc-" + new Date().toISOString().replace(/[-:TZ.]/g, "").slice(0, 14);
+        var nextSw = swText.replace(/var SW_VERSION = "[^"]*";/, 'var SW_VERSION = "' + swStamp + '";');
+        if (nextSw !== swText) {
+          await putFile("sw.js", encodeText(nextSw), "Bump service worker cache", swFile.sha, token);
+          results.push("sw.js (cache)");
+        }
+      }
+    } catch (e) { results.push("sw.js (كاش فشل)"); }
 
     return results;
   }
@@ -688,6 +795,7 @@
     var screenshotFiles = screenshotInput && screenshotInput.files
       ? Array.prototype.slice.call(screenshotInput.files)
       : [];
+    var replacePackage = replacePackageInput ? replacePackageInput.value : "";
 
     if (!token) return setStatus("أدخل GitHub Token أولًا.", "error");
     if (!file) return setStatus("اختر ملف APK.", "error");
@@ -804,7 +912,8 @@
         screenshots: screenshots
       };
       manifest.apps = manifest.apps.filter(function (app) {
-        return app && app.package !== packageName && app.filename !== filename;
+        return app && app.package !== packageName && app.filename !== filename &&
+          (!replacePackage || app.package !== replacePackage);
       });
       manifest.apps.unshift(entry);
       var manifestText = JSON.stringify({ apps: manifest.apps }, null, 2) + "\n";
@@ -836,7 +945,7 @@
         sha256: hash,
         screenshots: screenshots,
         updatedAt: new Date().toISOString()
-      }, token);
+      }, token, replacePackage);
 
       if (saveToken && saveToken.checked) window.localStorage.setItem(TOKEN_KEY, token);
       else window.localStorage.removeItem(TOKEN_KEY);
