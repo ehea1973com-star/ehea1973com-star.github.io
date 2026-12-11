@@ -14,6 +14,22 @@
   <script src="assets/i18n.js?v=20261130-shell" defer></script>
   <script src="assets/site-time.js?v=20261130-060000" defer></script>
   <script src="assets/site-polish.js?v=20261130-030000" defer></script>
+  <style>
+    .play-featured-section { padding-top: 0; }
+    .play-featured-section img { display:block; width:100%; max-height:440px; object-fit:cover; border-radius:20px; border:1px solid rgba(255,255,255,.12); box-shadow:0 18px 50px rgba(0,0,0,.35); }
+    .play-shot { cursor: zoom-in; }
+    .shot-lightbox { position:fixed; inset:0; z-index:9999; background:rgba(2,6,16,.97); display:flex; flex-direction:column; }
+    .shot-lightbox[hidden] { display:none; }
+    body.shot-lightbox-open { overflow:hidden; }
+    .shot-lightbox-tools { position:sticky; top:0; z-index:3; display:flex; align-items:center; gap:8px; justify-content:center; padding:12px 16px; background:rgba(2,6,16,.86); backdrop-filter:blur(10px); border-bottom:1px solid rgba(255,255,255,.1); }
+    .shot-lightbox-tools button { min-width:44px; height:42px; border-radius:12px; border:1px solid rgba(255,255,255,.18); background:rgba(255,255,255,.08); color:#fff; font-size:20px; cursor:pointer; }
+    .shot-lightbox-tools button:hover { background:rgba(255,255,255,.16); }
+    #shotZoomLabel { min-width:64px; text-align:center; color:#dbe7ff; font-weight:700; }
+    #shotLightboxClose { position:absolute; inset-inline-start:14px; top:10px; font-size:26px; }
+    .shot-lightbox-stage { flex:1; overflow:auto; -webkit-overflow-scrolling:touch; padding:18px; text-align:center; touch-action:pan-x pan-y; }
+    .shot-lightbox-stage img { display:block; margin:0 auto; max-width:none; max-height:none; width:auto; height:auto; user-select:none; -webkit-user-drag:none; }
+    .release-actions { display:flex; flex-wrap:wrap; gap:8px; }
+  </style>
 </head>
 <body>
   <header class="top-navbar">
@@ -68,6 +84,10 @@
 
       <div id="detailInfoBar" class="play-info-bar"></div>
 
+      <section class="play-section play-featured-section" id="featuredSection" hidden>
+        <img id="detailFeatured" alt="">
+      </section>
+
       <section class="play-section" id="shotsSection">
         <div class="play-section-head">
           <h2>لقطات الشاشة</h2>
@@ -88,6 +108,7 @@
       <section class="play-section">
         <div class="play-section-head">
           <h2>الإصدارات السابقة / النسخ الأقدم</h2>
+          <a id="olderPageLink" class="btn btn-ghost btn-small" href="#" hidden>صفحة النسخ القديمة</a>
           <span id="releaseCount" class="play-release-count"></span>
         </div>
         <div id="olderVersions" class="release-list"></div>
@@ -100,7 +121,20 @@
     </article>
     <div id="appDetailError" class="app-detail-state" hidden>التطبيق غير موجود. <a href="apps.html">ارجع إلى التطبيقات</a></div>
   </main>
-  <script src="assets/catalog.js?v=cb20261210publishfix"></script>
+
+  <div id="shotLightbox" class="shot-lightbox" hidden role="dialog" aria-modal="true" aria-label="عارض لقطات الشاشة">
+    <div class="shot-lightbox-tools">
+      <button type="button" id="shotLightboxClose" aria-label="إغلاق">×</button>
+      <button type="button" id="shotZoomOut" aria-label="تصغير">−</button>
+      <span id="shotZoomLabel">100%</span>
+      <button type="button" id="shotZoomIn" aria-label="تكبير">+</button>
+      <button type="button" id="shotZoomReset" aria-label="الحجم الطبيعي">1:1</button>
+    </div>
+    <div class="shot-lightbox-stage" id="shotLightboxStage">
+      <img id="shotLightboxImage" alt="">
+    </div>
+  </div>
+  <script src="assets/catalog.js?v=20261211-featured"></script>
   <script>
   (function () {
     var loading = document.getElementById("appDetailLoading");
@@ -186,6 +220,102 @@
       }
     }
 
+    var shotLightbox = document.getElementById("shotLightbox");
+    var shotStage = document.getElementById("shotLightboxStage");
+    var shotImage = document.getElementById("shotLightboxImage");
+    var shotZoomLabel = document.getElementById("shotZoomLabel");
+    var shotScale = 1;
+    var shotBaseWidth = 0;
+    var pinchStartDistance = 0;
+    var pinchStartScale = 1;
+
+    function applyShotScale(scale) {
+      shotScale = Math.min(5, Math.max(0.5, scale || 1));
+      if (shotBaseWidth) shotImage.style.width = Math.round(shotBaseWidth * shotScale) + "px";
+      shotImage.style.height = "auto";
+      if (shotZoomLabel) shotZoomLabel.textContent = Math.round(shotScale * 100) + "%";
+    }
+
+    function openShotLightbox(src, alt) {
+      if (!shotLightbox || !shotImage) return;
+      shotBaseWidth = 0;
+      shotImage.style.width = "auto";
+      shotImage.src = src;
+      shotImage.alt = alt || "";
+      shotLightbox.hidden = false;
+      document.body.classList.add("shot-lightbox-open");
+      if (shotImage.complete && shotImage.naturalWidth) {
+        shotBaseWidth = shotImage.naturalWidth;
+        applyShotScale(1);
+      }
+    }
+
+    function closeShotLightbox() {
+      if (!shotLightbox) return;
+      shotLightbox.hidden = true;
+      shotImage.removeAttribute("src");
+      document.body.classList.remove("shot-lightbox-open");
+    }
+
+    if (shotImage) {
+      shotImage.addEventListener("load", function () {
+        if (!shotBaseWidth) {
+          shotBaseWidth = shotImage.naturalWidth;
+          applyShotScale(1);
+        }
+      });
+    }
+    if (shotLightbox) {
+      shotLightbox.addEventListener("click", function (event) {
+        if (event.target === shotLightbox || event.target === shotStage) closeShotLightbox();
+      });
+      var closeShotBtn = document.getElementById("shotLightboxClose");
+      var zoomShotIn = document.getElementById("shotZoomIn");
+      var zoomShotOut = document.getElementById("shotZoomOut");
+      var zoomShotReset = document.getElementById("shotZoomReset");
+      if (closeShotBtn) closeShotBtn.addEventListener("click", closeShotLightbox);
+      if (zoomShotIn) zoomShotIn.addEventListener("click", function () { applyShotScale(shotScale + 0.25); });
+      if (zoomShotOut) zoomShotOut.addEventListener("click", function () { applyShotScale(shotScale - 0.25); });
+      if (zoomShotReset) zoomShotReset.addEventListener("click", function () { applyShotScale(1); });
+      document.addEventListener("keydown", function (event) {
+        if (shotLightbox.hidden) return;
+        if (event.key === "Escape") closeShotLightbox();
+        if (event.key === "+" || event.key === "=") applyShotScale(shotScale + 0.25);
+        if (event.key === "-") applyShotScale(shotScale - 0.25);
+        if (event.key === "0") applyShotScale(1);
+      });
+    }
+    if (shotStage) {
+      shotStage.addEventListener("wheel", function (event) {
+        if (!shotLightbox || shotLightbox.hidden) return;
+        event.preventDefault();
+        applyShotScale(shotScale + (event.deltaY < 0 ? 0.25 : -0.25));
+      }, { passive: false });
+      shotStage.addEventListener("dblclick", function () {
+        applyShotScale(shotScale > 1 ? 1 : 2);
+      });
+      shotStage.addEventListener("touchstart", function (event) {
+        if (event.touches.length !== 2) return;
+        pinchStartDistance = Math.hypot(
+          event.touches[0].clientX - event.touches[1].clientX,
+          event.touches[0].clientY - event.touches[1].clientY
+        );
+        pinchStartScale = shotScale;
+      }, { passive: true });
+      shotStage.addEventListener("touchmove", function (event) {
+        if (event.touches.length !== 2 || !pinchStartDistance) return;
+        event.preventDefault();
+        var distance = Math.hypot(
+          event.touches[0].clientX - event.touches[1].clientX,
+          event.touches[0].clientY - event.touches[1].clientY
+        );
+        applyShotScale(pinchStartScale * (distance / pinchStartDistance));
+      }, { passive: false });
+      shotStage.addEventListener("touchend", function (event) {
+        if (event.touches.length < 2) pinchStartDistance = 0;
+      });
+    }
+
     function showError() {
       if (loading) loading.hidden = true;
       if (panel) panel.hidden = true;
@@ -215,8 +345,12 @@
       var iconImg = iconBox ? iconBox.querySelector("img") : null;
       if (iconImg) iconImg.src = app.icon || "assets/icons/system.svg";
 
+      var downloadPageId = app.id || app.package || requestedId;
       var downloadLink = document.getElementById("detailDownload");
-      setDownload(downloadLink, app.download || app.filename);
+      downloadLink.href = "download.html?app=" + encodeURIComponent(downloadPageId);
+      downloadLink.removeAttribute("download");
+      downloadLink.removeAttribute("target");
+      downloadLink.textContent = "صفحة التحميل";
 
       var infoBar = document.getElementById("detailInfoBar");
       infoBar.textContent = "";
@@ -243,6 +377,19 @@
       });
       infoBar.appendChild(shaBox);
 
+      var featuredSection = document.getElementById("featuredSection");
+      var featuredImg = document.getElementById("detailFeatured");
+      if (featuredSection && featuredImg) {
+        if (app.featured) {
+          featuredImg.src = app.featured;
+          featuredImg.alt = name;
+          featuredSection.hidden = false;
+        } else {
+          featuredImg.removeAttribute("src");
+          featuredSection.hidden = true;
+        }
+      }
+
       var shotsTrack = document.getElementById("detailScreenshots");
       var shotsSection = document.getElementById("shotsSection");
       shotsTrack.textContent = "";
@@ -252,12 +399,22 @@
         shotsSection.hidden = false;
         shots.forEach(function (src) {
           var figure = el("figure", "play-shot");
+          figure.tabIndex = 0;
+          figure.setAttribute("role", "button");
+          figure.setAttribute("aria-label", "تكبير لقطة الشاشة");
           var image = document.createElement("img");
           image.src = src;
           image.alt = name;
           image.loading = "lazy";
           image.decoding = "async";
           figure.appendChild(image);
+          figure.addEventListener("click", function () { openShotLightbox(src, name); });
+          figure.addEventListener("keydown", function (event) {
+            if (event.key === "Enter" || event.key === " ") {
+              event.preventDefault();
+              openShotLightbox(src, name);
+            }
+          });
           shotsTrack.appendChild(figure);
         });
       }
@@ -282,6 +439,15 @@
         url: app.download,
         sha256: sha
       }];
+      var olderPageLink = document.getElementById("olderPageLink");
+      if (olderPageLink) {
+        if (releases.length > 1) {
+          olderPageLink.hidden = false;
+          olderPageLink.href = "download.html?app=" + encodeURIComponent(downloadPageId) + "&older=1";
+        } else {
+          olderPageLink.hidden = true;
+        }
+      }
       var list = document.getElementById("olderVersions");
       list.textContent = "";
       document.getElementById("releaseCount").textContent = releases.length + " إصدار";
@@ -293,9 +459,15 @@
         head.appendChild(el("span", "release-date", release.date || "التاريخ غير مسجل"));
         head.appendChild(el("span", "release-size", release.size || "—"));
         item.appendChild(head);
-        var anchor = el("a", "btn btn-small", "تحميل مباشر");
+        var actions = el("div", "release-actions");
+        var releaseFile = fileNameOf(release.url || release.file || "");
+        var pageLink = el("a", "btn btn-small", "صفحة التحميل");
+        pageLink.href = "download.html?app=" + encodeURIComponent(downloadPageId) + (releaseFile ? "&file=" + encodeURIComponent(releaseFile) : "");
+        var anchor = el("a", "btn btn-ghost btn-small", "تحميل مباشر");
         setDownload(anchor, release.url || release.file);
-        item.appendChild(anchor);
+        actions.appendChild(pageLink);
+        actions.appendChild(anchor);
+        item.appendChild(actions);
         if (release.sha256) item.appendChild(el("code", "release-hash", "SHA-256: " + release.sha256));
         list.appendChild(item);
       });
