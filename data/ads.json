@@ -1,1 +1,16 @@
-[]
+[
+  {
+    "id": "ad-1797014522737-70817",
+    "title": "تطبيقاتي",
+    "description": "اهلا بكم في موقعي المتواضع",
+    "type": "video",
+    "mediaUrl": "https://youtu.be/5cuAJScc4VE?si=dr_p_fBfzLKrF-mJ",
+    "linkUrl": "https://youtu.be/5cuAJScc4VE?si=dr_p_fBfzLKrF-mJ",
+    "active": true,
+    "size": "medium",
+    "startAt": "2026-12-11T21:41",
+    "endAt": "2027-01-11T21:41",
+    "durationSeconds": 30,
+    "createdAt": "2026-12-11T18:42:02.736Z"
+  }
+]
