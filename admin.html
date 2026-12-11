@@ -262,6 +262,14 @@
             </select>
           </div>
 
+          <div class="field field-wide">
+            <label for="replacePackage">استبدال تطبيق موجود (اختياري)</label>
+            <select id="replacePackage" name="replacePackage">
+              <option value="">تطبيق جديد / بدون استبدال</option>
+            </select>
+            <small>إذا غيّرت اسم الحزمة أو أردت استبدال تطبيق قديم، اختر التطبيق القديم هنا. سيُحذف من الموقع وتظهر النسخة الجديدة مكانه مباشرة.</small>
+          </div>
+
           <div class="field">
             <label for="apkFile">ملف التطبيق (APK أو مضغوط) - اختياري إذا وضعت رابطًا خارجيًا</label>
             <input id="apkFile" name="apkFile" type="file" accept=".apk,.zip,.apks,.xapk,.aab,.7z,.rar,application/vnd.android.package-archive,application/zip,application/x-zip-compressed,application/octet-stream">
@@ -311,7 +319,7 @@
           <h2>ماذا يحدث بعد الرفع؟</h2>
           <ol>
             <li>يُرفع APK إلى مجلد <span dir="ltr">apps/</span> والأيقونة إلى <span dir="ltr">assets/uploads/</span>.</li>
-            <li>إذا كان اسم الحزمة موجودًا مسبقًا يتم <strong>استبدال النسخة والأيقونة والوصف تلقائيًا</strong> دون حاجة لحذف التطبيق القديم.</li>
+            <li>إذا كان اسم الحزمة موجودًا مسبقًا يتم <strong>استبدال النسخة والأيقونة والوصف تلقائيًا</strong>. وإذا اخترت تطبيقًا في «استبدال تطبيق موجود» فسيُحذف القديم وتظهر النسخة الجديدة مكانه حتى لو تغيّرت الحزمة.</li>
             <li>تُرفع لقطات الشاشة إلى <span dir="ltr">assets/uploads/screens/</span> وتظهر في نافذة التفاصيل.</li>
             <li>تُضاف بيانات التطبيق والقسم إلى <span dir="ltr">apps/manifest.json</span>.</li>
             <li>تُحدّث بصمة SHA-256 في <span dir="ltr">apps/SHA256SUMS.txt</span>.</li>
@@ -390,8 +398,8 @@
   <script src="assets/firebase-config.js?v=20261118-46" defer></script>
   <script src="assets/analytics.js?v=20261118-46" defer></script>
   <script src="assets/auth.js?v=20261118-46" defer></script>
-  <script src="assets/catalog.js?v=cb1796915631016" defer></script>
-  <script src="assets/admin.js?v=20261208-uploadfix" defer></script>
+  <script src="assets/catalog.js?v=cb20261210publishfix" defer></script>
+  <script src="assets/admin.js?v=20261210-publishfix" defer></script>
   <script src="assets/dashboard.js?v=20261118-46" defer></script>
   <script src="assets/site-notifications.js?v=20261124-06" defer></script>
   <script src="assets/ads.js?v=20261124-06" defer></script>
