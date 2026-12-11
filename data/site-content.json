@@ -1,19 +1,19 @@
 {
   "global": {
-    "brand": "يحيى لتصميم تطبيقات أندرويد",
+    "brand": "يحيى لتصميم تطبيقات أندرويد android",
     "colors": {
-      "text": "#eef4ff",
-      "heading": "#eef4ff",
+      "text": "#ffffff",
+      "heading": "#00ff00",
       "muted": "#9aa9c2",
       "accent": "#22d3ee",
-      "background": ""
+      "background": "#050914"
     },
     "profile": {
-      "image": "",
-      "placement": "hero",
+      "image": "assets/uploads/profile-1796991430887.png",
+      "placement": "header",
       "size": 120,
       "shape": "circle",
-      "link": ""
+      "link": "المطور. يحيى الحمزة"
     }
   },
   "pages": {
@@ -38,8 +38,8 @@
       "lead": "صفحة بحث مستقلة للويب والمحتوى التقني في الموقع."
     },
     "clock": {
-      "title": "الساعة",
-      "lead": "الوقت الحي والتاريخ بتوقيت دمشق."
+      "title": "الساعة  timing.  ",
+      "lead": "الوقت الحي والتاريخ بتوقيت دمشق.     Beloved Syria"
     },
     "live": {
       "title": "البث",
