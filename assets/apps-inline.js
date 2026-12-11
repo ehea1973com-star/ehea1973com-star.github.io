@@ -1276,13 +1276,18 @@ function renderApps() {
     var meta = (app.version ? app.version + " • " : "") + (app.size || "");
     var icon = app.icon || "assets/logo.svg";
     var key = app.package || app.id;
+    var appKey = app.id || app.package || app.name;
+    var hasOld = Array.isArray(app.oldVersions) && app.oldVersions.length > 0;
+    var mainHref = "download.html?app=" + encodeURIComponent(appKey);
+    var secondHref = hasOld ? mainHref + "&older=1" : "app.html?app=" + encodeURIComponent(appKey);
+    var secondLabel = hasOld ? "النسخ الأقدم" : "التفاصيل";
     return '<div class="app-card" data-category="' + htmlEscape(category) + '" data-app-id="' + htmlEscape(app.id) + '" data-package="' + htmlEscape(key) + '" data-share-key="' + htmlEscape(key) + '">' +
       '<div><img src="' + htmlEscape(icon) + '" alt="' + htmlEscape(app.name) + '">' +
       '<h3>' + htmlEscape(app.name) + '</h3>' +
       '<div class="app-meta">' + htmlEscape(meta) + '</div>' +
       '<p class="app-desc">' + htmlEscape(app.shortDesc || "") + '</p></div>' +
-      '<div><a href="' + htmlEscape(app.downloadUrl || "#") + '" class="btn-download">تحميل APK</a>' +
-      '<button type="button" class="btn-versions" onclick="openAppDetails(\'' + htmlEscape(app.id) + '\')">النسخ الأقدم والتفاصيل</button></div></div>';
+      '<div><a href="' + htmlEscape(mainHref) + '" class="btn-download">صفحة التحميل</a>' +
+      '<a href="' + htmlEscape(secondHref) + '" class="btn-versions">' + secondLabel + '</a></div></div>';
   }).join("");
 }
 
