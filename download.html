@@ -57,7 +57,7 @@
     .download-lightbox-stage img { display:block; margin:0 auto; max-width:none; width:auto; height:auto; }
   </style>
 </head>
-<body>
+<body data-content-page="download">
   <div class="page-glow" aria-hidden="true"></div>
   <header class="top-navbar">
     <button class="menu-btn" type="button" onclick="toggleMenu('right-menu')" aria-label="القائمة">☰</button>
@@ -68,9 +68,15 @@
   <nav id="right-menu" class="floating-vertical-menu right-pos">
     <a href="index.html" onclick="closeMenus()">🏠 الرئيسية</a>
     <a href="apps.html" onclick="closeMenus()">📱 التطبيقات</a>
+    <a href="go/mt-manager-competitor/" onclick="closeMenus()">🧰 منافس MT Manager</a>
     <a href="explanation.html" onclick="closeMenus()">🎬 الشروحات</a>
     <a href="reverse-engineering.html" onclick="closeMenus()">💻 الهندسة العكسية</a>
     <a href="gallery.html" onclick="closeMenus()">🖼️ المعرض</a>
+    <a href="search.html" onclick="closeMenus()">🔎 البحث</a>
+    <a href="clock.html" onclick="closeMenus()">🕐 الساعة</a>
+    <a href="live.html" onclick="closeMenus()">📡 البث</a>
+    <a href="services.html" onclick="closeMenus()">🛠️ الخدمات</a>
+    <a href="about.html" onclick="closeMenus()">ℹ️ عنّي</a>
     <a href="contact.html" onclick="closeMenus()">💬 تواصل معي</a>
     <a href="privacy-policy.html" onclick="closeMenus()">🔒 سياسة الخصوصية</a>
   </nav>
@@ -100,18 +106,6 @@
       <p class="muted" data-i18n="download.loading">جارٍ تحميل بيانات التطبيق...</p>
     </div>
     <section class="rich-library" style="margin-top:24px">
-      <div class="rich-section reveal">
-        <span class="eyebrow">معرض للتحميل</span>
-        <h2>مناظر طبيعية وصور للتحميل</h2>
-        <p>حمّل صور مناظر طبيعية مباشرة، أو ابحث عن المزيد عبر Google Images.</p>
-        <div class="rich-grid">
-          <article class="rich-card"><img src="assets/gallery/nature-mountain.svg" alt="جبال" loading="lazy"><div class="rich-body"><h3>جبال</h3><div class="rich-actions"><a class="mini-btn" href="assets/gallery/nature-mountain.svg" download>تحميل</a><a class="mini-btn" href="https://www.google.com/search?tbm=isch&q=%D9%85%D9%86%D8%A7%D8%B8%D8%B1+%D8%AC%D8%A8%D8%A7%D9%84" target="_blank" rel="noopener">Google</a></div></div></article>
-          <article class="rich-card"><img src="assets/gallery/nature-lake.svg" alt="بحيرة" loading="lazy"><div class="rich-body"><h3>بحيرة</h3><div class="rich-actions"><a class="mini-btn" href="assets/gallery/nature-lake.svg" download>تحميل</a><a class="mini-btn" href="https://www.google.com/search?tbm=isch&q=%D9%85%D9%86%D8%A7%D8%B8%D8%B1+%D8%A8%D8%AD%D9%8A%D8%B1%D8%A7%D8%AA" target="_blank" rel="noopener">Google</a></div></div></article>
-          <article class="rich-card"><img src="assets/gallery/nature-forest.svg" alt="غابة" loading="lazy"><div class="rich-body"><h3>غابة</h3><div class="rich-actions"><a class="mini-btn" href="assets/gallery/nature-forest.svg" download>تحميل</a><a class="mini-btn" href="https://www.google.com/search?tbm=isch&q=%D9%85%D9%86%D8%A7%D8%B8%D8%B1+%D8%BA%D8%A7%D8%A8%D8%A7%D8%AA" target="_blank" rel="noopener">Google</a></div></div></article>
-          <article class="rich-card"><img src="assets/gallery/nature-sea.svg" alt="بحر" loading="lazy"><div class="rich-body"><h3>بحر</h3><div class="rich-actions"><a class="mini-btn" href="assets/gallery/nature-sea.svg" download>تحميل</a><a class="mini-btn" href="https://www.google.com/search?tbm=isch&q=%D9%85%D9%86%D8%A7%D8%B8%D8%B1+%D8%A8%D8%AD%D8%B1" target="_blank" rel="noopener">Google</a></div></div></article>
-        </div>
-        <div class="google-links"><a class="google-chip" href="https://www.google.com/search?tbm=isch&q=%D8%AE%D9%84%D9%81%D9%8A%D8%A7%D8%AA+%D8%B7%D8%A8%D9%8A%D8%B9%D8%A9+%D8%B9%D8%A7%D9%84%D9%8A%D8%A9+%D8%A7%D9%84%D8%AF%D9%82%D8%A9" target="_blank" rel="noopener">المزيد من صور الطبيعة عبر Google</a></div>
-      </div>
       <div class="rich-section reveal">
         <span class="eyebrow">نصائح تقنية</span>
         <h2>أيقونات ومشاكل وأكواد مفيدة</h2>
@@ -185,8 +179,8 @@ adb devices</code></pre></article>
   <script src="assets/analytics.js?v=20261118-46" defer></script>
   <script src="assets/firebase-config.js?v=20261118-46" defer></script>
   <script src="assets/auth.js?v=20261118-46" defer></script>
-  <script src="assets/catalog.js?v=cb20261211-featured" defer></script>
-  <script src="assets/download.js?v=20261211-downloadpage" defer></script>
+  <script src="assets/catalog.js?v=cb20261212-content" defer></script>
+  <script src="assets/download.js?v=20261212-content" defer></script>
   <script src="assets/ads.js?v=20261124-06" defer></script>
   <script src="assets/pwa.js?v=20261118-46" defer></script>
   <nav class="bottom-nav" aria-label="التنقل السفلي">
@@ -196,6 +190,7 @@ adb devices</code></pre></article>
     <a href="index.html#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H8l-4 3z"/><path d="M8 9h8"/><path d="M8 12h5"/></svg><span>تواصل معي</span></a>
   </nav>
 
-<script src="assets/site-header-shell.js?v=20261130-allpages" defer></script>
+<script src="assets/site-header-shell.js?v=20261212-content" defer></script>
+  <script src="assets/site-content.js?v=20261212-content" defer></script>
 </body>
 </html>
