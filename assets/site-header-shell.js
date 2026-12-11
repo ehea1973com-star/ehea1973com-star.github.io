@@ -45,6 +45,17 @@
     window.location.href = "settings.html";
   }
 
+  function loadSiteContent() {
+    if (window.YahyaSiteContentLoaded) return;
+    window.YahyaSiteContentLoaded = true;
+    var existing = document.querySelector("script[src*='site-content.js']");
+    if (existing) return;
+    var script = document.createElement("script");
+    script.src = "assets/site-content.js?v=20261212-content";
+    script.defer = true;
+    (document.head || document.documentElement).appendChild(script);
+  }
+
   document.addEventListener("click", function (event) {
     if (!event.target || !event.target.closest) return;
     if (event.target.closest(".floating-vertical-menu") || event.target.closest(".menu-btn")) return;
@@ -63,4 +74,10 @@
   window.changeBrightness = changeBrightness;
   window.installPWA = installPWA;
   window.openAccount = openAccount;
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", loadSiteContent);
+  } else {
+    loadSiteContent();
+  }
 })();
