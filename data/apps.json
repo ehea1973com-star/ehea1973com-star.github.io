@@ -470,7 +470,7 @@
         "تركيز باللمس",
         "فلاتر ومحرر صور وفيديو"
       ],
-      "icon": "assets\/uploads\/com-yahya-app912681-1796246987238.png",
+      "icon": "assets\/uploads\/com-yahya-app912681-icon.png",
       "iconClass": "icon-cyan",
       "id": "com.yahya.app912681",
       "languages": "عربي",
@@ -482,18 +482,18 @@
         {
           "date": "2026-11-23",
           "file": "com.yahya.app912681-v1.1-fixed.apk",
-          "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
-          "size": "48 KB",
+          "sha256": "d55500494437f2b49163f7e8d5d6beb71ebacc7382c1ae54cc6fb425adad2083",
+          "size": "692.5 KB",
           "url": "apps\/com.yahya.app912681-v1.1-fixed.apk",
           "version": "1.1"
         }
       ],
       "screenshots": [],
-      "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
-      "size": "48 KB",
-      "sizeBytes": 49629,
+      "sha256": "d55500494437f2b49163f7e8d5d6beb71ebacc7382c1ae54cc6fb425adad2083",
+      "size": "692.5 KB",
+      "sizeBytes": 709158,
       "type": "APK",
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-11",
       "version": "1.1"
     },
     {
