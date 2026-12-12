@@ -327,111 +327,82 @@
     return minutes + " د " + rest + " ث";
   }
 
+  function triggerNativeDownload(url, filename) {
+    var link = document.createElement("a");
+    link.href = url;
+    if (filename) link.setAttribute("download", filename);
+    link.rel = "noopener";
+    link.style.display = "none";
+    document.body.appendChild(link);
+    try {
+      link.click();
+    } catch (error) {
+      try { window.open(url, "_blank"); } catch (err) { window.location.href = url; }
+    }
+    setTimeout(function () { if (link.parentNode) link.parentNode.removeChild(link); }, 1500);
+  }
+
+  function rawFallbackUrl(filename) {
+    if (!filename) return "";
+    return "https://raw.githubusercontent.com/ehea1973com-star/ehea1973com-star.github.io/main/apps/" + encodeURIComponent(filename);
+  }
+
   function startSiteDownload(app) {
     var box = document.getElementById("downloadProgress");
     var button = document.getElementById("downloadButton");
-    if (!box || !app || !app.download) return;
-    if (/^https?:/i.test(app.download)) {
-      window.location.href = app.download;
+    if (!app || !app.download) return;
+    var url = app.download;
+    var filename = app.filename || fileName(url) || "app.apk";
+
+    if (/^https?:/i.test(url)) {
+      window.location.href = url;
       return;
     }
-    box.hidden = false;
-    box.innerHTML = "";
-    var head = el("div", "download-progress-head");
-    var title = el("span", "", "جارٍ تجهيز التحميل...");
-    var percent = el("span", "", "0%");
-    head.appendChild(title);
-    head.appendChild(percent);
-    var bar = el("div", "download-progress-bar");
-    var fill = el("div", "download-progress-fill");
-    bar.appendChild(fill);
-    var stats = el("div", "download-progress-stats");
-    var sizeText = el("b", "", "0 KB");
-    var speedText = el("b", "", "—");
-    var timeText = el("b", "", "0 ث");
-    var etaText = el("b", "", "—");
-    var sizeBox = el("div", "", "");
-    sizeBox.appendChild(sizeText); sizeBox.appendChild(el("small", "", "الحجم المنزّل"));
-    var speedBox = el("div", "", "");
-    speedBox.appendChild(speedText); speedBox.appendChild(el("small", "", "السرعة"));
-    var timeBox = el("div", "", "");
-    timeBox.appendChild(timeText); timeBox.appendChild(el("small", "", "الوقت المنقضي"));
-    var etaBox = el("div", "", "");
-    etaBox.appendChild(etaText); etaBox.appendChild(el("small", "", "الوقت المتبقي"));
-    stats.appendChild(sizeBox); stats.appendChild(speedBox); stats.appendChild(timeBox); stats.appendChild(etaBox);
-    box.appendChild(head); box.appendChild(bar); box.appendChild(stats);
 
-    var total = Number(app.sizeBytes) || 0;
-    var received = 0;
-    var started = Date.now();
-    var lastPaint = 0;
+    // Start the browser's native download immediately (while the tap is still
+    // a user gesture). This streams straight to the download manager and does
+    // not buffer the whole APK in memory, so large files never break midway.
+    triggerNativeDownload(url, filename);
 
-    function paint(force) {
-      var now = Date.now();
-      if (!force && now - lastPaint < 120) return;
-      lastPaint = now;
-      var ratio = total ? Math.min(1, received / total) : 0;
-      fill.style.width = (total ? Math.round(ratio * 100) : 0) + "%";
-      percent.textContent = total ? Math.round(ratio * 100) + "%" : formatFileSize(received);
-      sizeText.textContent = formatFileSize(received) + (total ? " / " + formatFileSize(total) : "");
-      var elapsed = (now - started) / 1000;
-      var speed = elapsed > 0 ? received / elapsed : 0;
-      speedText.textContent = speed > 0 ? formatFileSize(speed) + "/ث" : "—";
-      timeText.textContent = formatDuration(elapsed);
-      etaText.textContent = total && speed > 0 ? formatDuration((total - received) / speed) : "—";
-    }
-
-    paint(true);
     if (button) {
       button.classList.add("download-green");
       button.textContent = "جارٍ التحميل...";
+      setTimeout(function () {
+        if (button) button.textContent = "تحميل مرة أخرى";
+      }, 4000);
     }
 
-    fetch(app.download, { cache: "no-store" }).then(function (response) {
-      if (!response.ok) throw new Error("HTTP " + response.status);
-      total = Number(response.headers.get("content-length")) || total;
-      if (!response.body || !response.body.getReader) {
-        return response.blob();
-      }
-      var reader = response.body.getReader();
-      var chunks = [];
-      function pump() {
-        return reader.read().then(function (result) {
-          if (result.done) {
-            return new Blob(chunks, { type: response.headers.get("content-type") || "application/vnd.android.package-archive" });
-          }
-          chunks.push(result.value);
-          received += result.value.length;
-          paint(false);
-          return pump();
-        });
-      }
-      return pump();
-    }).then(function (blob) {
-      received = blob.size || received;
-      paint(true);
-      title.textContent = "اكتمل التحميل ✓";
-      fill.style.width = "100%";
-      percent.textContent = "100%";
-      var url = URL.createObjectURL(blob);
-      var link = document.createElement("a");
-      link.href = url;
-      link.download = app.filename || fileName(app.download) || "app.apk";
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-      setTimeout(function () { URL.revokeObjectURL(url); }, 60000);
-      if (button) {
-        button.textContent = "تحميل مرة أخرى";
-        button.classList.add("download-green");
-      }
-      if (window.YahyaAnalytics) window.YahyaAnalytics.trackDownload(app.id);
-    }).catch(function () {
-      title.textContent = "تعذر التحميل داخل الموقع";
-      box.appendChild(el("div", "download-progress-error", "سيتم فتح رابط التحميل المباشر بدلًا من ذلك."));
-      if (button) button.textContent = "إعادة المحاولة";
-      setTimeout(function () { window.location.href = app.download; }, 900);
-    });
+    if (window.YahyaAnalytics) window.YahyaAnalytics.trackDownload(app.id);
+
+    if (!box) return;
+    box.hidden = false;
+    box.innerHTML = "";
+    var head = el("div", "download-progress-head");
+    head.appendChild(el("span", "", "بدأ التحميل"));
+    head.appendChild(el("span", "", "مدير التنزيلات"));
+    box.appendChild(head);
+    var bar = el("div", "download-progress-bar");
+    var fill = el("div", "download-progress-fill is-indeterminate");
+    bar.appendChild(fill);
+    box.appendChild(bar);
+    var hint = el("p", "muted", "يتابع المتصفح تنزيل الملف كاملًا في مدير التنزيلات. إن لم يبدأ التحميل خلال ثوانٍ فاستخدم أحد الرابطين أدناه، أو افتح الصفحة في متصفح Chrome.");
+    hint.style.margin = "12px 0 10px";
+    hint.style.fontSize = "13px";
+    box.appendChild(hint);
+    var links = el("div", "download-actions");
+    links.style.marginTop = "0";
+    var direct = el("a", "btn btn-small download-green", "تحميل مباشر: " + filename);
+    direct.href = url;
+    direct.setAttribute("download", filename);
+    links.appendChild(direct);
+    var raw = rawFallbackUrl(filename);
+    if (raw) {
+      var alt = el("a", "btn btn-ghost btn-small", "رابط بديل (GitHub)");
+      alt.href = raw;
+      alt.setAttribute("download", filename);
+      links.appendChild(alt);
+    }
+    box.appendChild(links);
   }
 
   function currentRelease(app) {
