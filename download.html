@@ -37,6 +37,8 @@
     .download-progress-head { display:flex; justify-content:space-between; align-items:center; gap:10px; margin-bottom:10px; color:#dcfce7; font-weight:700; }
     .download-progress-bar { height:12px; border-radius:999px; background:rgba(255,255,255,.12); overflow:hidden; }
     .download-progress-fill { height:100%; width:0; border-radius:999px; background:linear-gradient(90deg,#22c55e,#86efac); transition:width .18s ease; }
+    .download-progress-fill.is-indeterminate { width:40% !important; animation:dlIndeterminate 1.15s ease-in-out infinite; }
+    @keyframes dlIndeterminate { 0% { transform:translateX(-110%); } 100% { transform:translateX(360%); } }
     .download-progress-stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:8px; margin-top:12px; color:#bbf7d0; font-size:.88rem; }
     .download-progress-stats b { color:#fff; display:block; font-size:1rem; }
     .download-progress-error { color:#fecaca; margin-top:10px; font-weight:700; }
@@ -179,8 +181,8 @@ adb devices</code></pre></article>
   <script src="assets/analytics.js?v=20261118-46" defer></script>
   <script src="assets/firebase-config.js?v=20261118-46" defer></script>
   <script src="assets/auth.js?v=20261118-46" defer></script>
-  <script src="assets/catalog.js?v=cb1797016199518" defer></script>
-  <script src="assets/download.js?v=20261212-content" defer></script>
+  <script src="assets/catalog.js?v=cb20261212-content" defer></script>
+  <script src="assets/download.js?v=20261212-direct" defer></script>
   <script src="assets/ads.js?v=20261124-06" defer></script>
   <script src="assets/pwa.js?v=20261118-46" defer></script>
   <nav class="bottom-nav" aria-label="التنقل السفلي">
