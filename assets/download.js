@@ -164,8 +164,14 @@
     }).catch(function () { return fallback; });
   }
 
+  function staticCatalogApps() {
+    var list = window.YAHYA_APP_CATALOG;
+    if (!list || !list.length) return [];
+    return list.map(normalizeDataApp);
+  }
+
   function loadApps() {
-    var staticApps = (window.YAHYA_APP_CATALOG || []).slice();
+    var staticApps = staticCatalogApps();
     return Promise.all([
       fetchJson("data/apps.json", { apps: [] }),
       fetchJson("apps/manifest.json", { apps: [] })
@@ -174,6 +180,30 @@
       var manifestApps = (results[1] && results[1].apps ? results[1].apps : []).map(normalizeManifestApp);
       return dedupeApps(dataApps.concat(manifestApps, staticApps));
     });
+  }
+
+  function applyFileParam(app) {
+    var fileParam = getParam("file");
+    if (!fileParam || !app) return app;
+    app = Object.assign({}, app);
+    app.filename = fileParam;
+    app.download = "apps/" + encodeURIComponent(fileParam);
+    app.sizeBytes = 0;
+    var matchedRelease = null;
+    (app.releases || []).forEach(function (release) {
+      if (release && (release.filename === fileParam || fileName(release.url) === fileParam)) matchedRelease = release;
+    });
+    if (matchedRelease) {
+      app.version = "v" + String(matchedRelease.version || app.version || "1.0").replace(/^v/i, "");
+      if (matchedRelease.size) app.size = matchedRelease.size;
+      if (matchedRelease.sha256) app.sha256 = matchedRelease.sha256;
+    } else {
+      var selectedVersion = fileVersion(fileParam);
+      if (selectedVersion) app.version = "v" + selectedVersion;
+      app.size = "";
+      app.sha256 = "";
+    }
+    return app;
   }
 
   function getAppKey() {
@@ -807,37 +837,39 @@
   function init() {
     var year = document.getElementById("year");
     if (year) year.textContent = String(new Date().getFullYear());
-    loadApps().then(function (apps) {
-      cachedApps = apps;
-      var key = getAppKey();
-      if (!key) { renderAppList(apps); return; }
-      var app = findApp(apps, key);
-      if (!app) { renderNotFound(); return; }
-      var fileParam = getParam("file");
-      if (fileParam) {
-        app = Object.assign({}, app);
-        app.filename = fileParam;
-        app.download = "apps/" + encodeURIComponent(fileParam);
-        app.sizeBytes = 0;
-        var matchedRelease = null;
-        (app.releases || []).forEach(function (release) {
-          if (release && (release.filename === fileParam || fileName(release.url) === fileParam)) matchedRelease = release;
-        });
-        if (matchedRelease) {
-          app.version = "v" + String(matchedRelease.version || app.version || "1.0").replace(/^v/i, "");
-          if (matchedRelease.size) app.size = matchedRelease.size;
-          if (matchedRelease.sha256) app.sha256 = matchedRelease.sha256;
-        } else {
-          var selectedVersion = fileVersion(fileParam);
-          if (selectedVersion) app.version = "v" + selectedVersion;
-          app.size = "";
-          app.sha256 = "";
-        }
-      }
-      renderApp(app);
-    });
     window.addEventListener("yahya-auth-change", updateGate);
     document.addEventListener("yahya:langchange", function () { rerender(); });
+
+    var key = getAppKey();
+    var instant = staticCatalogApps();
+    if (instant.length) cachedApps = instant;
+
+    if (!key) {
+      if (instant.length) renderAppList(instant);
+    } else {
+      var quick = findApp(instant, key);
+      if (quick) renderApp(applyFileParam(quick));
+    }
+
+    loadApps().then(function (apps) {
+      cachedApps = apps;
+      var currentKey = getAppKey();
+      if (!currentKey) {
+        renderAppList(apps);
+        return;
+      }
+      var app = findApp(apps, currentKey);
+      if (!app) {
+        if (currentView !== "app") renderNotFound();
+        return;
+      }
+      app = applyFileParam(app);
+      if (currentView !== "app" || !currentApp ||
+          String(currentApp.version) !== String(app.version) ||
+          String(currentApp.id) !== String(app.id)) {
+        renderApp(app);
+      }
+    });
   }
 
   if (document.readyState === "loading") {
