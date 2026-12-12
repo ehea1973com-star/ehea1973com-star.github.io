@@ -1,4 +1,4 @@
-var SW_VERSION = "uc-20261211122618";
+var SW_VERSION = "uc-20261212-direct";
 
 self.addEventListener("install", function (event) {
   event.waitUntil(self.skipWaiting());
