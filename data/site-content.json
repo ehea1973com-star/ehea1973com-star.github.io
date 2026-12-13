@@ -11,8 +11,8 @@
     "profile": {
       "image": "assets/uploads/profile-1796991468065.png",
       "placement": "header",
-      "size": 120,
-      "shape": "circle",
+      "size": 100,
+      "shape": "rounded",
       "link": "المطور. يحيى الحمزة"
     }
   },
