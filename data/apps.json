@@ -482,18 +482,18 @@
         {
           "date": "2026-11-23",
           "file": "com.yahya.app912681-v1.1-fixed.apk",
-          "sha256": "d55500494437f2b49163f7e8d5d6beb71ebacc7382c1ae54cc6fb425adad2083",
-          "size": "692.5 KB",
+          "sha256": "18cfc9f96202a2404b50a64bcfffaa5c21cfad17aa93009b60f608e159a0a16e",
+          "size": "992.5 KB",
           "url": "apps\/com.yahya.app912681-v1.1-fixed.apk",
           "version": "1.1"
         }
       ],
       "screenshots": [],
-      "sha256": "d55500494437f2b49163f7e8d5d6beb71ebacc7382c1ae54cc6fb425adad2083",
-      "size": "692.5 KB",
-      "sizeBytes": 709158,
+      "sha256": "18cfc9f96202a2404b50a64bcfffaa5c21cfad17aa93009b60f608e159a0a16e",
+      "size": "992.5 KB",
+      "sizeBytes": 1016361,
       "type": "APK",
-      "updatedAt": "2026-12-11",
+      "updatedAt": "2026-12-13",
       "version": "1.1"
     },
     {

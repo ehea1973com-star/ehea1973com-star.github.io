@@ -711,7 +711,7 @@ window.YAHYA_APP_CATALOG = [
     id: "com.yahya.app912681",
     name: "كاميرا",
     version: "1.1",
-    size: "692.5 KB",
+    size: "992.5 KB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
@@ -719,7 +719,7 @@ window.YAHYA_APP_CATALOG = [
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com.yahya.app912681-v1.1-fixed.apk",
-    sha256: "d55500494437f2b49163f7e8d5d6beb71ebacc7382c1ae54cc6fb425adad2083",
+    sha256: "18cfc9f96202a2404b50a64bcfffaa5c21cfad17aa93009b60f608e159a0a16e",
     type: "APK"
   }
 ];
