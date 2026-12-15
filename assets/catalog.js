@@ -1,5 +1,27 @@
 window.YAHYA_APP_CATALOG = [
   {
+    "id": "app-com.yahya.videoplayerpro",
+    "name": "Yahya Pro Video Player",
+    "version": "3.1",
+    "size": "3.1 MB",
+    "platform": "Android 5.0+",
+    "languages": "عربي/English",
+    "category": "tools",
+    "icon": "assets/uploads/com.yahya.videoplayerpro-1797337390369.png",
+    "iconClass": "icon-cyan",
+    "description": "مشغل فيديو برو يدعم كل الصيغ ويدعم أكثر من لغة",
+    "download": "apps/com.yahya.videoplayerpro-v3.1.apk",
+    "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
+    "type": "APK",
+    "package": "com.yahya.videoplayerpro",
+    "featured": "assets/uploads/com.yahya.videoplayerpro-1797337402241.jpg",
+    "screenshots": [
+      "assets/uploads/screens/com.yahya.videoplayerpro-1797337393302-1.jpg",
+      "assets/uploads/screens/com.yahya.videoplayerpro-1797337396367-2.jpg",
+      "assets/uploads/screens/com.yahya.videoplayerpro-1797337399339-3.jpg"
+    ]
+  },
+  {
     "id": "yahya-pro-ide",
     "name": "محرر يحيى Pro IDE",
     "version": "2.0.9",
