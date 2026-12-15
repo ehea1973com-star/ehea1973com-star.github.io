@@ -731,4 +731,20 @@ window.YAHYA_APP_CATALOG = [
     "type": "APK",
     "package": "com.yahya.android.doctor"
   }
+,
+  {
+    id: "app-com.yahya.videoplayerpro",
+    name: "Yahya Pro Video Player",
+    version: "3.1",
+    size: "3.7 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-videoplayerpro-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.videoplayerpro-v3.1.apk",
+    sha256: "2403208ac3f10b104b80c919b3e4a29d04d35204de70f0ef4df3974be937f82c",
+    type: "APK"
+  }
 ];
