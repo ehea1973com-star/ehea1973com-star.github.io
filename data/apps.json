@@ -1,6 +1,46 @@
 {
   "apps": [
     {
+      "id": "app-com.yahya.videoplayerpro",
+      "name": "Yahya Pro Video Player",
+      "package": "com.yahya.videoplayerpro",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "3.1",
+      "size": "3.1 MB",
+      "sizeBytes": 3281382,
+      "platform": "Android 5.0+",
+      "languages": "عربي/English",
+      "price": "مجاني",
+      "icon": "assets/uploads/com.yahya.videoplayerpro-1797337390369.png",
+      "iconClass": "icon-cyan",
+      "description": "مشغل فيديو برو يدعم كل الصيغ ويدعم أكثر من لغة",
+      "features": [],
+      "download": "apps/com.yahya.videoplayerpro-v3.1.apk",
+      "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
+      "featured": "assets/uploads/com.yahya.videoplayerpro-1797337402241.jpg",
+      "screenshots": [
+        "assets/uploads/screens/com.yahya.videoplayerpro-1797337393302-1.jpg",
+        "assets/uploads/screens/com.yahya.videoplayerpro-1797337396367-2.jpg",
+        "assets/uploads/screens/com.yahya.videoplayerpro-1797337399339-3.jpg"
+      ],
+      "updatedAt": "2026-12-15",
+      "external": "",
+      "type": "APK",
+      "activation": null,
+      "releases": [
+        {
+          "version": "3.1",
+          "date": "2026-12-15",
+          "size": "3.1 MB",
+          "file": "com.yahya.videoplayerpro-v3.1.apk",
+          "url": "apps/com.yahya.videoplayerpro-v3.1.apk",
+          "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117"
+        }
+      ]
+    },
+    {
       "activation": null,
       "category": "tools",
       "categoryLabel": "أدوات",
