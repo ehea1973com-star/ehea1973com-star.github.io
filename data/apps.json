@@ -23,17 +23,17 @@
       "platform": "Android 5.0+",
       "languages": "العربية",
       "price": "مجاني",
-      "icon": "assets\/icons\/system.svg",
+      "icon": "assets/icons/system.svg",
       "iconClass": "icon-cyan",
-      "description": "مشغل فيديو\/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH\/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت\/بيس\/محاكاة صوتية، وتبديل وضع العرض.",
+      "description": "مشغل فيديو/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت/بيس/محاكاة صوتية، وتبديل وضع العرض.",
       "features": [
-        "Media3 ExoPlayer + DASH\/HLS",
+        "Media3 ExoPlayer + DASH/HLS",
         "مسح تلقائي للفيديو والصوت",
-        "سرعة تشغيل ومعادل صوت\/بيس",
+        "سرعة تشغيل ومعادل صوت/بيس",
         "واجهة داكنة زجاجية",
         "فتح ملفات خارجية"
       ],
-      "download": "apps\/com.ehyaalhmza.pro_apk-v1.4.apk",
+      "download": "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
       "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29",
       "screenshots": [],
       "updatedAt": "2026-12-15",
@@ -46,7 +46,7 @@
           "date": "2026-12-15",
           "size": "2.7 MB",
           "file": "com.ehyaalhmza.pro_apk-v1.4.apk",
-          "url": "apps\/com.ehyaalhmza.pro_apk-v1.4.apk",
+          "url": "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
           "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29"
         }
       ]
@@ -62,19 +62,19 @@
       "size": "3.1 MB",
       "sizeBytes": 3281382,
       "platform": "Android 5.0+",
-      "languages": "عربي\/English\/Français\/Español\/Türkçe\/Русский\/فارسی\/کوردی",
+      "languages": "عربي/English/Français/Español/Türkçe/Русский/فارسی/کوردی",
       "price": "مجاني",
-      "icon": "assets\/icons\/system.svg",
+      "icon": "assets/icons/system.svg",
       "iconClass": "icon-cyan",
-      "description": "مشغل فيديو قوي وسريع يدعم HLS\/DASH (m3u8\/mpd) وصيغ متعددة، ترجمة SRT\/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت، صورة داخل صورة، وواجهة بـ 8 لغات.",
+      "description": "مشغل فيديو قوي وسريع يدعم HLS/DASH (m3u8/mpd) وصيغ متعددة، ترجمة SRT/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت، صورة داخل صورة، وواجهة بـ 8 لغات.",
       "features": [
         "8 لغات داخل التطبيق",
-        "دعم HLS\/DASH وm3u8\/mpd",
+        "دعم HLS/DASH وm3u8/mpd",
         "مؤقت نوم وتكرار A-B",
-        "ترجمة SRT\/ASS ومعادل صوت",
+        "ترجمة SRT/ASS ومعادل صوت",
         "سريع مع إعادة محاولة تلقائية"
       ],
-      "download": "apps\/com.yahya.videoplayerpro-v3.1.apk",
+      "download": "apps/com.yahya.videoplayerpro-v3.1.apk",
       "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
       "screenshots": [],
       "updatedAt": "2026-12-15",
@@ -87,7 +87,7 @@
           "date": "2026-12-15",
           "size": "3.1 MB",
           "file": "com.yahya.videoplayerpro-v3.1.apk",
-          "url": "apps\/com.yahya.videoplayerpro-v3.1.apk",
+          "url": "apps/com.yahya.videoplayerpro-v3.1.apk",
           "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117"
         }
       ]
@@ -103,9 +103,9 @@
       "size": "42 KB",
       "sizeBytes": 42662,
       "platform": "Android 5.0+",
-      "languages": "عربي\/English",
+      "languages": "عربي/English",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-proide-1796245554480.png",
+      "icon": "assets/uploads/com-yahya-proide-1796245554480.png",
       "iconClass": "icon-cyan",
       "description": "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.",
       "features": [
@@ -115,7 +115,7 @@
         "فتح وحفظ الملفات عبر SAF والوصول للتخزين الداخلي",
         "شاشة حول التطبيق مع روابط المطور"
       ],
-      "download": "apps\/com.yahya.proide-v2.0.9.apk",
+      "download": "apps/com.yahya.proide-v2.0.9.apk",
       "sha256": "1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4",
       "screenshots": [],
       "updatedAt": "2026-12-03",
@@ -128,7 +128,7 @@
           "date": "2026-12-01",
           "size": "42 KB",
           "file": "com.yahya.proide-v2.0.9.apk",
-          "url": "apps\/com.yahya.proide-v2.0.9.apk",
+          "url": "apps/com.yahya.proide-v2.0.9.apk",
           "sha256": "1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4"
         }
       ]
@@ -146,13 +146,13 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com.gmail.heagoo.apkeditor.pro.jpg",
+      "icon": "assets/uploads/com.gmail.heagoo.apkeditor.pro.jpg",
       "iconClass": "icon-cyan",
       "description": "تحرير التطبيقات عربي إنكليزي   \nمحرر APK",
       "features": [
         "تحرير التطبيقات عربي إنكليزي"
       ],
-      "download": "apps\/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
+      "download": "apps/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
       "sha256": "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda",
       "screenshots": [],
       "updatedAt": "2026-11-24",
@@ -165,47 +165,62 @@
           "date": "",
           "size": "5.7 MB",
           "file": "com.gmail.heagoo.apkeditor.pro-v4.2.apk",
-          "url": "apps\/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
+          "url": "apps/com.gmail.heagoo.apkeditor.pro-v4.2.apk",
           "sha256": "1afeb065c2dcf66b00995ad572ac8ab45caeaae3f795f1595d2439524c71dfda"
         }
       ]
     },
     {
       "id": "com.yahya.universalcopy",
-      "name": "ناسخ شامل",
+      "name": "ناسخ  شامل",
       "package": "com.yahya.universalcopy",
       "developer": "يحيى الحمزة",
       "category": "tools",
       "categoryLabel": "أدوات",
-      "version": "1.9.1",
-      "size": "43.3 MB",
-      "sizeBytes": 45442554,
+      "version": "1.9.3",
+      "size": "1 KB",
+      "sizeBytes": 0,
       "platform": "Android 5.0+",
-      "languages": "عربي",
+      "languages": "عربي/English",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-universalcopy-1797425570893.png",
+      "icon": "assets/uploads/com.yahya.universalcopy-1797426410903.png",
       "iconClass": "icon-cyan",
-      "description": "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
+      "description": "ناسخ للنصوص من اي صورة اوصفحة بدون نيت مع إمكانية نسخ كل الصفحة كاملة كأنها لقطة شاشة",
       "features": [
         "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي"
       ],
-      "download": "apps\/com.yahya.universalcopy-v1.9.1.apk",
-      "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
-      "screenshots": [],
+      "download": "apps/com.yahya.universalcopy-v1.9.3.apk",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "screenshots": [
+        "assets/uploads/screens/com.yahya.universalcopy-1797426414502-1.jpg",
+        "assets/uploads/screens/com.yahya.universalcopy-1797426417787-2.jpg",
+        "assets/uploads/screens/com.yahya.universalcopy-1797426421197-3.jpg",
+        "assets/uploads/screens/com.yahya.universalcopy-1797426425332-4.jpg",
+        "assets/uploads/screens/com.yahya.universalcopy-1797426428819-5.jpg"
+      ],
       "updatedAt": "2026-12-16",
       "external": "",
       "type": "APK",
       "activation": null,
       "releases": [
         {
+          "version": "1.9.3",
+          "date": "2026-12-16",
+          "size": "1 KB",
+          "file": "com.yahya.universalcopy-v1.9.3.apk",
+          "url": "apps/com.yahya.universalcopy-v1.9.3.apk",
+          "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+        },
+        {
           "version": "1.9.1",
           "date": "",
           "size": "43.3 MB",
           "file": "com.yahya.universalcopy-v1.9.1.apk",
-          "url": "apps\/com.yahya.universalcopy-v1.9.1.apk",
+          "url": "apps/com.yahya.universalcopy-v1.9.1.apk",
           "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf"
         }
-      ]
+      ],
+      "featured": "assets/uploads/com.yahya.universalcopy-1797426432810.jpg"
     },
     {
       "id": "yahya-apk-editor-pro",
@@ -218,27 +233,27 @@
       "size": "3.3 MB",
       "sizeBytes": 3476469,
       "platform": "Android 5.0+",
-      "languages": "عربي\/English\/لغات متعددة",
+      "languages": "عربي/English/لغات متعددة",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-apkeditor-pro-1796246673987.png",
+      "icon": "assets/uploads/com-yahya-apkeditor-pro-1796246673987.png",
       "iconClass": "icon-cyan",
-      "description": "محرر APK برو منافس MT Manager: محرر APK\/Arsc\/Dex\/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1\/V2\/V3، إصلاح تثبيت صامت، تعريب كامل عربي\/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد",
+      "description": "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد",
       "features": [
-        "محرر APK برو منافس MT Manager: محرر APK\/Arsc\/Dex\/Smali",
+        "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali",
         "بحث عميق لكل المصفوفات",
-        "توقيع سريع V1\/V2\/V3",
+        "توقيع سريع V1/V2/V3",
         "إصلاح تثبيت صامت",
-        "تعريب كامل عربي\/إنكليزي لكل الأدوات والواجهات"
+        "تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات"
       ],
-      "download": "apps\/com.yahya.apkeditor.pro-v9.0.58.apk",
+      "download": "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
       "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.apkeditor.pro-1796044072597-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.apkeditor.pro-1796044072597-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.apkeditor.pro-1796044072597-3.jpg"
+        "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-1.jpg",
+        "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-2.jpg",
+        "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-3.jpg"
       ],
       "updatedAt": "2026-12-03",
-      "external": "https:\/\/ehea1973com-star.github.io\/go\/mt-manager-competitor\/",
+      "external": "https://ehea1973com-star.github.io/go/mt-manager-competitor/",
       "type": "APK",
       "activation": null,
       "releases": [
@@ -247,7 +262,7 @@
           "date": "2026-11-29",
           "size": "3.3 MB",
           "file": "com.yahya.apkeditor.pro-v9.0.58.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v9.0.58.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
           "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7"
         },
         {
@@ -255,7 +270,7 @@
           "date": "2026-11-29",
           "size": "3.3 MB",
           "file": "com.yahya.apkeditor.pro-v9.0.57.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v9.0.57.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v9.0.57.apk",
           "sha256": "53cc42e765ca0ee9708e6c650e8f069c1c160cb4b1c30d2c29ab7c82714481af"
         },
         {
@@ -263,7 +278,7 @@
           "date": "",
           "size": "1.7 MB",
           "file": "com.yahya.apkeditor.pro-v8.9.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.9.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.9.apk",
           "sha256": "07fc1e6042dcfb415eb77189574666d868c76617e3b9831c7cfc5da3569ee143"
         },
         {
@@ -271,7 +286,7 @@
           "date": "",
           "size": "1.7 MB",
           "file": "com.yahya.apkeditor.pro-v8.8.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.8.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.8.apk",
           "sha256": "eb33776ce59d8c7f2ab670d7af9e532ae5f97ede1597d32d77dc68e617142ddf"
         },
         {
@@ -279,7 +294,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v8.7.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.7.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.7.apk",
           "sha256": "630c2f2458b1b4d930fd7af5f56a859b09c25c21af6a88b43c9e7e117f14009f"
         },
         {
@@ -287,7 +302,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v8.6.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.6.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.6.apk",
           "sha256": "717635f60c07c1a972aba7330124652b30cb2eaf377ba3288f48520647b88673"
         },
         {
@@ -295,7 +310,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v8.5.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.5.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.5.apk",
           "sha256": "66eeb0d91d82b33d82bcfd31d7a560f6e302bc76765dab0fdf35b7b1351b908d"
         },
         {
@@ -303,7 +318,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v8.4.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.4.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.4.apk",
           "sha256": "e218b43f262ca0fd002f51011da5e1daea1182584f692d34705d259ae91c5477"
         },
         {
@@ -311,7 +326,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v8.3.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.3.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.3.apk",
           "sha256": "dc99f40fab1881c77273ee66dc4d601f57739fa78c2b78248d56d466696db063"
         },
         {
@@ -319,7 +334,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v8.2.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.2.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.2.apk",
           "sha256": "59249be9343569d34fc7b200c5b6d1783fee4f9849366a926a45e3f8f2350213"
         },
         {
@@ -327,7 +342,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v8.1.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.1.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.1.apk",
           "sha256": "2227c844a65d0f690fb4f9b5ffa2c180585d0cfed4ccd9fa74c117e0f6e24260"
         },
         {
@@ -335,7 +350,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v8.0.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v8.0.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v8.0.apk",
           "sha256": "6c609b6d5aa84b5816eacbc2c88e9814d24c0f6d5f6d8af91aaa7a1aa36dc1dc"
         },
         {
@@ -343,7 +358,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.9.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.9.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.9.apk",
           "sha256": "b26bd116457bcf3dc7dee692f6049d09b8992a0954ed925c8a362facde4f65e4"
         },
         {
@@ -351,7 +366,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.8.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.8.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.8.apk",
           "sha256": "42f74933fb12063fe7bf5b3ef8970fde6b404db3e003a7d81f886184f9e2e79c"
         },
         {
@@ -359,7 +374,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.7.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.7.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.7.apk",
           "sha256": "9bcdfe3d20b7285e8730586ae358de8fceb951cf5abbe6870692a5615b218371"
         },
         {
@@ -367,7 +382,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.6.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.6.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.6.apk",
           "sha256": "05c5ead2ec168b348f5f4d8e0fae40a0179a1e6345d1fa1f1a1bf64e95c894ae"
         },
         {
@@ -375,7 +390,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.5.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.5.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.5.apk",
           "sha256": "e7560547e34f4134f9aa19c7d8295abe465efa118162c6d43f90573d1e9c9f89"
         },
         {
@@ -383,7 +398,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.4.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.4.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.4.apk",
           "sha256": "90f0bfd2485074e4ae79bcd272c8d06e742358082a19988b57cdc5960d98efb0"
         },
         {
@@ -391,7 +406,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.3.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.3.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.3.apk",
           "sha256": "54940b5077168347b9bd7ef1065be0eba35e12a3bbe54a3f238ed291a2c4a1e3"
         },
         {
@@ -399,7 +414,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.2.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.2.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.2.apk",
           "sha256": "2d60a7b466dc8dd8238b163d5b328258ca3f163f4c77e6891dbb488be5eef545"
         },
         {
@@ -407,7 +422,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.1.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.1.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.1.apk",
           "sha256": "a41ab40a9621a731d838eee54f14be1b5c777d271dd92dcae4aab9fc57c29445"
         },
         {
@@ -415,7 +430,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v7.0.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v7.0.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v7.0.apk",
           "sha256": "dfcc18861a7d8a3775865ce06b562772c8378ec8a5694211296e9c86ecb20e53"
         },
         {
@@ -423,7 +438,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.9.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.9.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.9.apk",
           "sha256": "596db1bf3186284b4d850eecf2d9f21e80104790c80e331fa729f260c55321df"
         },
         {
@@ -431,7 +446,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.8.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.8.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.8.apk",
           "sha256": "7e837b38d87f57bb04844914839696ead778e87271309dfc1d517fba1986c638"
         },
         {
@@ -439,7 +454,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.7.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.7.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.7.apk",
           "sha256": "94d632958d3e3231074d18a37deb78698b09c553f3987d39eb42ebf040c837ee"
         },
         {
@@ -447,7 +462,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.6.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.6.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.6.apk",
           "sha256": "c0f9c75bae337292cacc39de1dbbd098587b0a483953cfae6ec474eac0999198"
         },
         {
@@ -455,7 +470,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.5.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.5.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.5.apk",
           "sha256": "4b723f1d4fdd3f866f5d303fc9d514ca53dbb479577d44bc3b3217c13c80f504"
         },
         {
@@ -463,7 +478,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.4.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.4.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.4.apk",
           "sha256": "1b271bd3654a299860ad21004e97971a2065719b1eb4b3832d19f62007915255"
         },
         {
@@ -471,7 +486,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.3.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.3.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.3.apk",
           "sha256": "a0efe026d0cc700fa8dfe2f0d29bff3d3325c4c6e8f317227210b587787d1dde"
         },
         {
@@ -479,7 +494,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.2.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.2.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.2.apk",
           "sha256": "aa1c2bedf651fea8df2806dd5e35b013c29450ae6526bb39e7e4d0bc1255db3e"
         },
         {
@@ -487,7 +502,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.1.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.1.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.1.apk",
           "sha256": "49bf1d60a800ada194f070091cce9b9e130552b1e626157e8fc68749f4d0e1ae"
         },
         {
@@ -495,7 +510,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v6.0.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v6.0.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v6.0.apk",
           "sha256": "5c143444e717d5a75acbd0d9a744b46fa41dc1171c7eb31c09ce9066ef2f0f94"
         },
         {
@@ -503,7 +518,7 @@
           "date": "",
           "size": "",
           "file": "com.yahya.apkeditor.pro-v5.9.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.9.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v5.9.apk",
           "sha256": "8886e8796ef9144bf82d2e43087661586139934b4a0ab2578f6955f6c3b2c170"
         },
         {
@@ -511,7 +526,7 @@
           "date": "",
           "size": "",
           "file": "com.yahya.apkeditor.pro-v5.8.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.8.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v5.8.apk",
           "sha256": "d22a210365f9b90d3028d9535b7a5aca905de33447ad17e40bc6b829e68ceb79"
         },
         {
@@ -519,7 +534,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v5.7.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.7.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v5.7.apk",
           "sha256": "c07c90e542f03743a9427799a0f354327d49eaba3fa257305aabd792f53bd902"
         },
         {
@@ -527,7 +542,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v5.6.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.6.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v5.6.apk",
           "sha256": "cd82725aa2c4ae81198fc6cc96960cd078ff183476788b597258a6c56dc2a1cd"
         },
         {
@@ -535,7 +550,7 @@
           "date": "",
           "size": "1.6 MB",
           "file": "com.yahya.apkeditor.pro-v5.5.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-v5.5.apk",
+          "url": "apps/com.yahya.apkeditor.pro-v5.5.apk",
           "sha256": "eadc703f2e8e27a06086a70653b1d7eb82bd372053cca12d6e522a1474fc0129"
         },
         {
@@ -543,7 +558,7 @@
           "date": "2026-11-29",
           "size": "3.3 MB",
           "file": "com.yahya.apkeditor.pro-latest.apk",
-          "url": "apps\/com.yahya.apkeditor.pro-latest.apk",
+          "url": "apps/com.yahya.apkeditor.pro-latest.apk",
           "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7"
         }
       ]
@@ -561,7 +576,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-app912681-1796246987238.png",
+      "icon": "assets/uploads/com-yahya-app912681-1796246987238.png",
       "iconClass": "icon-cyan",
       "description": "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
       "features": [
@@ -570,7 +585,7 @@
         "تركيز باللمس",
         "فلاتر ومحرر صور وفيديو"
       ],
-      "download": "apps\/com.yahya.app912681-v1.1-fixed.apk",
+      "download": "apps/com.yahya.app912681-v1.1-fixed.apk",
       "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
       "screenshots": [],
       "updatedAt": "2026-12-03",
@@ -583,7 +598,7 @@
           "date": "2026-11-23",
           "size": "48 KB",
           "file": "com.yahya.app912681-v1.1-fixed.apk",
-          "url": "apps\/com.yahya.app912681-v1.1-fixed.apk",
+          "url": "apps/com.yahya.app912681-v1.1-fixed.apk",
           "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f"
         }
       ]
@@ -601,18 +616,18 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app358657.jpg",
+      "icon": "assets/uploads/com.yahya.app358657.jpg",
       "iconClass": "icon-cyan",
       "description": "آلة حاسبة معتبرة خفيفة جميلة",
       "features": [
         "آلة حاسبة معتبرة خفيفة جميلة"
       ],
-      "download": "apps\/com.yahya.app358657-v1.0.apk",
+      "download": "apps/com.yahya.app358657-v1.0.apk",
       "sha256": "b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app358657-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app358657-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app358657-3.jpg"
+        "assets/uploads/screens/com.yahya.app358657-1.jpg",
+        "assets/uploads/screens/com.yahya.app358657-2.jpg",
+        "assets/uploads/screens/com.yahya.app358657-3.jpg"
       ],
       "updatedAt": "2026-11-19",
       "external": "",
@@ -624,7 +639,7 @@
           "date": "2026-11-19",
           "size": "3.3 MB",
           "file": "com.yahya.app358657-v1.0.apk",
-          "url": "apps\/com.yahya.app358657-v1.0.apk",
+          "url": "apps/com.yahya.app358657-v1.0.apk",
           "sha256": "b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4"
         }
       ]
@@ -642,18 +657,18 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-app932375-1796240079261.png",
+      "icon": "assets/uploads/com-yahya-app932375-1796240079261.png",
       "iconClass": "icon-cyan",
       "description": "كيبورد  برتقالي👑👑👑👑👑",
       "features": [
         "كيبورد  برتقالي👑👑👑👑👑"
       ],
-      "download": "apps\/com.yahya.app932375-v1.0.apk",
+      "download": "apps/com.yahya.app932375-v1.0.apk",
       "sha256": "33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app932375-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app932375-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app932375-3.jpg"
+        "assets/uploads/screens/com.yahya.app932375-1.jpg",
+        "assets/uploads/screens/com.yahya.app932375-2.jpg",
+        "assets/uploads/screens/com.yahya.app932375-3.jpg"
       ],
       "updatedAt": "2026-12-02",
       "external": "",
@@ -665,7 +680,7 @@
           "date": "2026-11-18",
           "size": "14.2 MB",
           "file": "com.yahya.app932375-v1.0.apk",
-          "url": "apps\/com.yahya.app932375-v1.0.apk",
+          "url": "apps/com.yahya.app932375-v1.0.apk",
           "sha256": "33ac0634de6716e2490c0c5e632730e91f4edb71d3fdd0a5003854bfe2f7fb2e"
         }
       ]
@@ -683,17 +698,17 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app482165.jpg",
+      "icon": "assets/uploads/com.yahya.app482165.jpg",
       "iconClass": "icon-cyan",
       "description": "متصفح  كروم  2",
       "features": [
         "متصفح  كروم  2"
       ],
-      "download": "apps\/com.yahya.app482165-v1.0.apk",
+      "download": "apps/com.yahya.app482165-v1.0.apk",
       "sha256": "be148c369a42c8432ac441af126505fe34a8df77dc71214d8055031299e3415c",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app482165-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app482165-2.jpg"
+        "assets/uploads/screens/com.yahya.app482165-1.jpg",
+        "assets/uploads/screens/com.yahya.app482165-2.jpg"
       ],
       "updatedAt": "2026-11-18",
       "external": "",
@@ -705,7 +720,7 @@
           "date": "2026-11-18",
           "size": "3.3 MB",
           "file": "com.yahya.app482165-v1.0.apk",
-          "url": "apps\/com.yahya.app482165-v1.0.apk",
+          "url": "apps/com.yahya.app482165-v1.0.apk",
           "sha256": "be148c369a42c8432ac441af126505fe34a8df77dc71214d8055031299e3415c"
         }
       ]
@@ -723,18 +738,18 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app243086.jpg",
+      "icon": "assets/uploads/com.yahya.app243086.jpg",
       "iconClass": "icon-cyan",
       "description": "يكشف لك مكان الدوال للتطبيقات",
       "features": [
         "يكشف لك مكان الدوال للتطبيقات"
       ],
-      "download": "apps\/com.yahya.app243086-v1.0.apk",
+      "download": "apps/com.yahya.app243086-v1.0.apk",
       "sha256": "0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app243086-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app243086-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app243086-3.jpg"
+        "assets/uploads/screens/com.yahya.app243086-1.jpg",
+        "assets/uploads/screens/com.yahya.app243086-2.jpg",
+        "assets/uploads/screens/com.yahya.app243086-3.jpg"
       ],
       "updatedAt": "2026-11-18",
       "external": "",
@@ -746,7 +761,7 @@
           "date": "2026-11-18",
           "size": "24 KB",
           "file": "com.yahya.app243086-v1.0.apk",
-          "url": "apps\/com.yahya.app243086-v1.0.apk",
+          "url": "apps/com.yahya.app243086-v1.0.apk",
           "sha256": "0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026"
         }
       ]
@@ -762,20 +777,20 @@
       "size": "14.2 MB",
       "sizeBytes": 14908043,
       "platform": "Android 6.0+",
-      "languages": "عربي \/ English",
+      "languages": "عربي / English",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-royalkeyboard-1796247294752.png",
+      "icon": "assets/uploads/com-yahya-royalkeyboard-1796247294752.png",
       "iconClass": "icon-violet",
       "description": "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅",
       "features": [
         "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅"
       ],
-      "download": "apps\/com.yahya.royalkeyboard-v6.1.apk",
+      "download": "apps/com.yahya.royalkeyboard-v6.1.apk",
       "sha256": "aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.royalkeyboard-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.royalkeyboard-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.royalkeyboard-3.jpg"
+        "assets/uploads/screens/com.yahya.royalkeyboard-1.jpg",
+        "assets/uploads/screens/com.yahya.royalkeyboard-2.jpg",
+        "assets/uploads/screens/com.yahya.royalkeyboard-3.jpg"
       ],
       "updatedAt": "2026-12-03",
       "external": "",
@@ -787,7 +802,7 @@
           "date": "2026-11-18",
           "size": "14.2 MB",
           "file": "com.yahya.royalkeyboard-v6.1.apk",
-          "url": "apps\/com.yahya.royalkeyboard-v6.1.apk",
+          "url": "apps/com.yahya.royalkeyboard-v6.1.apk",
           "sha256": "aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e"
         },
         {
@@ -795,7 +810,7 @@
           "date": "2026-11-18",
           "size": "14.2 MB",
           "file": "com.yahya.royalkeyboard-v4.1.apk",
-          "url": "apps\/com.yahya.royalkeyboard-v4.1.apk",
+          "url": "apps/com.yahya.royalkeyboard-v4.1.apk",
           "sha256": "79ebc539203bde244eceb96c26d99b906db7f28a24987d6b79f08b64da8059d9"
         }
       ]
@@ -813,18 +828,18 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app324196.png",
+      "icon": "assets/uploads/com.yahya.app324196.png",
       "iconClass": "icon-cyan",
       "description": "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق",
       "features": [
         "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق"
       ],
-      "download": "apps\/com.yahya.app324196-v1.0.apk",
+      "download": "apps/com.yahya.app324196-v1.0.apk",
       "sha256": "4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app324196-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app324196-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app324196-3.jpg"
+        "assets/uploads/screens/com.yahya.app324196-1.jpg",
+        "assets/uploads/screens/com.yahya.app324196-2.jpg",
+        "assets/uploads/screens/com.yahya.app324196-3.jpg"
       ],
       "updatedAt": "2026-11-17",
       "external": "",
@@ -836,7 +851,7 @@
           "date": "2026-11-17",
           "size": "14.5 MB",
           "file": "com.yahya.app324196-v1.0.apk",
-          "url": "apps\/com.yahya.app324196-v1.0.apk",
+          "url": "apps/com.yahya.app324196-v1.0.apk",
           "sha256": "4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58"
         }
       ]
@@ -854,18 +869,18 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-khayal-1796248736630.png",
+      "icon": "assets/uploads/com-yahya-khayal-1796248736630.png",
       "iconClass": "icon-cyan",
       "description": "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي",
       "features": [
         "يعمل لتعديل الصور   عبر الذكاء الاصطناعي  وكمان  يدوي"
       ],
-      "download": "apps\/com.yahya.khayal-v0.7.2.apk",
+      "download": "apps/com.yahya.khayal-v0.7.2.apk",
       "sha256": "76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.khayal-1795072816328-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.khayal-1795072816328-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.khayal-1795072816328-3.jpg"
+        "assets/uploads/screens/com.yahya.khayal-1795072816328-1.jpg",
+        "assets/uploads/screens/com.yahya.khayal-1795072816328-2.jpg",
+        "assets/uploads/screens/com.yahya.khayal-1795072816328-3.jpg"
       ],
       "updatedAt": "2026-12-03",
       "external": "",
@@ -877,7 +892,7 @@
           "date": "2026-11-17",
           "size": "21.8 MB",
           "file": "com.yahya.khayal-v0.7.2.apk",
-          "url": "apps\/com.yahya.khayal-v0.7.2.apk",
+          "url": "apps/com.yahya.khayal-v0.7.2.apk",
           "sha256": "76b9027967ef193db6c702a2f6f8e22533a71049db92dc7adf206a3f40617608"
         }
       ]
@@ -895,18 +910,18 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com.yahya.app629650.png",
+      "icon": "assets/uploads/com.yahya.app629650.png",
       "iconClass": "icon-cyan",
       "description": "ينسخ ويشارك التطبيقات ويثبت APK",
       "features": [
         "ينسخ ويشارك التطبيقات ويثبت APK"
       ],
-      "download": "apps\/com.yahya.app629650-v1.0.apk",
+      "download": "apps/com.yahya.app629650-v1.0.apk",
       "sha256": "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d",
       "screenshots": [
-        "assets\/uploads\/screens\/com.yahya.app629650-1795012581487-1.jpg",
-        "assets\/uploads\/screens\/com.yahya.app629650-1795012581487-2.jpg",
-        "assets\/uploads\/screens\/com.yahya.app629650-1795012581487-3.jpg"
+        "assets/uploads/screens/com.yahya.app629650-1795012581487-1.jpg",
+        "assets/uploads/screens/com.yahya.app629650-1795012581487-2.jpg",
+        "assets/uploads/screens/com.yahya.app629650-1795012581487-3.jpg"
       ],
       "updatedAt": "2026-11-18",
       "external": "",
@@ -918,7 +933,7 @@
           "date": "2026-11-18",
           "size": "165 KB",
           "file": "com.yahya.app629650-v1.0.apk",
-          "url": "apps\/com.yahya.app629650-v1.0.apk",
+          "url": "apps/com.yahya.app629650-v1.0.apk",
           "sha256": "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d"
         }
       ]
@@ -936,22 +951,22 @@
       "platform": "Android 4.4+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-app755963-1796248417816.png",
+      "icon": "assets/uploads/com-yahya-app755963-1796248417816.png",
       "iconClass": "icon-gold",
       "description": "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.",
       "features": [
         "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة",
         "مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها"
       ],
-      "download": "apps\/NoorAlFajr-v1.3.4.apk",
+      "download": "apps/NoorAlFajr-v1.3.4.apk",
       "sha256": "ca449bfdec6f573850a8613833c93576892f7eeec8c7a977f3425e0c3c9c2a24",
       "screenshots": [
-        "assets\/uploads\/screens\/-1795071776331-1.jpg",
-        "assets\/uploads\/screens\/-1795071776331-2.jpg",
-        "assets\/uploads\/screens\/-1795071776331-3.jpg"
+        "assets/uploads/screens/-1795071776331-1.jpg",
+        "assets/uploads/screens/-1795071776331-2.jpg",
+        "assets/uploads/screens/-1795071776331-3.jpg"
       ],
       "updatedAt": "2026-12-03",
-      "external": "https:\/\/ehea1973com-star.github.io\/apps\/NoorAlFajr-v1.3.4.apk",
+      "external": "https://ehea1973com-star.github.io/apps/NoorAlFajr-v1.3.4.apk",
       "type": "APK",
       "activation": null,
       "releases": [
@@ -960,7 +975,7 @@
           "date": "2026-11-29",
           "size": "10.2 MB",
           "file": "NoorAlFajr-v1.3.4.apk",
-          "url": "apps\/NoorAlFajr-v1.3.4.apk",
+          "url": "apps/NoorAlFajr-v1.3.4.apk",
           "sha256": "ca449bfdec6f573850a8613833c93576892f7eeec8c7a977f3425e0c3c9c2a24"
         },
         {
@@ -968,7 +983,7 @@
           "date": "2026-11-24",
           "size": "10.6 MB",
           "file": "NoorAlFajr-v1.3.3.apk",
-          "url": "apps\/NoorAlFajr-v1.3.3.apk",
+          "url": "apps/NoorAlFajr-v1.3.3.apk",
           "sha256": "c68a66dde6d85eaa50a26b24c3a5d09dbb7a7dbc0c109120ce46d534b8b307c0"
         },
         {
@@ -976,7 +991,7 @@
           "date": "2026-11-24",
           "size": "10.6 MB",
           "file": "NoorAlFajr-v1.3.2.apk",
-          "url": "apps\/NoorAlFajr-v1.3.2.apk",
+          "url": "apps/NoorAlFajr-v1.3.2.apk",
           "sha256": "c428d8b80e10e6d99a70efa1b8093e4f7fed12fd298c56a7a2ffbdcbf8c0e135"
         },
         {
@@ -984,7 +999,7 @@
           "date": "2026-11-17",
           "size": "10.6 MB",
           "file": "NoorAlFajr-v1.3.1.apk",
-          "url": "apps\/NoorAlFajr-v1.3.1.apk",
+          "url": "apps/NoorAlFajr-v1.3.1.apk",
           "sha256": "702d048bfb939d103c0054d651afdf84b0bdcd54ff988ac76461d0c0ae49f291"
         }
       ]
@@ -1000,21 +1015,21 @@
       "size": "3.9 MB",
       "sizeBytes": 0,
       "platform": "Android 8.0+",
-      "languages": "عربي \/ English",
+      "languages": "عربي / English",
       "price": "مجاني",
-      "icon": "assets\/icons\/manager.svg",
+      "icon": "assets/icons/manager.svg",
       "iconClass": "icon-violet",
       "description": "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
       "features": [
         "أدوات إدارة وتشخيص متقدمة للأجهزة",
         "مع واجهة تقنية موجهة للمستخدم المتقدم"
       ],
-      "download": "apps\/YahyaManager2-v2.0.0-release.apk",
+      "download": "apps/YahyaManager2-v2.0.0-release.apk",
       "sha256": "fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
       "screenshots": [
-        "assets\/uploads\/screens\/yahya-manager-2-1795071957577-1.jpg",
-        "assets\/uploads\/screens\/yahya-manager-2-1795071957577-2.jpg",
-        "assets\/uploads\/screens\/yahya-manager-2-1795071957577-3.jpg"
+        "assets/uploads/screens/yahya-manager-2-1795071957577-1.jpg",
+        "assets/uploads/screens/yahya-manager-2-1795071957577-2.jpg",
+        "assets/uploads/screens/yahya-manager-2-1795071957577-3.jpg"
       ],
       "updatedAt": "2026-11-19",
       "external": "",
@@ -1026,7 +1041,7 @@
           "date": "2026-11-17",
           "size": "3.9 MB",
           "file": "YahyaManager2-v2.0.0-release.apk",
-          "url": "apps\/YahyaManager2-v2.0.0-release.apk",
+          "url": "apps/YahyaManager2-v2.0.0-release.apk",
           "sha256": "fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629"
         }
       ]
@@ -1044,18 +1059,18 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/icons\/repair.svg",
+      "icon": "assets/icons/repair.svg",
       "iconClass": "icon-rose",
       "description": "تطبيق إصلاح وبث مباشر مستقل، مع محادثة داخل الفيديو وتحسينات اتصال TURN.",
       "features": [
         "تطبيق إصلاح وبث مباشر مستقل",
         "مع محادثة داخل الفيديو وتحسينات اتصال TURN"
       ],
-      "download": "apps\/Yahya-1.6.1.apk",
+      "download": "apps/Yahya-1.6.1.apk",
       "sha256": "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16",
       "screenshots": [
-        "assets\/uploads\/screens\/yahya-repairlive-1795072156910-1.jpg",
-        "assets\/uploads\/screens\/yahya-repairlive-1795072156910-2.jpg"
+        "assets/uploads/screens/yahya-repairlive-1795072156910-1.jpg",
+        "assets/uploads/screens/yahya-repairlive-1795072156910-2.jpg"
       ],
       "updatedAt": "2026-11-19",
       "type": "APK",
@@ -1066,7 +1081,7 @@
           "date": "2026-11-19",
           "size": "13.4 MB",
           "file": "Yahya-1.6.1.apk",
-          "url": "apps\/Yahya-1.6.1.apk",
+          "url": "apps/Yahya-1.6.1.apk",
           "sha256": "92be290afc7c45753b862151444e968c77d977a740e2da6b4aa577d4a1c8bb16"
         }
       ]
@@ -1082,9 +1097,9 @@
       "size": "7.2 MB",
       "sizeBytes": 0,
       "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
+      "languages": "عربي / English",
       "price": "مجاني",
-      "icon": "assets\/icons\/shield.svg",
+      "icon": "assets/icons/shield.svg",
       "iconClass": "icon-green",
       "description": "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.",
       "features": [
@@ -1093,12 +1108,12 @@
         "دليل تفاعلي",
         "وسبعة أيقونات للشاشة الرئيسية"
       ],
-      "download": "apps\/YahyaShield-v2.0-system.apk",
+      "download": "apps/YahyaShield-v2.0-system.apk",
       "sha256": "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
       "screenshots": [
-        "assets\/uploads\/screens\/yahya-shield-1795072462893-1.jpg",
-        "assets\/uploads\/screens\/yahya-shield-1795072462893-2.jpg",
-        "assets\/uploads\/screens\/yahya-shield-1795072462893-3.jpg"
+        "assets/uploads/screens/yahya-shield-1795072462893-1.jpg",
+        "assets/uploads/screens/yahya-shield-1795072462893-2.jpg",
+        "assets/uploads/screens/yahya-shield-1795072462893-3.jpg"
       ],
       "updatedAt": "2026-11-19",
       "external": "",
@@ -1110,7 +1125,7 @@
           "date": "2026-11-17",
           "size": "7.2 MB",
           "file": "YahyaShield-v2.0-system.apk",
-          "url": "apps\/YahyaShield-v2.0-system.apk",
+          "url": "apps/YahyaShield-v2.0-system.apk",
           "sha256": "d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412"
         }
       ]
@@ -1126,9 +1141,9 @@
       "size": "7.2 MB",
       "sizeBytes": 0,
       "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
+      "languages": "عربي / English",
       "price": "مجاني",
-      "icon": "assets\/icons\/account.svg",
+      "icon": "assets/icons/account.svg",
       "iconClass": "icon-blue",
       "description": "دليل استعادة وحماية الحسابات: خطوات استعادة منظمة، قائمة تحقق للمصادقة الثنائية، نصائح أمان، دليل أوفلاين.",
       "features": [
@@ -1137,12 +1152,12 @@
         "نصائح أمان",
         "دليل أوفلاين"
       ],
-      "download": "apps\/YahyaAccountHelp-v2.0-system.apk",
+      "download": "apps/YahyaAccountHelp-v2.0-system.apk",
       "sha256": "8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7",
       "screenshots": [
-        "assets\/uploads\/screens\/yahya-account-help-1795072643703-1.jpg",
-        "assets\/uploads\/screens\/yahya-account-help-1795072643703-2.jpg",
-        "assets\/uploads\/screens\/yahya-account-help-1795072643703-3.jpg"
+        "assets/uploads/screens/yahya-account-help-1795072643703-1.jpg",
+        "assets/uploads/screens/yahya-account-help-1795072643703-2.jpg",
+        "assets/uploads/screens/yahya-account-help-1795072643703-3.jpg"
       ],
       "updatedAt": "2026-11-19",
       "external": "",
@@ -1154,7 +1169,7 @@
           "date": "2026-11-18",
           "size": "7.2 MB",
           "file": "YahyaAccountHelp-v2.0-system.apk",
-          "url": "apps\/YahyaAccountHelp-v2.0-system.apk",
+          "url": "apps/YahyaAccountHelp-v2.0-system.apk",
           "sha256": "8f9748a7ddb492570b386feb99b6195f03954f9a9b7716bb1dc09c64292fb8f7"
         }
       ]
@@ -1172,14 +1187,14 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-ehyahmza-apkbridge-1796240725751.png",
+      "icon": "assets/uploads/com-ehyahmza-apkbridge-1796240725751.png",
       "iconClass": "icon-cyan",
-      "description": "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256، وجسر تبادل عبر GitHub (inbox\/outbox) مع تثبيت بعد الموافقة.",
+      "description": "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256، وجسر تبادل عبر GitHub (inbox/outbox) مع تثبيت بعد الموافقة.",
       "features": [
         "خزنة ونسخ احتياطي واسترجاع ومشاركة ملفات APK مع بصمة SHA-256",
-        "وجسر تبادل عبر GitHub (inbox\/outbox) مع تثبيت بعد الموافقة"
+        "وجسر تبادل عبر GitHub (inbox/outbox) مع تثبيت بعد الموافقة"
       ],
-      "download": "apps\/com.ehyahmza.apkbridge-v1.0.apk",
+      "download": "apps/com.ehyahmza.apkbridge-v1.0.apk",
       "sha256": "18105300c352021937f5c3d2b1609658da6d632df8e2d7f30cb788f5095e6b99",
       "screenshots": [],
       "updatedAt": "2026-12-02",
@@ -1192,7 +1207,7 @@
           "date": "2026-11-19",
           "size": "165 KB",
           "file": "com.ehyahmza.apkbridge-v1.0.apk",
-          "url": "apps\/com.ehyahmza.apkbridge-v1.0.apk",
+          "url": "apps/com.ehyahmza.apkbridge-v1.0.apk",
           "sha256": "18105300c352021937f5c3d2b1609658da6d632df8e2d7f30cb788f5095e6b99"
         }
       ]
@@ -1208,9 +1223,9 @@
       "size": "65 KB",
       "sizeBytes": 66079,
       "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
+      "languages": "عربي / English",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-ehyahmza-supercalc-1796248007638.png",
+      "icon": "assets/uploads/com-ehyahmza-supercalc-1796248007638.png",
       "iconClass": "icon-cyan",
       "description": "حاسبة شاملة بخمس واجهات: أساسية، علمية، مبرمج، مالية وحياة، ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة.",
       "features": [
@@ -1218,12 +1233,12 @@
         "مالية وحياة",
         "ومحولات لكل الوحدات بتحكم مباشر مع بحث وسجل وثيمات ونغمات لمس وإعدادات وزر مشاركة"
       ],
-      "download": "apps\/com.ehyahmza.supercalc-v1.0.apk",
+      "download": "apps/com.ehyahmza.supercalc-v1.0.apk",
       "sha256": "79f1cf369427c01be2dcbbafb9a2d95163e3a456ea2dd98c2587991ce231683b",
       "screenshots": [
-        "assets\/uploads\/screens\/com.ehyahmza.supercalc-1795124521120-1.jpg",
-        "assets\/uploads\/screens\/com.ehyahmza.supercalc-1795124521120-2.jpg",
-        "assets\/uploads\/screens\/com.ehyahmza.supercalc-1795124521120-3.jpg"
+        "assets/uploads/screens/com.ehyahmza.supercalc-1795124521120-1.jpg",
+        "assets/uploads/screens/com.ehyahmza.supercalc-1795124521120-2.jpg",
+        "assets/uploads/screens/com.ehyahmza.supercalc-1795124521120-3.jpg"
       ],
       "updatedAt": "2026-12-03",
       "external": "",
@@ -1235,7 +1250,7 @@
           "date": "2026-11-20",
           "size": "65 KB",
           "file": "com.ehyahmza.supercalc-v1.0.apk",
-          "url": "apps\/com.ehyahmza.supercalc-v1.0.apk",
+          "url": "apps/com.ehyahmza.supercalc-v1.0.apk",
           "sha256": "79f1cf369427c01be2dcbbafb9a2d95163e3a456ea2dd98c2587991ce231683b"
         }
       ]
@@ -1253,7 +1268,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-studio-1796247585683.png",
+      "icon": "assets/uploads/com-yahya-studio-1796247585683.png",
       "iconClass": "icon-cyan",
       "description": "استوديو يحيى: محرر فيديو وصور وصوت، قوالب جاهزة، ضاغط فيديو، ثيمات خشبية وبلورية، وحفظ مباشر في المعرض.",
       "features": [
@@ -1263,7 +1278,7 @@
         "ثيمات خشبية وبلورية",
         "وحفظ مباشر في المعرض"
       ],
-      "download": "apps\/com.yahya.studio-v1.0.66.apk",
+      "download": "apps/com.yahya.studio-v1.0.66.apk",
       "sha256": "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec",
       "screenshots": [],
       "updatedAt": "2026-12-03",
@@ -1276,7 +1291,7 @@
           "date": "",
           "size": "1.3 MB",
           "file": "com.yahya.studio-v1.0.66.apk",
-          "url": "apps\/com.yahya.studio-v1.0.66.apk",
+          "url": "apps/com.yahya.studio-v1.0.66.apk",
           "sha256": "5dc2139f697f900ff0cd361ae1b2d81958c8b96f1aa610b2b4bdbffa45b111ec"
         }
       ]
@@ -1292,16 +1307,16 @@
       "size": "117 KB",
       "sizeBytes": 0,
       "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
+      "languages": "عربي / English",
       "price": "25$",
-      "icon": "assets\/icons\/detective.svg",
+      "icon": "assets/icons/detective.svg",
       "iconClass": "icon-cyan",
-      "description": "أداة تشخيص هواتف أوفلاين: USB\/OTG، الحساسات، الصوت، Fastboot، وموسوعة 31 عطلًا بمخططات داخلية تفاعلية.",
+      "description": "أداة تشخيص هواتف أوفلاين: USB/OTG، الحساسات، الصوت، Fastboot، وموسوعة 31 عطلًا بمخططات داخلية تفاعلية.",
       "features": [
-        "أداة تشخيص هواتف أوفلاين: USB\/OTG",
+        "أداة تشخيص هواتف أوفلاين: USB/OTG",
         "وموسوعة 31 عطلًا بمخططات داخلية تفاعلية"
       ],
-      "download": "apps\/SmartPhoneDetective-v1.3.1.apk",
+      "download": "apps/SmartPhoneDetective-v1.3.1.apk",
       "sha256": "346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa",
       "screenshots": [],
       "updatedAt": "2026-11-17",
@@ -1309,7 +1324,7 @@
       "type": "APK",
       "activation": {
         "price": 25,
-        "whatsapp": "https:\/\/wa.me\/963935150431",
+        "whatsapp": "https://wa.me/963935150431",
         "note": "بعد التثبيت افتح التطبيق، انسخ كود الجهاز، ثم أرسله عبر واتساب لطلب كود التفعيل."
       },
       "releases": [
@@ -1318,7 +1333,7 @@
           "date": "2026-11-17",
           "size": "117 KB",
           "file": "SmartPhoneDetective-v1.3.1.apk",
-          "url": "apps\/SmartPhoneDetective-v1.3.1.apk",
+          "url": "apps/SmartPhoneDetective-v1.3.1.apk",
           "sha256": "346701fc46b431bcb119de417f83ef73baeb39037e24cce8f5c6bbfba88c45fa"
         },
         {
@@ -1326,7 +1341,7 @@
           "date": "2026-11-17",
           "size": "109 KB",
           "file": "SmartPhoneDetective-v1.3.0.apk",
-          "url": "apps\/SmartPhoneDetective-v1.3.0.apk",
+          "url": "apps/SmartPhoneDetective-v1.3.0.apk",
           "sha256": "a64a74907cfba15272fc2ee32a10644e151b1aef050afdff081f98b33b423527"
         }
       ]
@@ -1342,9 +1357,9 @@
       "size": "7.3 MB",
       "sizeBytes": 0,
       "platform": "Android 5.0+",
-      "languages": "عربي \/ English",
+      "languages": "عربي / English",
       "price": "مجاني",
-      "icon": "assets\/icons\/games.svg",
+      "icon": "assets/icons/games.svg",
       "iconClass": "icon-cyan",
       "description": "تطبيق شحن الألعاب بواجهة عربية واضحة، رابط واتساب مباشر، دليل أوفلاين، خلفيات، ومضاهاة بصمة اختيارية مع سبعة لانشرات.",
       "features": [
@@ -1353,11 +1368,11 @@
         "دليل أوفلاين",
         "ومضاهاة بصمة اختيارية مع سبعة لانشرات"
       ],
-      "download": "apps\/YahyaGamesTopup-v2.0-system.apk",
+      "download": "apps/YahyaGamesTopup-v2.0-system.apk",
       "sha256": "3c3f600d73ffd69c006b5d5c237f72a998e4d058a0a25b575623f81e829341a2",
       "screenshots": [],
       "updatedAt": "2026-11-17",
-      "external": "https:\/\/wa.me\/963935150431",
+      "external": "https://wa.me/963935150431",
       "type": "APK",
       "activation": null,
       "releases": [
@@ -1366,7 +1381,7 @@
           "date": "2026-11-17",
           "size": "7.3 MB",
           "file": "YahyaGamesTopup-v2.0-system.apk",
-          "url": "apps\/YahyaGamesTopup-v2.0-system.apk",
+          "url": "apps/YahyaGamesTopup-v2.0-system.apk",
           "sha256": "3c3f600d73ffd69c006b5d5c237f72a998e4d058a0a25b575623f81e829341a2"
         }
       ]
@@ -1384,14 +1399,14 @@
       "platform": "Magisk",
       "languages": "3 تطبيقات",
       "price": "مجاني",
-      "icon": "assets\/icons\/system.svg",
+      "icon": "assets/icons/system.svg",
       "iconClass": "icon-cyan",
-      "description": "وحدة Magisk لتثبيت التطبيقات الثلاثة في \/system\/priv-app مع صلاحيات صحيحة ودليل تحديث. مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا.",
+      "description": "وحدة Magisk لتثبيت التطبيقات الثلاثة في /system/priv-app مع صلاحيات صحيحة ودليل تحديث. مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا.",
       "features": [
-        "وحدة Magisk لتثبيت التطبيقات الثلاثة في \/system\/priv-app مع صلاحيات صحيحة ودليل تحديث",
+        "وحدة Magisk لتثبيت التطبيقات الثلاثة في /system/priv-app مع صلاحيات صحيحة ودليل تحديث",
         "مخصصة للأجهزة التي تدعم Magisk أو ROM مخصصًا"
       ],
-      "download": "apps\/YahyaApps-System-v2.0-Magisk.zip",
+      "download": "apps/YahyaApps-System-v2.0-Magisk.zip",
       "sha256": "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
       "screenshots": [],
       "updatedAt": "2026-11-17",
@@ -1404,7 +1419,7 @@
           "date": "2026-11-17",
           "size": "22 MB",
           "file": "YahyaApps-System-v2.0-Magisk.zip",
-          "url": "apps\/YahyaApps-System-v2.0-Magisk.zip",
+          "url": "apps/YahyaApps-System-v2.0-Magisk.zip",
           "sha256": "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474"
         }
       ]
