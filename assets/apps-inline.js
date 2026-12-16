@@ -1,36 +1,56 @@
 const appsData = [
   {
-    "id": "app-com.yahya.videoplayerpro",
-    "name": "Yahya Pro Video Player",
+    "id": "yahya-4k-player-pro",
+    "name": "Yahya Player Pro 4K",
+    "version": "1.4",
+    "size": "2.7 MB",
+    "icon": "assets/icons/system.svg",
+    "shortDesc": "مشغل فيديو/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت/",
+    "fullDesc": "مشغل فيديو/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت/بيس/محاكاة صوتية، وتبديل وضع العرض.\n\nالمميزات:\n- Media3 ExoPlayer + DASH/HLS\n- مسح تلقائي للفيديو والصوت\n- سرعة تشغيل ومعادل صوت/بيس\n- واجهة داكنة زجاجية\n- فتح ملفات خارجية\n\nالمنصة: Android 5.0+\n\nاللغات: العربية\n\nالسعر: مجاني\n\nSHA-256: e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29",
+    "downloadUrl": "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
+    "category": "tools",
+    "package": "com.ehyaalhmza.pro_apk",
+    "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29",
+    "featured": "",
+    "screenshots": [],
+    "oldVersions": [
+      {
+        "ver": "1.1",
+        "date": "2026-12-15",
+        "size": "2.7 MB",
+        "url": "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
+        "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29"
+      }
+    ]
+  },
+  {
+    "id": "yahya-video-player-pro",
+    "name": "مشغل يحيى برو",
     "version": "3.1",
     "size": "3.1 MB",
-    "icon": "assets/uploads/com.yahya.videoplayerpro-1797337390369.png",
-    "shortDesc": "مشغل فيديو برو يدعم كل الصيغ ويدعم أكثر من لغة",
-    "fullDesc": "مشغل فيديو برو يدعم كل الصيغ ويدعم أكثر من لغة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
+    "icon": "assets/icons/system.svg",
+    "shortDesc": "مشغل فيديو قوي وسريع يدعم HLS/DASH (m3u8/mpd) وصيغ متعددة، ترجمة SRT/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت،",
+    "fullDesc": "مشغل فيديو قوي وسريع يدعم HLS/DASH (m3u8/mpd) وصيغ متعددة، ترجمة SRT/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت، صورة داخل صورة، وواجهة بـ 8 لغات.\n\nالمميزات:\n- 8 لغات داخل التطبيق\n- دعم HLS/DASH وm3u8/mpd\n- مؤقت نوم وتكرار A-B\n- ترجمة SRT/ASS ومعادل صوت\n- سريع مع إعادة محاولة تلقائية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/Français/Español/Türkçe/Русский/فارسی/کوردی\n\nالسعر: مجاني\n\nSHA-256: 95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
     "downloadUrl": "apps/com.yahya.videoplayerpro-v3.1.apk",
     "category": "tools",
     "package": "com.yahya.videoplayerpro",
     "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
-    "featured": "assets/uploads/com.yahya.videoplayerpro-1797337402241.jpg",
-    "screenshots": [
-      "assets/uploads/screens/com.yahya.videoplayerpro-1797337393302-1.jpg",
-      "assets/uploads/screens/com.yahya.videoplayerpro-1797337396367-2.jpg",
-      "assets/uploads/screens/com.yahya.videoplayerpro-1797337399339-3.jpg"
-    ],
+    "featured": "",
+    "screenshots": [],
     "oldVersions": []
   },
   {
     "id": "yahya-pro-ide",
     "name": "محرر يحيى Pro IDE",
     "version": "2.0.9",
-    "size": "477.7 KB",
-    "icon": "assets/uploads/com-yahya-proide-1796366672645.png",
+    "size": "42 KB",
+    "icon": "assets/uploads/com-yahya-proide-1796245554480.png",
     "shortDesc": "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة م",
-    "fullDesc": "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.\n\nالمميزات:\n- محرر كود متعدد التبويبات مع أرقام أسطر وإكمال أقواس\n- معاينة حية للتصميمات\n- بحث واستبدال وتنسيق JSON\n- فتح وحفظ الملفات عبر SAF والوصول للتخزين الداخلي\n- شاشة حول التطبيق مع روابط المطور\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835",
+    "fullDesc": "تطبيق مستقل لتحرير الكود والمشاريع بتصميم Cyber Dark Glassmorphism: محرر متقدم، معاينة حية، بحث واستبدال، تنسيق، إدارة ملفات SAF، والوصول للتخزين الداخلي مع شاشة حول وروابط المطور.\n\nالمميزات:\n- محرر كود متعدد التبويبات مع أرقام أسطر وإكمال أقواس\n- معاينة حية للتصميمات\n- بحث واستبدال وتنسيق JSON\n- فتح وحفظ الملفات عبر SAF والوصول للتخزين الداخلي\n- شاشة حول التطبيق مع روابط المطور\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4",
     "downloadUrl": "apps/com.yahya.proide-v2.0.9.apk",
     "category": "tools",
     "package": "com.yahya.proide",
-    "sha256": "af089353c2b2aeb8777c225dfff3ab8c1c8a268160ac4261f3f89d8ccb266835",
+    "sha256": "1cb1cb957acc852b94f6c706986dc168909f6e85b0227470b28b3b75f5ea3ab4",
     "featured": "",
     "screenshots": [],
     "oldVersions": []
@@ -53,37 +73,51 @@ const appsData = [
   },
   {
     "id": "com.yahya.universalcopy",
-    "name": "ناسخ شامل",
-    "version": "1.9.1",
-    "size": "43.3 MB",
-    "icon": "assets/uploads/com-yahya-universalcopy-1796366812878.png",
-    "shortDesc": "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
-    "fullDesc": "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي\n\nالمميزات:\n- نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
-    "downloadUrl": "apps/com.yahya.universalcopy-v1.9.1.apk",
+    "name": "ناسخ  شامل",
+    "version": "1.9.3",
+    "size": "1 KB",
+    "icon": "assets/uploads/com.yahya.universalcopy-1797426410903.png",
+    "shortDesc": "ناسخ للنصوص من اي صورة اوصفحة بدون نيت مع إمكانية نسخ كل الصفحة كاملة كأنها لقطة شاشة",
+    "fullDesc": "ناسخ للنصوص من اي صورة اوصفحة بدون نيت مع إمكانية نسخ كل الصفحة كاملة كأنها لقطة شاشة\n\nالمميزات:\n- نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "downloadUrl": "apps/com.yahya.universalcopy-v1.9.3.apk",
     "category": "tools",
     "package": "com.yahya.universalcopy",
-    "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "featured": "assets/uploads/com.yahya.universalcopy-1797426432810.jpg",
+    "screenshots": [
+      "assets/uploads/screens/com.yahya.universalcopy-1797426414502-1.jpg",
+      "assets/uploads/screens/com.yahya.universalcopy-1797426417787-2.jpg",
+      "assets/uploads/screens/com.yahya.universalcopy-1797426421197-3.jpg",
+      "assets/uploads/screens/com.yahya.universalcopy-1797426425332-4.jpg",
+      "assets/uploads/screens/com.yahya.universalcopy-1797426428819-5.jpg"
+    ],
+    "oldVersions": [
+      {
+        "ver": "1.9.1",
+        "date": "",
+        "size": "43.3 MB",
+        "url": "apps/com.yahya.universalcopy-v1.9.1.apk",
+        "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf"
+      }
+    ]
   },
   {
     "id": "yahya-apk-editor-pro",
     "name": "محرر APK برو — منافس MT Manager",
     "version": "9.0.58",
-    "size": "7.4 MB",
-    "icon": "assets/uploads/com-yahya-apkeditor-pro-icon.png",
+    "size": "3.3 MB",
+    "icon": "assets/uploads/com-yahya-apkeditor-pro-1796246673987.png",
     "shortDesc": "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، ت",
-    "fullDesc": "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد\n\nالمميزات:\n- محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali\n- بحث عميق لكل المصفوفات\n- توقيع سريع V1/V2/V3\n- إصلاح تثبيت صامت\n- تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/لغات متعددة\n\nالسعر: مجاني\n\nSHA-256: 504bf97faa87e34db5d28b8e79dab3422e40984f4919579a1d090e77e85afe47",
+    "fullDesc": "محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1/V2/V3، إصلاح تثبيت صامت، تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد\n\nالمميزات:\n- محرر APK برو منافس MT Manager: محرر APK/Arsc/Dex/Smali\n- بحث عميق لكل المصفوفات\n- توقيع سريع V1/V2/V3\n- إصلاح تثبيت صامت\n- تعريب كامل عربي/إنكليزي لكل الأدوات والواجهات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/لغات متعددة\n\nالسعر: مجاني\n\nSHA-256: fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
     "downloadUrl": "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
     "category": "tools",
     "package": "com.yahya.apkeditor.pro",
-    "sha256": "504bf97faa87e34db5d28b8e79dab3422e40984f4919579a1d090e77e85afe47",
+    "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
     "featured": "",
     "screenshots": [
+      "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-1.jpg",
       "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-2.jpg",
-      "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-3.jpg",
-      "assets/uploads/screens/com-yahya-apkeditor-pro-1796366409674.jpg"
+      "assets/uploads/screens/com.yahya.apkeditor.pro-1796044072597-3.jpg"
     ],
     "oldVersions": [
       {
@@ -351,14 +385,14 @@ const appsData = [
     "id": "com.yahya.app912681",
     "name": "كاميرا",
     "version": "1.1",
-    "size": "992.5 KB",
-    "icon": "assets/uploads/com-yahya-app912681-icon.png",
+    "size": "48 KB",
+    "icon": "assets/uploads/com-yahya-app912681-1796246987238.png",
     "shortDesc": "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.",
-    "fullDesc": "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.\n\nالمميزات:\n- كاميرا بأزرار أيقونية\n- تصوير وتسجيل فيديو\n- تركيز باللمس\n- فلاتر ومحرر صور وفيديو\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 18cfc9f96202a2404b50a64bcfffaa5c21cfad17aa93009b60f608e159a0a16e",
+    "fullDesc": "كاميرا بأزرار أيقونية، تصوير وتسجيل فيديو، دوران، شبكة، مؤقت، تعريض، تركيز باللمس، فلاتر ومحرر صور وفيديو.\n\nالمميزات:\n- كاميرا بأزرار أيقونية\n- تصوير وتسجيل فيديو\n- تركيز باللمس\n- فلاتر ومحرر صور وفيديو\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
     "downloadUrl": "apps/com.yahya.app912681-v1.1-fixed.apk",
     "category": "tools",
     "package": "com.yahya.app912681",
-    "sha256": "18cfc9f96202a2404b50a64bcfffaa5c21cfad17aa93009b60f608e159a0a16e",
+    "sha256": "2d1b3750c40e32cfd3a80a3a13b252a5dde3c1854b588ca4ead241253754aa3f",
     "featured": "",
     "screenshots": [],
     "oldVersions": []
@@ -370,12 +404,12 @@ const appsData = [
     "size": "3.3 MB",
     "icon": "assets/uploads/com.yahya.app358657.jpg",
     "shortDesc": "آلة حاسبة معتبرة خفيفة جميلة",
-    "fullDesc": "آلة حاسبة معتبرة خفيفة جميلة\n\nالمميزات:\n- آلة حاسبة معتبرة خفيفة جميلة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
+    "fullDesc": "آلة حاسبة معتبرة خفيفة جميلة\n\nالمميزات:\n- آلة حاسبة معتبرة خفيفة جميلة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
     "downloadUrl": "apps/com.yahya.app358657-v1.0.apk",
     "category": "tools",
     "package": "com.yahya.app358657",
     "sha256": "b824be9db4fb3bc4997a63c0df51c6af077d55f93fb16051165d08e1838cd9c4",
-    "featured": "assets/uploads/com.yahya.app358657-featured-1796991940087.jpg",
+    "featured": "",
     "screenshots": [
       "assets/uploads/screens/com.yahya.app358657-1.jpg",
       "assets/uploads/screens/com.yahya.app358657-2.jpg",
@@ -427,7 +461,7 @@ const appsData = [
     "name": "كاشف الدوال",
     "version": "1.0",
     "size": "24 KB",
-    "icon": "assets/uploads/com-yahya-app243086-1796281409970.png",
+    "icon": "assets/uploads/com.yahya.app243086.jpg",
     "shortDesc": "يكشف لك مكان الدوال للتطبيقات",
     "fullDesc": "يكشف لك مكان الدوال للتطبيقات\n\nالمميزات:\n- يكشف لك مكان الدوال للتطبيقات\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 0e98190ac7be1166457197a3573819d75b2c93c84941646bae7577ed17957026",
     "downloadUrl": "apps/com.yahya.app243086-v1.0.apk",
@@ -444,32 +478,23 @@ const appsData = [
   },
   {
     "id": "yahya-royal-keyboard",
-    "name": "كيبورد يحيى الملكي1",
-    "version": "6.2",
-    "size": "14.7 MB",
-    "icon": "assets/uploads/com.yahya.royalkeyboard-1797180129770.png",
-    "shortDesc": "",
-    "fullDesc": "المميزات:\n- كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: d4c4b07cee76fb1f04fbb6a5f2d07808d5ba7d0c30430eb6842b38f6b4946b14",
-    "downloadUrl": "apps/com.yahya.royalkeyboard-v6.2.apk",
+    "name": "كيبورد يحيى الملكي",
+    "version": "6.1",
+    "size": "14.2 MB",
+    "icon": "assets/uploads/com-yahya-royalkeyboard-1796247294752.png",
+    "shortDesc": "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅",
+    "fullDesc": "كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمميزات:\n- كيبورد يحيى الملكي العالمي تقدر تقير كلشي بيه على كيفك غني بالحركات والميزات 💖💘💋❤️💞💚💛🧡💙🤍🖤👍👉🦾💅\n\nالمنصة: Android 6.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e",
+    "downloadUrl": "apps/com.yahya.royalkeyboard-v6.1.apk",
     "category": "tools",
     "package": "com.yahya.royalkeyboard",
-    "sha256": "d4c4b07cee76fb1f04fbb6a5f2d07808d5ba7d0c30430eb6842b38f6b4946b14",
-    "featured": "assets/uploads/com.yahya.royalkeyboard-1797180175434.jpg",
+    "sha256": "aa85cf0f5f31ecb6b9c4e2ab4566ba7d7733551105d417194b6873d3c6dcee7e",
+    "featured": "",
     "screenshots": [
-      "assets/uploads/screens/com.yahya.royalkeyboard-1797180144983-1.jpg",
-      "assets/uploads/screens/com.yahya.royalkeyboard-1797180151638-2.jpg",
-      "assets/uploads/screens/com.yahya.royalkeyboard-1797180156303-3.jpg",
-      "assets/uploads/screens/com.yahya.royalkeyboard-1797180163554-4.jpg",
-      "assets/uploads/screens/com.yahya.royalkeyboard-1797180172643-5.jpg"
+      "assets/uploads/screens/com.yahya.royalkeyboard-1.jpg",
+      "assets/uploads/screens/com.yahya.royalkeyboard-2.jpg",
+      "assets/uploads/screens/com.yahya.royalkeyboard-3.jpg"
     ],
     "oldVersions": [
-      {
-        "ver": "6.1",
-        "date": "2026-11-18",
-        "size": "14.8 MB",
-        "url": "apps/com.yahya.royalkeyboard-v6.1.apk",
-        "sha256": "d545759716ef70898fa7f826ad698b07310409e0c4970ac8618e373fcc4ccb09"
-      },
       {
         "ver": "4.1",
         "date": "2026-11-18",
@@ -483,14 +508,14 @@ const appsData = [
     "id": "com.yahya.app324196",
     "name": "vip n ehya",
     "version": "1.0",
-    "size": "15.5 MB",
-    "icon": "assets/uploads/com-yahya-app324196-icon.png",
+    "size": "14.5 MB",
+    "icon": "assets/uploads/com.yahya.app324196.png",
     "shortDesc": "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق",
-    "fullDesc": "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق\n\nالمميزات:\n- VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 74db48b6d011123d5745fb29d7a35fa54fdcf515be162dddd9d108ece48910d1",
+    "fullDesc": "VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق\n\nالمميزات:\n- VIPN  صنعي  لفتح متجر بلاي ولرفع الحظر عن المواقع المحجوبة  لاتنسى نشر التطبيق\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58",
     "downloadUrl": "apps/com.yahya.app324196-v1.0.apk",
     "category": "tools",
     "package": "com.yahya.app324196",
-    "sha256": "74db48b6d011123d5745fb29d7a35fa54fdcf515be162dddd9d108ece48910d1",
+    "sha256": "4df2451a127aacfba5601eb1dfcc3bc81c6200dd0c150bf1bea67347877bbe58",
     "featured": "",
     "screenshots": [
       "assets/uploads/screens/com.yahya.app324196-1.jpg",
@@ -520,17 +545,37 @@ const appsData = [
     "oldVersions": []
   },
   {
+    "id": "app-copier-629650",
+    "name": "ناسخ التطبيقات",
+    "version": "1.0",
+    "size": "165 KB",
+    "icon": "assets/uploads/com.yahya.app629650.png",
+    "shortDesc": "ينسخ ويشارك التطبيقات ويثبت APK",
+    "fullDesc": "ينسخ ويشارك التطبيقات ويثبت APK\n\nالمميزات:\n- ينسخ ويشارك التطبيقات ويثبت APK\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d",
+    "downloadUrl": "apps/com.yahya.app629650-v1.0.apk",
+    "category": "tools",
+    "package": "com.yahya.app629650",
+    "sha256": "d4ad76e020edfc22a422b1d647e97c964412dffae991effeb2ce9b27dc90584d",
+    "featured": "",
+    "screenshots": [
+      "assets/uploads/screens/com.yahya.app629650-1795012581487-1.jpg",
+      "assets/uploads/screens/com.yahya.app629650-1795012581487-2.jpg",
+      "assets/uploads/screens/com.yahya.app629650-1795012581487-3.jpg"
+    ],
+    "oldVersions": []
+  },
+  {
     "id": "noor-al-fajr",
     "name": "نور الفجر",
     "version": "1.3.4",
-    "size": "12.4 MB",
-    "icon": "assets/uploads/com-yahya-app755963-1796382596869.png",
+    "size": "10.2 MB",
+    "icon": "assets/uploads/com-yahya-app755963-1796248417816.png",
     "shortDesc": "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.",
-    "fullDesc": "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.\n\nالمميزات:\n- تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة\n- مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها\n\nالمنصة: Android 4.4+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: d284e03da5f80afbf139628703eb18f05fcae0f1899f21aee3ceb7ba1dbba2b9",
+    "fullDesc": "تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة، مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها.\n\nالمميزات:\n- تطبيق إسلامي للقرآن والأذكار ومواقيت الصلاة\n- مع شاشة أذان مرئية متزامنة مع الصوت والكلمات الصحيحة بترتيبها\n\nالمنصة: Android 4.4+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: ca449bfdec6f573850a8613833c93576892f7eeec8c7a977f3425e0c3c9c2a24",
     "downloadUrl": "apps/NoorAlFajr-v1.3.4.apk",
     "category": "islamic",
     "package": "com.yahya.app755963",
-    "sha256": "d284e03da5f80afbf139628703eb18f05fcae0f1899f21aee3ceb7ba1dbba2b9",
+    "sha256": "ca449bfdec6f573850a8613833c93576892f7eeec8c7a977f3425e0c3c9c2a24",
     "featured": "",
     "screenshots": [
       "assets/uploads/screens/-1795071776331-1.jpg",
@@ -566,7 +611,7 @@ const appsData = [
     "name": "Yahya Manager 2",
     "version": "2.0.0",
     "size": "3.9 MB",
-    "icon": "assets/uploads/yahya-manager-2-1796312042017.png",
+    "icon": "assets/icons/manager.svg",
     "shortDesc": "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.",
     "fullDesc": "أدوات إدارة وتشخيص متقدمة للأجهزة، مع واجهة تقنية موجهة للمستخدم المتقدم.\n\nالمميزات:\n- أدوات إدارة وتشخيص متقدمة للأجهزة\n- مع واجهة تقنية موجهة للمستخدم المتقدم\n\nالمنصة: Android 8.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: fc8aa09f62eb3e52753dace24aecc6dfab08b085e901ba1f68231efe31423629",
     "downloadUrl": "apps/YahyaManager2-v2.0.0-release.apk",
@@ -605,7 +650,7 @@ const appsData = [
     "name": "Yahya Shield",
     "version": "2.0",
     "size": "7.2 MB",
-    "icon": "assets/uploads/yahya-shield-1796312300372.png",
+    "icon": "assets/icons/shield.svg",
     "shortDesc": "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة ال",
     "fullDesc": "درع حماية شامل: فحص الروابط عبر VirusTotal، موسوعة أعطال أوفلاين، خلفيات، دليل تفاعلي، قفل بصمة، وسبعة أيقونات للشاشة الرئيسية.\n\nالمميزات:\n- درع حماية شامل: فحص الروابط عبر VirusTotal\n- موسوعة أعطال أوفلاين\n- دليل تفاعلي\n- وسبعة أيقونات للشاشة الرئيسية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: d90a55d04b3ac90dc01db6d635013cb49aa14a42b433a3ba8e66e07288da3412",
     "downloadUrl": "apps/YahyaShield-v2.0-system.apk",
@@ -744,370 +789,6 @@ const appsData = [
     "category": "system",
     "package": "",
     "sha256": "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
-  },
-  {
-    "id": "com-yahya-ziprar",
-    "name": "ضاغط يحيى ZIP/RAR",
-    "version": "1.0",
-    "size": "416.7 KB",
-    "icon": "assets/uploads/com-yahya-ziprar-v1.0-icon.png",
-    "shortDesc": "ضغط ZIP وفك ZIP/RAR داخل الهاتف مع اختيار الملفات وحفظ النتائج.",
-    "fullDesc": "ضغط ZIP وفك ZIP/RAR داخل الهاتف مع اختيار الملفات وحفظ النتائج.\n\nالمميزات:\n- ضغط ZIP وفك ZIP/RAR داخل الهاتف مع اختيار الملفات وحفظ النتائج.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: cd434d0a50b1a777406a2845bf323d2e5ffa2d7b57345a6412d46494a8edf6de",
-    "downloadUrl": "apps/com-yahya-ziprar-v1.0.apk",
-    "category": "tools",
-    "package": "com.yahya.ziprar",
-    "sha256": "cd434d0a50b1a777406a2845bf323d2e5ffa2d7b57345a6412d46494a8edf6de",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
-  },
-  {
-    "id": "com-yahya-videoplayer",
-    "name": "مشغل فيديو يحيى",
-    "version": "2.0",
-    "size": "3.7 MB",
-    "icon": "assets/uploads/com-yahya-videoplayer-icon.png",
-    "shortDesc": "مشغل فيديو مع اختيار ملف من الجهاز وتكرار وشاشة كاملة واستئناف التشغيل.",
-    "fullDesc": "مشغل فيديو مع اختيار ملف من الجهاز وتكرار وشاشة كاملة واستئناف التشغيل.\n\nالمميزات:\n- مشغل فيديو مع اختيار ملف من الجهاز وتكرار وشاشة كاملة واستئناف التشغيل.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: 8b685bc9368bb49a40a55f9350576eae5b38fd607c00c4029483495f8a7841c9",
-    "downloadUrl": "apps/com.yahya.videoplayer-v2.0.apk",
-    "category": "tools",
-    "package": "com.yahya.videoplayer",
-    "sha256": "8b685bc9368bb49a40a55f9350576eae5b38fd607c00c4029483495f8a7841c9",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
-  },
-  {
-    "id": "com-yahya-videodownloader",
-    "name": "تحميل فيديو هات",
-    "version": "2.1",
-    "size": "853 KB",
-    "icon": "assets/uploads/com.yahya.videodownloader-1796798522020.png",
-    "shortDesc": "تحميل فيديوهات من اي منصة يوتيوب فيسبوك انستجرام سناب شات غوغل",
-    "fullDesc": "تحميل فيديوهات من اي منصة يوتيوب فيسبوك انستجرام سناب شات غوغل\n\nالمميزات:\n- تحميل فيديوهات من الروابط المباشرة مع 12 تحميلاً متزامناً وإدارة التنزيلات.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 511afbfd0e80037ceb368d2edef97e7eabede66f4bfbd22f8f7a6054734d45b4",
-    "downloadUrl": "apps/com.yahya.videodownloader-v2.1.apk",
-    "category": "tools",
-    "package": "com.yahya.videodownloader",
-    "sha256": "511afbfd0e80037ceb368d2edef97e7eabede66f4bfbd22f8f7a6054734d45b4",
-    "featured": "",
-    "screenshots": [
-      "assets/uploads/screens/com.yahya.videodownloader-1796798525217-1.jpg",
-      "assets/uploads/screens/com.yahya.videodownloader-1796798528415-2.jpg",
-      "assets/uploads/screens/com.yahya.videodownloader-1796798531579-3.jpg"
-    ],
-    "oldVersions": [
-      {
-        "ver": "1.1",
-        "date": "2026-12-06",
-        "size": "1.4 MB",
-        "url": "apps/com.yahya.videodownloader-v1.1.apk",
-        "sha256": "f096ba14b14523c6345ae076268711359f8c0a4c65be4d8f038e4e7b4bbac498"
-      }
-    ]
-  },
-  {
-    "id": "com-yahya-speakercleaner",
-    "name": "منظف صوت الهاتف",
-    "version": "1.0",
-    "size": "568.7 KB",
-    "icon": "assets/uploads/com-yahya-speakercleaner-v1.0-icon.png",
-    "shortDesc": "مولد موجات صوتية لتنظيف فتحة السماعة من الغبار والماء.",
-    "fullDesc": "مولد موجات صوتية لتنظيف فتحة السماعة من الغبار والماء.\n\nالمميزات:\n- مولد موجات صوتية لتنظيف فتحة السماعة من الغبار والماء.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: 78d40824395cfc47fabb22828cafb9fd6d8a81dcd3bd26b8d2c97bc12a70adad",
-    "downloadUrl": "apps/com-yahya-speakercleaner-v1.0.apk",
-    "category": "tools",
-    "package": "com.yahya.speakercleaner",
-    "sha256": "78d40824395cfc47fabb22828cafb9fd6d8a81dcd3bd26b8d2c97bc12a70adad",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
-  },
-  {
-    "id": "com-yahya-musicplayer",
-    "name": "مشغل موسيقى يحيى",
-    "version": "1.3.1",
-    "size": "1.5 MB",
-    "icon": "assets/uploads/com-yahya-musicplayer-icon.png",
-    "shortDesc": "مشغل صوتي عربي متطور: يدعم كل صيغ الصوت، جلب وبحث أصوات الجهاز، معادل احترافي بمنحنى أزرق وبريسِتات (روك/جاز/صالة/كهف)، ",
-    "fullDesc": "مشغل صوتي عربي متطور: يدعم كل صيغ الصوت، جلب وبحث أصوات الجهاز، معادل احترافي بمنحنى أزرق وبريسِتات (روك/جاز/صالة/كهف)، تغيير الصوت (طفل/بنت/سكران)، تقوية الصوت، وأزرار تحكم دائرية. مع رسالة ترحيب ملونة تشرح طريقة تفعيل المعادل وتختفي تلقائياً بعد 10 ثوانٍ.\n\nالمميزات:\n- دعم كل صيغ الصوت وإضافة أي ملف صوتي\n- جلب كل أصوات الجهاز مع بحث سريع\n- معادل احترافي بمنحنى أزرق وبريسِتات روك/جاز/صالة/كهف\n- رسالة ترحيب ملونة تشرح: شغّل الصوت أولاً ثم افتح المعادل\n- تغيير الصوت: طفل/بنت/سكران\n- تقوية الصوت وصدى الصالة والكهف\n- أزرار تشغيل/تكرار/سابق دائرية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: 094bd6e408343929f34c4aca8d0600de31029435bc2fe14cd6d1a7d96b7e0f05",
-    "downloadUrl": "apps/com.yahya.musicplayer-v1.3.1.apk",
-    "category": "tools",
-    "package": "com.yahya.musicplayer",
-    "sha256": "094bd6e408343929f34c4aca8d0600de31029435bc2fe14cd6d1a7d96b7e0f05",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": [
-      {
-        "ver": "1.3",
-        "date": "2026-12-06",
-        "size": "644.7 KB",
-        "url": "apps/com.yahya.musicplayer-v1.3.apk",
-        "sha256": "856d779a47080f7054c6e3c9acde65dbc7efd70154b73d40f3b4a28578379738"
-      },
-      {
-        "ver": "1.2",
-        "date": "2026-12-06",
-        "size": "640.7 KB",
-        "url": "apps/com.yahya.musicplayer-v1.2.apk",
-        "sha256": "4b37418b5fd0dfc6aed41a78909a36e148e91f2adc96ed5a7f8be543f958681a"
-      },
-      {
-        "ver": "1.1",
-        "date": "2026-12-06",
-        "size": "636.7 KB",
-        "url": "apps/com.yahya.musicplayer-v1.1.apk",
-        "sha256": "f669521fe445918e4e1131bdf60c5095e879f43107f56f2b4b5d6cf9366a11d5"
-      },
-      {
-        "ver": "1.0",
-        "date": "2026-12-06",
-        "size": "624.7 KB",
-        "url": "apps/com-yahya-musicplayer-v1.0.apk",
-        "sha256": "9869e106d232da6d314c63453ba59d89b2f4358c0f4972b04b0cff7594f5573a"
-      }
-    ]
-  },
-  {
-    "id": "com-yahya-clockneon",
-    "name": "ساعة يحيى النيون",
-    "version": "1.1",
-    "size": "532.7 KB",
-    "icon": "assets/uploads/com-yahya-clockneon-v1.1-icon.png",
-    "shortDesc": "ساعة نيون خلفية مباشرة للهاتف الشهر واليوم والسنة مع الوقت",
-    "fullDesc": "ساعة نيون خلفية مباشرة للهاتف الشهر واليوم والسنة مع الوقت\n\nالمميزات:\n- ساعة رقمية بتصميم نيون متوهج مع عرض دائم ووضع ليلٍ مريح.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 0188579ab1cb866259a00584ebb9b800d298668a26e527cdb24f369a5ff788e4",
-    "downloadUrl": "apps/com.yahya.clockneon-v1.1.apk",
-    "category": "tools",
-    "package": "com.yahya.clockneon",
-    "sha256": "0188579ab1cb866259a00584ebb9b800d298668a26e527cdb24f369a5ff788e4",
-    "featured": "",
-    "screenshots": [
-      "assets/uploads/screens/com.yahya.clockneon-1796487791774-1.jpg",
-      "assets/uploads/screens/com.yahya.clockneon-1796487796884-2.jpg",
-      "assets/uploads/screens/com.yahya.clockneon-1796487800140-3.jpg"
-    ],
-    "oldVersions": [
-      {
-        "ver": "1.0",
-        "date": "2026-12-05",
-        "size": "509 KB",
-        "url": "apps/com.yahya.clockneon-v1.0.apk",
-        "sha256": "f6a78276bad31a9661bf75e6c9036c66ced46efdfdec4ad000c35783a81c22a6"
-      }
-    ]
-  },
-  {
-    "id": "com-yahya-clockcolor",
-    "name": "ساعة يحيى الملونة",
-    "version": "1.1",
-    "size": "524.7 KB",
-    "icon": "assets/uploads/com-yahya-clockcolor-v1.1-icon.png",
-    "shortDesc": "ساعة خلفية مباشرة للهاتف بنمط جميل انظر للقطات الشاشة",
-    "fullDesc": "ساعة خلفية مباشرة للهاتف بنمط جميل انظر للقطات الشاشة\n\nالمميزات:\n- ساعة ملونة بتدرجات متحركة وتصميم عصري.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 3349cc500a8d6eeafae8c8660ccf201380df9d70a4ac00b8671368cc67abe749",
-    "downloadUrl": "apps/com.yahya.clockcolor-v1.1.apk",
-    "category": "tools",
-    "package": "com.yahya.clockcolor",
-    "sha256": "3349cc500a8d6eeafae8c8660ccf201380df9d70a4ac00b8671368cc67abe749",
-    "featured": "",
-    "screenshots": [
-      "assets/uploads/screens/com.yahya.clockcolor-1796487365326-1.jpg",
-      "assets/uploads/screens/com.yahya.clockcolor-1796487368784-2.jpg",
-      "assets/uploads/screens/com.yahya.clockcolor-1796487371885-3.jpg"
-    ],
-    "oldVersions": [
-      {
-        "ver": "1.0",
-        "date": "2026-12-05",
-        "size": "501 KB",
-        "url": "apps/com.yahya.clockcolor-v1.0.apk",
-        "sha256": "ca0c590fa2dc43d1e92f4111a60fe4234bae2b8133363d00e57b2c5d3d142e5b"
-      }
-    ]
-  },
-  {
-    "id": "com-yahya-fastdownloader",
-    "name": "تحميل الملفات السريع",
-    "version": "1.2",
-    "size": "936.8 KB",
-    "icon": "assets/uploads/com-yahya-fastdownloader-icon.png",
-    "shortDesc": "تحميل ملفات كبيرة بسرعة عبر 8 أجزاء متوازية ودعم استئناف التنزيل.",
-    "fullDesc": "تحميل ملفات كبيرة بسرعة عبر 8 أجزاء متوازية ودعم استئناف التنزيل.\n\nالمميزات:\n- تحميل ملفات كبيرة بسرعة عبر 8 أجزاء متوازية ودعم استئناف التنزيل.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: bb890e427bd82c76d4e7d217f1305943a55352641ce8842608294385818096c0",
-    "downloadUrl": "apps/com.yahya.fastdownloader-v1.2.apk",
-    "category": "tools",
-    "package": "com.yahya.fastdownloader",
-    "sha256": "bb890e427bd82c76d4e7d217f1305943a55352641ce8842608294385818096c0",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
-  },
-  {
-    "id": "com-yahya-clockgold",
-    "name": "ساعة يحيى الذهبية",
-    "version": "1.1",
-    "size": "996.8 KB",
-    "icon": "assets/uploads/com-yahya-clockgold-icon.png",
-    "shortDesc": "الساعة الذهبية خلفية للهاتف مباشرة",
-    "fullDesc": "الساعة الذهبية خلفية للهاتف مباشرة\n\nالمميزات:\n- ساعة أنيقة بتصميم ذهبي فاخر مع عرض الوقت والتاريخ.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 7cefe060ca54ca8f11901e2f4f5a450ece65c72a558ce66387503216199e8ab8",
-    "downloadUrl": "apps/com.yahya.clockgold-v1.1.apk",
-    "category": "tools",
-    "package": "com.yahya.clockgold",
-    "sha256": "7cefe060ca54ca8f11901e2f4f5a450ece65c72a558ce66387503216199e8ab8",
-    "featured": "",
-    "screenshots": [
-      "assets/uploads/screens/com.yahya.clockgold-1796489227162-1.jpg",
-      "assets/uploads/screens/com.yahya.clockgold-1796489230411-2.jpg",
-      "assets/uploads/screens/com.yahya.clockgold-1796489233740-3.jpg"
-    ],
-    "oldVersions": [
-      {
-        "ver": "1.0",
-        "date": "2026-12-05",
-        "size": "985 KB",
-        "url": "apps/com.yahya.clockgold-v1.0.apk",
-        "sha256": "a607de180897f6e583e497c4867d7012fe1ac3affd04b01a2cc0dd7b799281ba"
-      }
-    ]
-  },
-  {
-    "id": "com-yahya-clockminimal",
-    "name": "ساعة يحيى المينيمال",
-    "version": "1.1",
-    "size": "324.8 KB",
-    "icon": "assets/uploads/com-yahya-clockminimal-icon.png",
-    "shortDesc": "ساعة بسيطة بتصميم مينيمال هادئ وواضح للقراءة.",
-    "fullDesc": "ساعة بسيطة بتصميم مينيمال هادئ وواضح للقراءة.\n\nالمميزات:\n- ساعة بسيطة بتصميم مينيمال هادئ وواضح للقراءة.\n- واجهة عربية / English\n- حقوق يحيى الحمزة\n\nالمنصة: Android 5.0+\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: 84348a9b7a44090f2f9bc4dd6d20ad635f98807c84e657df60ee6ae6ef8eacb1",
-    "downloadUrl": "apps/com.yahya.clockminimal-v1.1.apk",
-    "category": "tools",
-    "package": "com.yahya.clockminimal",
-    "sha256": "84348a9b7a44090f2f9bc4dd6d20ad635f98807c84e657df60ee6ae6ef8eacb1",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
-  },
-  {
-    "id": "yahya-file-yahyascificlockdesktop",
-    "name": "YahyaSciFiClockDesktop",
-    "version": "1.0",
-    "size": "10.1 KB",
-    "icon": "assets/icons/system.svg",
-    "shortDesc": "ساعة خلفية للحاسوب جميلة",
-    "fullDesc": "ساعة خلفية للحاسوب جميلة\n\nالمميزات:\n- تحميل مباشر من موقع يحيى.\n- الصيغة: BIN\n- بصمة SHA-256 موثّقة.\n- متوافق مع جميع الأجهزة.\n\nالمنصة: ملف\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a",
-    "downloadUrl": "apps/yahya-file-yahyascificlockdesktop-v1.0.bin",
-    "category": "tools",
-    "package": "com.yahya.file.yahyascificlockdesktop",
-    "sha256": "a02881473c87ea3a55c98afab8a5f346f375c27681417a850b7153c7dd321b1a",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
-  },
-  {
-    "id": "yahya-file-yahya-scifi-clock-desktop",
-    "name": "Yahya-SciFi-Clock-Desktop",
-    "version": "1.0",
-    "size": "12.8 KB",
-    "icon": "assets/icons/system.svg",
-    "shortDesc": "فك الضغط ساعة للحاسوب",
-    "fullDesc": "فك الضغط ساعة للحاسوب\n\nالمميزات:\n- تحميل مباشر من موقع يحيى.\n- الصيغة: BIN\n- بصمة SHA-256 موثّقة.\n- متوافق مع جميع الأجهزة.\n\nالمنصة: ملف\n\nاللغات: عربي / English\n\nالسعر: مجاني\n\nSHA-256: 3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3",
-    "downloadUrl": "apps/yahya-file-yahya-scifi-clock-desktop-v1.0.bin",
-    "category": "tools",
-    "package": "com.yahya.file.yahya-scifi-clock-desktop",
-    "sha256": "3e3f9410403d4a0bae84b8280318fe44b4e327baf7413db0c0e2ce0c0adf37d3",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": []
-  },
-  {
-    "id": "com-yahya-aicompressor",
-    "name": "الضغط الذكي",
-    "version": "2.9",
-    "size": "708.6 KB",
-    "icon": "assets/uploads/com-yahya-aicompressor-v2.4-icon.png",
-    "shortDesc": "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط معظم صيغ الأرشيف الشائعة (ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ / LZMA",
-    "fullDesc": "ضاغط ذكي عربي: ضغط الفيديو، إنشاء ZIP / 7Z، فك ضغط معظم صيغ الأرشيف الشائعة (ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ / LZMA / LZ4 / Z / AR / DEB / CPIO / ARJ / JAR / APK / EPUB / CBZ / CBR / CB7)، مع عارض WinRAR احترافي، فتح الأرشيفات مباشرة من مدير الملفات، طلب كلمة المرور تلقائياً، البحث، واستخراج الكل أو المحدد إلى Download/YahyaAI، وعرض أرشيفات الهاتف ككتب.\n\nالمميزات:\n- دعم صيغ: ZIP / RAR / 7Z / TAR / GZ / BZ2 / XZ / LZMA / LZ4 / Z\n- دعم AR / DEB / CPIO / ARJ / JAR / WAR / APK / EPUB / XPI / IPA\n- دعم كتب الكوميكس CBZ / CBR / CB7\n- فتح الأرشيفات مباشرة من أي تطبيق وإمكانية جعله الافتراضي\n- طلب كلمة المرور تلقائياً لأرشيفات RAR / 7Z / ZIP المحمية\n- عارض أرشيف WinRAR: استعراض محتويات معظم الصيغ\n- بحث فوري داخل أسماء ملفات الأرشيف\n- تحديد ملفات أو مجلدات واستخراج المحدد فقط\n- استخراج الكل إلى Download/YahyaAI/WinRAR_...\n- ضغط الفيديو وإخراج MP4 وإنشاء أرشيف ZIP و7Z\n- متصفح أرشيفات الهاتف: يعرض الأرشيفات ككتب داخل التطبيق\n- أيقونة كتب WinRAR جديدة وواضحة في الواجهة\n- نسخة 2.9: ربط صيغ الأرشيف الجديدة بالفتح الافتراضي من أي تطبيق\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: 3d99758a2b8670b34121bea094c4ef2fbce367c5f33e259389846d6545c6dd8e",
-    "downloadUrl": "apps/com-yahya-aicompressor-v2.9.apk",
-    "category": "tools",
-    "package": "com.yahya.aicompressor",
-    "sha256": "3d99758a2b8670b34121bea094c4ef2fbce367c5f33e259389846d6545c6dd8e",
-    "featured": "",
-    "screenshots": [],
-    "oldVersions": [
-      {
-        "ver": "2.8",
-        "date": "2026-12-07",
-        "size": "708.6 KB",
-        "url": "apps/com-yahya-aicompressor-v2.8.apk",
-        "sha256": "44285967875c0f31fa2f94cd18bc30c56d10f8baab78c9256489580d0f73c8f5"
-      },
-      {
-        "ver": "2.1",
-        "date": "2026-12-07",
-        "size": "704.6 KB",
-        "url": "apps/com-yahya-aicompressor-v2.1.apk",
-        "sha256": "78a274eea0a163b6b33c780329c6b209cc780fd6c5ede915b47c1b3a686b7501"
-      },
-      {
-        "ver": "2.0",
-        "date": "2026-12-07",
-        "size": "692.5 KB",
-        "url": "apps/com-yahya-aicompressor-v2.0.apk",
-        "sha256": "93282bc197fdf8a1b0c72961a50a1a19290902d1f6dead282c10dc781f329b4c"
-      },
-      {
-        "ver": "1.8",
-        "date": "2026-12-07",
-        "size": "664.5 KB",
-        "url": "apps/com-yahya-aicompressor-v1.8.apk",
-        "sha256": "c895fc8764c99f1d5ca51cfc7562bd4bab321f2aa0558b8ba978240917fee8fd"
-      },
-      {
-        "ver": "1.7",
-        "date": "2026-12-07",
-        "size": "664.5 KB",
-        "url": "apps/com-yahya-aicompressor-v1.7.apk",
-        "sha256": "af39f2b3b0deeea6c672c514af213e4f6fee6a02dfd33f9a7e38cd8df037bdc8"
-      },
-      {
-        "ver": "1.6",
-        "date": "2026-12-07",
-        "size": "696.5 KB",
-        "url": "apps/com-yahya-aicompressor-v1.6.apk",
-        "sha256": "c3242df31ad9caeab3aeeb7bbfc55d763aeb4a5ab5757cf0d8e52a8c4f25a3af"
-      }
-    ]
-  },
-  {
-    "id": "com-yahya-cloningapps",
-    "name": "ناسخ التطبيقات العملاق",
-    "version": "1.1",
-    "size": "3.2 MB",
-    "icon": "assets/uploads/com-yahya-cloningapps-icon.png",
-    "shortDesc": "ناسخ التطبيقات العملاق مع اي تطبيق بنسخه ايظا الالعاب والتطبيقات المقشمة",
-    "fullDesc": "ناسخ التطبيقات العملاق مع اي تطبيق بنسخه ايظا الالعاب والتطبيقات المقشمة\n\nالمميزات:\n- تطبيق أُضيف حديثاً إلى مرفع يحيى.\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 3c6612824a0100714cbe27ef3d4817b17fccaf26862a4b8b1e38c52712977745",
-    "downloadUrl": "apps/com.yahya.cloningapps-v1.1.apk",
-    "category": "tools",
-    "package": "com.yahya.cloningapps",
-    "sha256": "3c6612824a0100714cbe27ef3d4817b17fccaf26862a4b8b1e38c52712977745",
-    "featured": "",
-    "screenshots": [
-      "assets/uploads/screens/com.yahya.cloningapps-1796914821097-1.jpg",
-      "assets/uploads/screens/com.yahya.cloningapps-1796914826590-2.jpg",
-      "assets/uploads/screens/com.yahya.cloningapps-1796914834130-3.jpg"
-    ],
-    "oldVersions": []
-  },
-  {
-    "id": "com-yahya-android-doctor",
-    "name": "Download/android-doctor-yahya-icon-1797160480021.apk",
-    "version": "1.0",
-    "size": "424.7 KB",
-    "icon": "assets/uploads/com-yahya-android-doctor-icon.png",
-    "shortDesc": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    "fullDesc": "تطبيق أُضيف حديثاً إلى مرفع يحيى.\n\nالمميزات:\n- تطبيق أُضيف حديثاً إلى مرفع يحيى.\n\nالمنصة: Android 5.0+\n\nاللغات: عربي\n\nالسعر: مجاني\n\nSHA-256: d8d45862d0737b74f8ec4d2c7b4cf9aa6d0f84143dedaa4503f1a59786e2a4f1",
-    "downloadUrl": "apps/com-yahya-android-doctor-v1.0.apk",
-    "category": "tools",
-    "package": "com.yahya.android.doctor",
-    "sha256": "d8d45862d0737b74f8ec4d2c7b4cf9aa6d0f84143dedaa4503f1a59786e2a4f1",
     "featured": "",
     "screenshots": [],
     "oldVersions": []
