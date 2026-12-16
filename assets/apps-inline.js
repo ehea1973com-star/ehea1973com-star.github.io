@@ -1470,6 +1470,22 @@ function openAppDetails(id) {
     sha256: "2403208ac3f10b104b80c919b3e4a29d04d35204de70f0ef4df3974be937f82c",
     type: "APK"
   }
+,
+  {
+    id: "com.yahya.universalcopy",
+    name: "ناسخ شامل",
+    version: "1.9.1",
+    size: "—",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-universalcopy-1797425570893.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "",
+    sha256: "",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;

@@ -23,20 +23,34 @@
       "platform": "Android 5.0+",
       "languages": "العربية",
       "price": "مجاني",
-      "icon": "assets/icons/system.svg",
+      "icon": "assets\/icons\/system.svg",
       "iconClass": "icon-cyan",
-      "description": "مشغل فيديو/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت/بيس/محاكاة صوتية، وتبديل وضع العرض.",
-      "features": ["Media3 ExoPlayer + DASH/HLS","مسح تلقائي للفيديو والصوت","سرعة تشغيل ومعادل صوت/بيس","واجهة داكنة زجاجية","فتح ملفات خارجية"],
-      "download": "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
+      "description": "مشغل فيديو\/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH\/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت\/بيس\/محاكاة صوتية، وتبديل وضع العرض.",
+      "features": [
+        "Media3 ExoPlayer + DASH\/HLS",
+        "مسح تلقائي للفيديو والصوت",
+        "سرعة تشغيل ومعادل صوت\/بيس",
+        "واجهة داكنة زجاجية",
+        "فتح ملفات خارجية"
+      ],
+      "download": "apps\/com.ehyaalhmza.pro_apk-v1.4.apk",
       "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29",
       "screenshots": [],
       "updatedAt": "2026-12-15",
       "external": "",
       "type": "APK",
       "activation": null,
-      "releases": [{"version": "1.1", "date": "2026-12-15", "size": "2.7 MB", "file": "com.ehyaalhmza.pro_apk-v1.4.apk", "url": "apps/com.ehyaalhmza.pro_apk-v1.4.apk", "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29"}]
+      "releases": [
+        {
+          "version": "1.1",
+          "date": "2026-12-15",
+          "size": "2.7 MB",
+          "file": "com.ehyaalhmza.pro_apk-v1.4.apk",
+          "url": "apps\/com.ehyaalhmza.pro_apk-v1.4.apk",
+          "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29"
+        }
+      ]
     },
-
     {
       "id": "yahya-video-player-pro",
       "name": "مشغل يحيى برو",
@@ -48,22 +62,36 @@
       "size": "3.1 MB",
       "sizeBytes": 3281382,
       "platform": "Android 5.0+",
-      "languages": "عربي/English/Français/Español/Türkçe/Русский/فارسی/کوردی",
+      "languages": "عربي\/English\/Français\/Español\/Türkçe\/Русский\/فارسی\/کوردی",
       "price": "مجاني",
-      "icon": "assets/icons/system.svg",
+      "icon": "assets\/icons\/system.svg",
       "iconClass": "icon-cyan",
-      "description": "مشغل فيديو قوي وسريع يدعم HLS/DASH (m3u8/mpd) وصيغ متعددة، ترجمة SRT/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت، صورة داخل صورة، وواجهة بـ 8 لغات.",
-      "features": ["8 لغات داخل التطبيق", "دعم HLS/DASH وm3u8/mpd", "مؤقت نوم وتكرار A-B", "ترجمة SRT/ASS ومعادل صوت", "سريع مع إعادة محاولة تلقائية"],
-      "download": "apps/com.yahya.videoplayerpro-v3.1.apk",
+      "description": "مشغل فيديو قوي وسريع يدعم HLS\/DASH (m3u8\/mpd) وصيغ متعددة، ترجمة SRT\/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت، صورة داخل صورة، وواجهة بـ 8 لغات.",
+      "features": [
+        "8 لغات داخل التطبيق",
+        "دعم HLS\/DASH وm3u8\/mpd",
+        "مؤقت نوم وتكرار A-B",
+        "ترجمة SRT\/ASS ومعادل صوت",
+        "سريع مع إعادة محاولة تلقائية"
+      ],
+      "download": "apps\/com.yahya.videoplayerpro-v3.1.apk",
       "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
       "screenshots": [],
       "updatedAt": "2026-12-15",
       "external": "",
       "type": "APK",
       "activation": null,
-      "releases": [{"version": "3.1", "date": "2026-12-15", "size": "3.1 MB", "file": "com.yahya.videoplayerpro-v3.1.apk", "url": "apps/com.yahya.videoplayerpro-v3.1.apk", "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117"}]
+      "releases": [
+        {
+          "version": "3.1",
+          "date": "2026-12-15",
+          "size": "3.1 MB",
+          "file": "com.yahya.videoplayerpro-v3.1.apk",
+          "url": "apps\/com.yahya.videoplayerpro-v3.1.apk",
+          "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117"
+        }
+      ]
     },
-
     {
       "id": "yahya-pro-ide",
       "name": "محرر يحيى Pro IDE",
@@ -155,7 +183,7 @@
       "platform": "Android 5.0+",
       "languages": "عربي",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-universalcopy-1796245834737.png",
+      "icon": "assets\/uploads\/com-yahya-universalcopy-1797425570893.png",
       "iconClass": "icon-cyan",
       "description": "نسخة موقعة وخفيفة: نسخ عربي داخل التطبيق المستهدف وشريط إجراءات سفلي",
       "features": [
@@ -164,7 +192,7 @@
       "download": "apps\/com.yahya.universalcopy-v1.9.1.apk",
       "sha256": "0d545c93caad855417a53e258b99a636565035c274c461912933f7f3baac48bf",
       "screenshots": [],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-16",
       "external": "",
       "type": "APK",
       "activation": null,
