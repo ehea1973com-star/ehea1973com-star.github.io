@@ -501,4 +501,20 @@ window.YAHYA_APP_CATALOG = [
     "sha256": "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
     "type": "Magisk"
   }
+,
+  {
+    id: "yahya-video-player-pro",
+    name: "مشغل يحيى برو",
+    version: "3.1",
+    size: "3.6 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-videoplayerpro-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.videoplayerpro-v3.1.apk",
+    sha256: "0ee29b6bbc5d081a7f5280963e94facc92696a0424b76d0a10e5a760b20b56fc",
+    type: "APK"
+  }
 ];
