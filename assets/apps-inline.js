@@ -27,14 +27,14 @@ const appsData = [
     "id": "yahya-video-player-pro",
     "name": "مشغل يحيى برو",
     "version": "3.1",
-    "size": "3.1 MB",
-    "icon": "assets/icons/system.svg",
+    "size": "3.6 MB",
+    "icon": "assets/uploads/com-yahya-videoplayerpro-icon.png",
     "shortDesc": "مشغل فيديو قوي وسريع يدعم HLS/DASH (m3u8/mpd) وصيغ متعددة، ترجمة SRT/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت،",
-    "fullDesc": "مشغل فيديو قوي وسريع يدعم HLS/DASH (m3u8/mpd) وصيغ متعددة، ترجمة SRT/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت، صورة داخل صورة، وواجهة بـ 8 لغات.\n\nالمميزات:\n- 8 لغات داخل التطبيق\n- دعم HLS/DASH وm3u8/mpd\n- مؤقت نوم وتكرار A-B\n- ترجمة SRT/ASS ومعادل صوت\n- سريع مع إعادة محاولة تلقائية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/Français/Español/Türkçe/Русский/فارسی/کوردی\n\nالسعر: مجاني\n\nSHA-256: 95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
+    "fullDesc": "مشغل فيديو قوي وسريع يدعم HLS/DASH (m3u8/mpd) وصيغ متعددة، ترجمة SRT/ASS، سرعة 0.25x-4x، مؤقت نوم، تكرار A-B، معادل صوت، صورة داخل صورة، وواجهة بـ 8 لغات.\n\nالمميزات:\n- 8 لغات داخل التطبيق\n- دعم HLS/DASH وm3u8/mpd\n- مؤقت نوم وتكرار A-B\n- ترجمة SRT/ASS ومعادل صوت\n- سريع مع إعادة محاولة تلقائية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English/Français/Español/Türkçe/Русский/فارسی/کوردی\n\nالسعر: مجاني\n\nSHA-256: 0ee29b6bbc5d081a7f5280963e94facc92696a0424b76d0a10e5a760b20b56fc",
     "downloadUrl": "apps/com.yahya.videoplayerpro-v3.1.apk",
     "category": "tools",
     "package": "com.yahya.videoplayerpro",
-    "sha256": "95f034deaca2505209d1036d42d2e553bf940c5d5a4c81ebf30981567bc58117",
+    "sha256": "0ee29b6bbc5d081a7f5280963e94facc92696a0424b76d0a10e5a760b20b56fc",
     "featured": "",
     "screenshots": [],
     "oldVersions": []
@@ -791,6 +791,28 @@ const appsData = [
     "sha256": "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474",
     "featured": "",
     "screenshots": [],
+    "oldVersions": []
+  },
+  {
+    "id": "com-yahya-android-doctor",
+    "name": "دكتور اندرويد",
+    "version": "1.2",
+    "size": "1.7 MB",
+    "icon": "assets/uploads/com.yahya.android.doctor-1797514746069.png",
+    "shortDesc": "الوصف باللغة العربية\n\n📱 دكتور أندرويد (Android Doctor) - الطبيب الشامل لصيانة الهاتف وتعديل التطبيقات\nتطبيق Android Doc",
+    "fullDesc": "الوصف باللغة العربية\n\n📱 دكتور أندرويد (Android Doctor) - الطبيب الشامل لصيانة الهاتف وتعديل التطبيقات\nتطبيق Android Doctor من تطوير يحيى الحمزة هو أداة متكاملة تجمع بين فحص عتاد الهاتف بدقة متناهية وأدوات المطورين الاحترافية لتعريب التطبي\n\nالمميزات:\n- تطبيق أُضيف حديثاً إلى مرفع يحيى.\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: d86fbee4879dc13bf83f73a80248110661c199ac5db7510c70d051e8b8dbf673",
+    "downloadUrl": "apps/com.yahya.android.doctor-v1.2.apk",
+    "category": "system",
+    "package": "com.yahya.android.doctor",
+    "sha256": "d86fbee4879dc13bf83f73a80248110661c199ac5db7510c70d051e8b8dbf673",
+    "featured": "assets/uploads/com.yahya.android.doctor-1797514791675.jpg",
+    "screenshots": [
+      "assets/uploads/screens/com.yahya.android.doctor-1797514751233-1.jpg",
+      "assets/uploads/screens/com.yahya.android.doctor-1797514762210-2.jpg",
+      "assets/uploads/screens/com.yahya.android.doctor-1797514772608-3.jpg",
+      "assets/uploads/screens/com.yahya.android.doctor-1797514778767-4.jpg",
+      "assets/uploads/screens/com.yahya.android.doctor-1797514786836-5.jpg"
+    ],
     "oldVersions": []
   }
 ]
