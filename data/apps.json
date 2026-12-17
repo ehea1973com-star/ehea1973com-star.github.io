@@ -1423,6 +1423,34 @@
           "sha256": "b396b94e05f2ad4948c3c426fc5902375c81d22f1b29da7b30e03473c4f7a474"
         }
       ]
+    },
+    {
+      "id": "com-yahya-android-doctor",
+      "name": "Download\/android-doctor-yahya-icon-1797513780950.apk",
+      "package": "com.yahya.android.doctor",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.2",
+      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+      "icon": "assets\/uploads\/com-yahya-android-doctor-icon.png",
+      "screenshots": [],
+      "updatedAt": "2026-12-17",
+      "size": "1.7 MB",
+      "sizeBytes": 1770566,
+      "platform": "Android 5.0+",
+      "languages": "عربي",
+      "price": "مجاني",
+      "iconClass": "icon-cyan",
+      "features": [
+        "تطبيق أُضيف حديثاً إلى مرفع يحيى."
+      ],
+      "download": "apps\/com-yahya-android-doctor-v1.2.apk",
+      "sha256": "083e3f2c68932453eeea8eb394da36cda4150c61935c8f9d71087ff7e2df31eb",
+      "external": "",
+      "type": "APK",
+      "activation": null,
+      "releases": []
     }
   ]
 }

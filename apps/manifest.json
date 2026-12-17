@@ -383,6 +383,25 @@
         "assets\/uploads\/screens\/com.yahya.studio-1795470600425-2.jpg",
         "assets\/uploads\/screens\/com.yahya.studio-1795470600425-3.jpg"
       ]
+    },
+    {
+      "id": "com-yahya-android-doctor",
+      "name": "Download\/android-doctor-yahya-icon-1797513780950.apk",
+      "package": "com.yahya.android.doctor",
+      "developer": "يحيى الحمزة",
+      "category": "tools",
+      "categoryLabel": "أدوات",
+      "version": "1.2",
+      "description": "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+      "icon": "assets\/uploads\/com-yahya-android-doctor-icon.png",
+      "screenshots": [],
+      "updatedAt": "2026-12-17T13:23:18.143Z",
+      "filename": "com-yahya-android-doctor-v1.2.apk",
+      "download": "apps\/com-yahya-android-doctor-v1.2.apk",
+      "type": "APK",
+      "external": false,
+      "sha256": "083e3f2c68932453eeea8eb394da36cda4150c61935c8f9d71087ff7e2df31eb",
+      "size": 1770566
     }
   ]
 }
