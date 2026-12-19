@@ -533,4 +533,20 @@ window.YAHYA_APP_CATALOG = [
       "assets/uploads/screens/com.yahya.android.doctor-1797514786836-5.jpg"
     ]
   }
+,
+  {
+    id: "yahya-4k-player-pro",
+    name: "مشغل فيديو 4k",
+    version: "7.0",
+    size: "9.1 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-ehyaalhmza-pro-apk-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.ehyaalhmza.pro_apk-v7.0.apk",
+    sha256: "7ab189f3c5ed15c258134161c872c84945991498c4cde827cedbaa20ac9f81b0",
+    type: "APK"
+  }
 ];

@@ -1216,15 +1216,15 @@ function openAppDetails(id) {
     id: "yahya-4k-player-pro",
     name: "Yahya Player Pro 4K",
     version: "1.4",
-    size: "9.0 MB",
+    size: "9.1 MB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
     icon: "assets/uploads/com-ehyaalhmza-pro-apk-icon.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
-    sha256: "65800c68292ee093b18ad554e694632dbf8d58f1afbed147851d33189388aab4",
+    download: "apps/com.ehyaalhmza.pro_apk-v7.0.apk",
+    sha256: "7ab189f3c5ed15c258134161c872c84945991498c4cde827cedbaa20ac9f81b0",
     type: "APK"
   }
 ]; break; }
