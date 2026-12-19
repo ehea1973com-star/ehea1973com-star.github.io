@@ -1,25 +1,31 @@
 const appsData = [
   {
     "id": "yahya-4k-player-pro",
-    "name": "Yahya Player Pro 4K",
-    "version": "1.4",
-    "size": "2.7 MB",
-    "icon": "assets/icons/system.svg",
-    "shortDesc": "مشغل فيديو/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت/",
-    "fullDesc": "مشغل فيديو/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت/بيس/محاكاة صوتية، وتبديل وضع العرض.\n\nالمميزات:\n- Media3 ExoPlayer + DASH/HLS\n- مسح تلقائي للفيديو والصوت\n- سرعة تشغيل ومعادل صوت/بيس\n- واجهة داكنة زجاجية\n- فتح ملفات خارجية\n\nالمنصة: Android 5.0+\n\nاللغات: العربية\n\nالسعر: مجاني\n\nSHA-256: e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29",
-    "downloadUrl": "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
+    "name": "مشغل فيديو 4k",
+    "version": "7.0",
+    "size": "9.1 MB",
+    "icon": "assets/uploads/com.ehyaalhmza.pro_apk-1797705479221.png",
+    "shortDesc": "مشغل فيديو فيه ترجمة للنصوص وتقدر تحط صورتك خلفية لمشغل الصوتيات",
+    "fullDesc": "مشغل فيديو فيه ترجمة للنصوص وتقدر تحط صورتك خلفية لمشغل الصوتيات\n\nالمميزات:\n- Media3 ExoPlayer + DASH/HLS\n- مسح تلقائي للفيديو والصوت\n- سرعة تشغيل ومعادل صوت/بيس\n- واجهة داكنة زجاجية\n- فتح ملفات خارجية\n\nالمنصة: Android 5.0+\n\nاللغات: عربي/English\n\nالسعر: مجاني\n\nSHA-256: 70c3616b3f3d1f9fe8cd06a8bb4ae1c7cff02109a2cc18cfbd66791e166a1b35",
+    "downloadUrl": "apps/com.ehyaalhmza.pro_apk-v7.0.apk",
     "category": "tools",
     "package": "com.ehyaalhmza.pro_apk",
-    "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29",
-    "featured": "",
-    "screenshots": [],
+    "sha256": "70c3616b3f3d1f9fe8cd06a8bb4ae1c7cff02109a2cc18cfbd66791e166a1b35",
+    "featured": "assets/uploads/com.ehyaalhmza.pro_apk-1797705518303.jpg",
+    "screenshots": [
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705503012-1.jpg",
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705505962-2.jpg",
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705509508-3.jpg",
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705512387-4.jpg",
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705515286-5.jpg"
+    ],
     "oldVersions": [
       {
-        "ver": "1.1",
+        "ver": "1.4",
         "date": "2026-12-15",
-        "size": "2.7 MB",
+        "size": "9.0 MB",
         "url": "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
-        "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29"
+        "sha256": "65800c68292ee093b18ad554e694632dbf8d58f1afbed147851d33189388aab4"
       }
     ]
   },
