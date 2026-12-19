@@ -1,19 +1,27 @@
 window.YAHYA_APP_CATALOG = [
   {
     "id": "yahya-4k-player-pro",
-    "name": "Yahya Player Pro 4K",
-    "version": "1.4",
-    "size": "2.7 MB",
+    "name": "مشغل فيديو 4k",
+    "version": "7.0",
+    "size": "9.1 MB",
     "platform": "Android 5.0+",
-    "languages": "العربية",
+    "languages": "عربي/English",
     "category": "tools",
-    "icon": "assets/icons/system.svg",
+    "icon": "assets/uploads/com.ehyaalhmza.pro_apk-1797705479221.png",
     "iconClass": "icon-cyan",
-    "description": "مشغل فيديو/صوت 4K يعتمد Media3 (ExoPlayer) مع دعم صيغ متعددة وDASH/HLS، مسح تلقائي لملفات الجهاز، سرعة تشغيل، معادل صوت/بيس/محاكاة صوتية، وتبديل وضع العرض.",
-    "download": "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
-    "sha256": "e766a4cbc74e926e69a5bc08f2232cb02b5601b52f1c38f8dc05c52e67dd9f29",
+    "description": "مشغل فيديو فيه ترجمة للنصوص وتقدر تحط صورتك خلفية لمشغل الصوتيات",
+    "download": "apps/com.ehyaalhmza.pro_apk-v7.0.apk",
+    "sha256": "70c3616b3f3d1f9fe8cd06a8bb4ae1c7cff02109a2cc18cfbd66791e166a1b35",
     "type": "APK",
-    "package": "com.ehyaalhmza.pro_apk"
+    "package": "com.ehyaalhmza.pro_apk",
+    "featured": "assets/uploads/com.ehyaalhmza.pro_apk-1797705518303.jpg",
+    "screenshots": [
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705503012-1.jpg",
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705505962-2.jpg",
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705509508-3.jpg",
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705512387-4.jpg",
+      "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705515286-5.jpg"
+    ]
   },
   {
     "id": "yahya-video-player-pro",
@@ -524,21 +532,5 @@ window.YAHYA_APP_CATALOG = [
       "assets/uploads/screens/com.yahya.android.doctor-1797514778767-4.jpg",
       "assets/uploads/screens/com.yahya.android.doctor-1797514786836-5.jpg"
     ]
-  }
-,
-  {
-    id: "yahya-4k-player-pro",
-    name: "Yahya Player Pro 4K",
-    version: "1.4",
-    size: "9.0 MB",
-    platform: "Android 5.0+",
-    languages: "عربي",
-    category: "tools",
-    icon: "assets/uploads/com-ehyaalhmza-pro-apk-icon.png",
-    iconClass: "icon-cyan",
-    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com.ehyaalhmza.pro_apk-v1.4.apk",
-    sha256: "65800c68292ee093b18ad554e694632dbf8d58f1afbed147851d33189388aab4",
-    type: "APK"
   }
 ];
