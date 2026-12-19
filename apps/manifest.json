@@ -1,23 +1,23 @@
 {
   "apps": [
     {
-      "name": "Yahya K4 Player Pro",
+      "name": "مشغل فيديو 4k",
       "package": "com.ehyaalhmza.pro_apk",
       "version": "7.0",
-      "description": "مشغل فيديو وصوتيات عالمي ميزات روعة وكمان فيه ترجمة للنصوص",
+      "description": "مشغل فيديو فيه ترجمة للنصوص وتقدر تحط صورتك خلفية لمشغل الصوتيات",
       "category": "tools",
       "filename": "com.ehyaalhmza.pro_apk-v7.0.apk",
       "size": 9594337,
       "sha256": "70c3616b3f3d1f9fe8cd06a8bb4ae1c7cff02109a2cc18cfbd66791e166a1b35",
-      "updatedAt": "2026-12-19T18:08:59.303Z",
-      "icon": "assets/uploads/com.ehyaalhmza.pro_apk-1797703603173.png",
-      "featured": "assets/uploads/com.ehyaalhmza.pro_apk-1797703731093.jpg",
+      "updatedAt": "2026-12-19T18:38:40.319Z",
+      "icon": "assets/uploads/com.ehyaalhmza.pro_apk-1797705479221.png",
+      "featured": "assets/uploads/com.ehyaalhmza.pro_apk-1797705518303.jpg",
       "screenshots": [
-        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797703632776-1.jpg",
-        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797703648651-2.jpg",
-        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797703663067-3.jpg",
-        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797703682569-4.jpg",
-        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797703705391-5.jpg"
+        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705503012-1.jpg",
+        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705505962-2.jpg",
+        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705509508-3.jpg",
+        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705512387-4.jpg",
+        "assets/uploads/screens/com.ehyaalhmza.pro_apk-1797705515286-5.jpg"
       ]
     },
     {
