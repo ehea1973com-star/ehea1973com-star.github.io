@@ -1,38 +1,136 @@
-<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>عن يحيى | يحيى لتصميم تطبيقات أندرويد وشروحات الهندسة العكسية</title><meta name="description" content="نبذة عن يحيى الحمزة: مطوّر تطبيقات أندرويد، صانع أدوات APK والهندسة العكسية، ومقدّم شروحات تقنية عملية."><meta name="keywords" content="يحيى الحمزة, Yahya Al-Hamza, مطور أندرويد, Android developer, هندسة عكسية, reverse engineering, تطبيقات أندرويد, منافس MT Manager, منافس MT Manager"><meta name="robots" content="index, follow"><link rel="canonical" href="https://ehea1973com-star.github.io/about.html"><script src="assets/theme.js?v=20261118-47"></script><link rel="stylesheet" href="assets/style.css?v=20261130-realphotos"><link rel="stylesheet" href="assets/pages.css?v=20261129"><script src="assets/i18n.js?v=20261130-shell" defer></script><script src="assets/script.js?v=20261201-mobilefix" defer></script>  <script src="assets/site-time.js?v=20261130-060000" defer></script>
-<link rel="stylesheet" href="assets/site-polish.css?v=20261201-mobilefix">
-  <script defer src="assets/site-polish.js?v=20261130-030000"></script>
-  </head><body data-section="about"><header class="top-navbar">
-    <button class="menu-btn" type="button" onclick="toggleMenu('right-menu')" aria-label="القائمة">☰</button>
-    <div class="site-brand">يحيى لتصميم تطبيقات أندرويد</div>
-    <button class="menu-btn" type="button" onclick="toggleMenu('left-menu')" aria-label="الإعدادات">☰</button>
-  </header>
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عن المطور يحيى الحمزة | Yahya Tech - تطوير تطبيقات أندرويد</title>
+  <meta name="description" content="الصفحة التعريفية الرسمية للمطور يحيى الحمزة (Yahya Al-Hamza) من الرقة، سوريا. متخصص في تطوير تطبيقات الأندرويد أوفلاين، تشخيص أعطال الهواتف، والهندسة العكسية.">
+  <meta name="keywords" content="يحيى الحمزة, Yahya Al-Hamza, Yahya Tech, مطور تطبيقات اندرويد, تشخيص أعطال الهواتف, الرقة">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://ehea1973com-star.github.io/about.html">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "يحيى الحمزة",
+      "alternateName": ["Yahya Al-Hamza", "أبو محمد", "Yahya Tech"],
+      "jobTitle": "مطور تطبيقات أندرويد ومتخصص تشخيص هواتف",
+      "description": "مطور تطبيقات أندرويد أوفلاين وأدوات تشخيص أعطال الهواتف والهندسة العكسية، مؤسس منصة Yahya Tech.",
+      "url": "https://ehea1973com-star.github.io/about.html",
+      "email": "mailto:ehea1973.com@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "الرقة",
+        "addressCountry": "SY"
+      },
+      "sameAs": [
+        "https://github.com/ehea1973com-star/ehea1973com-star.github.io",
+        "https://youtube.com/channel/UCmChpVHGV74adiyqncSyocg",
+        "https://t.me/ehea1973hmza",
+        "https://www.facebook.com/share/g/1H9eeKsnWL/"
+      ],
+      "knowsAbout": [
+        "Android App Development",
+        "Java & XML",
+        "Mobile Hardware Diagnostics",
+        "USB OTG & Fastboot",
+        "Reverse Engineering"
+      ]
+    }
+  }
+  </script>
+  <style>
+    body {
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: #0d1117;
+      color: #e6edf3;
+      line-height: 1.8;
+      margin: 0;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 20px auto;
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 16px;
+      padding: 28px;
+    }
+    h1 { color: #58a6ff; font-size: 1.8rem; margin-bottom: 8px; }
+    h2 { color: #79c0ff; font-size: 1.3rem; border-bottom: 1px solid #30363d; padding-bottom: 8px; margin-top: 24px; }
+    .badge {
+      display: inline-block;
+      background: #1f6feb33;
+      color: #58a6ff;
+      border: 1px solid #1f6feb;
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .info-item {
+      background: #0d1117;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: 1px solid #30363d;
+    }
+    .info-item strong { color: #8b949e; display: block; font-size: 0.85rem; }
+    .links a {
+      display: inline-block;
+      margin: 6px 6px 6px 0;
+      padding: 8px 16px;
+      background: #21262d;
+      color: #58a6ff;
+      text-decoration: none;
+      border-radius: 8px;
+      border: 1px solid #30363d;
+    }
+    .links a:hover { background: #30363d; }
+    .back-btn { display: inline-block; margin-top: 24px; color: #8b949e; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">Yahya Tech • الصفحة التعريفية الرسمية</span>
+    <h1>يحيى الحمزة (أبو محمد)</h1>
+    <p>مطور تطبيقات أندرويد ومتخصص في تشخيص أعطال الهواتف والهندسة العكسية من <strong>الرقة، سوريا</strong>. أعمل على بناء أدوات برمجية عملية تعمل بدون إنترنت (Offline-first) بواجهات عربية وإنجليزية واضحة، مع التركيز على السرعة والأمان واحترام خصوصية المستخدم.</p>
 
-  <nav id="right-menu" class="floating-vertical-menu right-pos">
-    <a href="index.html" onclick="closeMenus()">🏠 الرئيسية</a>
-    <a href="apps.html" onclick="closeMenus()">📱 التطبيقات</a>
-    <a href="explanation.html" onclick="closeMenus()">🎬 الشروحات</a>
-    <a href="reverse-engineering.html" onclick="closeMenus()">💻 الهندسة العكسية</a>
-    <a href="gallery.html" onclick="closeMenus()">🖼️ المعرض</a>
-    <a href="contact.html" onclick="closeMenus()">💬 تواصل معي</a>
-    <a href="privacy-policy.html" onclick="closeMenus()">🔒 سياسة الخصوصية</a>
-  </nav>
-
-  <aside id="left-menu" class="floating-vertical-menu left-pos">
-    <div class="setting-item">
-      <span>💡 الإضاءة</span>
-      <button type="button" onclick="changeBrightness(-10)">-</button>
-      <span id="brightness-val" data-brightness-level>110%</span>
-      <button type="button" onclick="changeBrightness(10)">+</button>
+    <h2>البطاقة التعريفية</h2>
+    <div class="info-grid">
+      <div class="info-item"><strong>الاسم الكامل</strong>يحيى الحمزة (Yahya Al-Hamza)</div>
+      <div class="info-item"><strong>العلامة التقنية</strong>Yahya Tech</div>
+      <div class="info-item"><strong>التخصص</strong>تطوير أندرويد وتشخيص الهواتف</div>
+      <div class="info-item"><strong>الموقع</strong>الرقة، سوريا</div>
+      <div class="info-item"><strong>التقنيات</strong>Java, XML, USB/OTG, Fastboot, Smali</div>
+      <div class="info-item"><strong>البريد الرسمي</strong>ehea1973.com@gmail.com</div>
     </div>
-    <button class="setting-btn" type="button" onclick="installPWA()">⚙️ تنزيل وتثبيت الموقع</button>
-    <button class="setting-btn" type="button" onclick="openAccount()">👤 حسابي • مالك</button>
-    <button class="setting-btn" type="button" id="themeToggle">🌓 المظهر</button>
-  </aside>
 
-  <div class="header-actions" id="legacyHeaderActions" hidden>
-    <button type="button" data-account-button>حسابي / مالك</button>
-  </div><main class="page-wrap"><h1 class="page-title">عن يحيى</h1><p class="page-lead">تطبيقات أندرويد، أدوات هندسة عكسية، وشروحات عملية مباشرة.</p><div id="sectionHost"></div></main><script src="assets/section-loader.js?v=20261130-reactions"></script><script src="assets/site-header-shell.js?v=20261130-allpages" defer></script>
-<script src="assets/firebase-config.js?v=20261118-47" defer></script>
-<script src="assets/auth.js?v=20261118-47" defer></script>
-<script src="assets/pwa.js?v=20261118-47" defer></script>
-</body></html>
+    <h2>أبرز المشاريع والتطبيقات</h2>
+    <ul>
+      <li><strong>Smart Phone Detective:</strong> أداة تشخيص هواتف أوفلاين (USB/OTG، الحساسات، Fastboot، وموسوعة أعطال تفاعلية).</li>
+      <li><strong>Yahya Manager 2:</strong> أدوات إدارة وتشخيص متقدمة لأجهزة الأندرويد.</li>
+      <li><strong>Yahya Shield:</strong> درع حماية شامل لفحص الروابط وموسوعة أعطال أوفلاين.</li>
+      <li><strong>تطبيق نور الفجر:</strong> تطبيق إسلامي للقرآن الكريم والأذكار ومواقيت الصلاة يعمل محلياً دون إنترنت.</li>
+    </ul>
+
+    <h2>الحسابات والقنوات الرسمية</h2>
+    <div class="links">
+      <a href="https://ehea1973com-star.github.io/" target="_blank">🌐 الموقع الرئيسي</a>
+      <a href="https://github.com/ehea1973com-star/ehea1973com-star.github.io" target="_blank">💻 GitHub</a>
+      <a href="https://youtube.com/channel/UCmChpVHGV74adiyqncSyocg" target="_blank">🎬 YouTube</a>
+      <a href="https://t.me/ehea1973hmza" target="_blank">✈️ Telegram</a>
+      <a href="https://www.facebook.com/share/g/1H9eeKsnWL/" target="_blank">📘 Facebook</a>
+    </div>
+
+    <a href="index.html" class="back-btn">← العودة إلى الصفحة الرئيسية</a>
+  </main>
+</body>
+</html>
