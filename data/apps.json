@@ -1448,7 +1448,7 @@
       "categoryLabel": "نظامي",
       "version": "1.2",
       "description": "الوصف باللغة العربية\n\n📱 دكتور أندرويد (Android Doctor) - الطبيب الشامل لصيانة الهاتف وتعديل التطبيقات\nتطبيق Android Doctor من تطوير يحيى الحمزة هو أداة متكاملة تجمع بين فحص عتاد الهاتف بدقة متناهية وأدوات المطورين الاحترافية لتعريب التطبي",
-      "icon": "assets\/uploads\/com.yahya.android.doctor-1797514746069.png",
+      "icon": "assets\/uploads\/com-yahya-android-doctor-icon.png",
       "screenshots": [
         "assets\/uploads\/screens\/com.yahya.android.doctor-1797514751233-1.jpg",
         "assets\/uploads\/screens\/com.yahya.android.doctor-1797514762210-2.jpg",
@@ -1456,9 +1456,9 @@
         "assets\/uploads\/screens\/com.yahya.android.doctor-1797514778767-4.jpg",
         "assets\/uploads\/screens\/com.yahya.android.doctor-1797514786836-5.jpg"
       ],
-      "updatedAt": "2026-12-17",
-      "size": "1.7 MB",
-      "sizeBytes": 1770567,
+      "updatedAt": "2026-12-23",
+      "size": "2.3 MB",
+      "sizeBytes": 2414833,
       "platform": "Android 5.0+",
       "languages": "عربي\/English",
       "price": "مجاني",
@@ -1467,7 +1467,7 @@
         "تطبيق أُضيف حديثاً إلى مرفع يحيى."
       ],
       "download": "apps\/com.yahya.android.doctor-v1.2.apk",
-      "sha256": "d86fbee4879dc13bf83f73a80248110661c199ac5db7510c70d051e8b8dbf673",
+      "sha256": "350d16550762fdaa6852c0098004ac37de79060c36837334cf5ec65f6d619ee6",
       "external": "",
       "type": "APK",
       "activation": null,
@@ -1475,10 +1475,10 @@
         {
           "version": "1.2",
           "date": "2026-12-17",
-          "size": "1.7 MB",
+          "size": "2.3 MB",
           "file": "com.yahya.android.doctor-v1.2.apk",
           "url": "apps\/com.yahya.android.doctor-v1.2.apk",
-          "sha256": "d86fbee4879dc13bf83f73a80248110661c199ac5db7510c70d051e8b8dbf673"
+          "sha256": "350d16550762fdaa6852c0098004ac37de79060c36837334cf5ec65f6d619ee6"
         }
       ],
       "featured": "assets\/uploads\/com.yahya.android.doctor-1797514791675.jpg"

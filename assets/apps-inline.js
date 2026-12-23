@@ -1152,15 +1152,15 @@ function openAppDetails(id) {
     id: "com-yahya-android-doctor",
     name: "Download/android-doctor-yahya-icon-1797160480021.apk",
     version: "1.0",
-    size: "1.7 MB",
+    size: "2.3 MB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
     icon: "assets/uploads/com-yahya-android-doctor-icon.png",
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
-    download: "apps/com-yahya-android-doctor-v1.2.apk",
-    sha256: "083e3f2c68932453eeea8eb394da36cda4150c61935c8f9d71087ff7e2df31eb",
+    download: "apps/com.yahya.android.doctor-v1.2.apk",
+    sha256: "350d16550762fdaa6852c0098004ac37de79060c36837334cf5ec65f6d619ee6",
     type: "APK"
   }
 ,
