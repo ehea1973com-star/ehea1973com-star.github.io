@@ -1227,6 +1227,22 @@ function openAppDetails(id) {
     sha256: "a43aad622649f42dd00d19184b4eae62297a3969fd46af98573f2196c27f43a7",
     type: "APK"
   }
+,
+  {
+    id: "yahya-apk-editor-pro",
+    name: "محرر APK برو — منافس MT Manager",
+    version: "9.0.58",
+    size: "6.7 MB",
+    platform: "Android 5.0+",
+    languages: "عربي",
+    category: "tools",
+    icon: "assets/uploads/com-yahya-apkeditor-pro-icon.png",
+    iconClass: "icon-cyan",
+    description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
+    download: "apps/com.yahya.apkeditor.pro-v9.0.58.apk",
+    sha256: "e98b4cb3d12131aba3b23cfbe63dd5c06af3baed430998ccd884092a409b590b",
+    type: "APK"
+  }
 ]; break; }
   }
   if (!app) return;

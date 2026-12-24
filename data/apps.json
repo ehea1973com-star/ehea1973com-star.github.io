@@ -245,12 +245,12 @@
       "category": "tools",
       "categoryLabel": "أدوات",
       "version": "9.0.58",
-      "size": "3.3 MB",
-      "sizeBytes": 3476469,
+      "size": "6.7 MB",
+      "sizeBytes": 6982778,
       "platform": "Android 5.0+",
       "languages": "عربي\/English\/لغات متعددة",
       "price": "مجاني",
-      "icon": "assets\/uploads\/com-yahya-apkeditor-pro-1796246673987.png",
+      "icon": "assets\/uploads\/com-yahya-apkeditor-pro-icon.png",
       "iconClass": "icon-cyan",
       "description": "محرر APK برو منافس MT Manager: محرر APK\/Arsc\/Dex\/Smali، بحث عميق لكل المصفوفات، توقيع سريع V1\/V2\/V3، إصلاح تثبيت صامت، تعريب كامل عربي\/إنكليزي لكل الأدوات والواجهات. في طور التطوير.  انه تصميم  يحيى الحمزة ٱبو محمد",
       "features": [
@@ -261,13 +261,13 @@
         "تعريب كامل عربي\/إنكليزي لكل الأدوات والواجهات"
       ],
       "download": "apps\/com.yahya.apkeditor.pro-v9.0.58.apk",
-      "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7",
+      "sha256": "e98b4cb3d12131aba3b23cfbe63dd5c06af3baed430998ccd884092a409b590b",
       "screenshots": [
         "assets\/uploads\/screens\/com.yahya.apkeditor.pro-1796044072597-1.jpg",
         "assets\/uploads\/screens\/com.yahya.apkeditor.pro-1796044072597-2.jpg",
         "assets\/uploads\/screens\/com.yahya.apkeditor.pro-1796044072597-3.jpg"
       ],
-      "updatedAt": "2026-12-03",
+      "updatedAt": "2026-12-24",
       "external": "https:\/\/ehea1973com-star.github.io\/go\/mt-manager-competitor\/",
       "type": "APK",
       "activation": null,
@@ -275,10 +275,10 @@
         {
           "version": "9.0.58",
           "date": "2026-11-29",
-          "size": "3.3 MB",
+          "size": "6.7 MB",
           "file": "com.yahya.apkeditor.pro-v9.0.58.apk",
           "url": "apps\/com.yahya.apkeditor.pro-v9.0.58.apk",
-          "sha256": "fc22c26c1b2eef6e4d42a19496ae4fdd5d01b61472e59e710da549cdd566a1d7"
+          "sha256": "e98b4cb3d12131aba3b23cfbe63dd5c06af3baed430998ccd884092a409b590b"
         },
         {
           "version": "9.0.57",
