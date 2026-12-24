@@ -554,7 +554,7 @@ window.YAHYA_APP_CATALOG = [
     id: "com-yahya-android-doctor",
     name: "دكتور اندرويد",
     version: "1.2",
-    size: "2.3 MB",
+    size: "3.9 MB",
     platform: "Android 5.0+",
     languages: "عربي",
     category: "tools",
@@ -562,7 +562,7 @@ window.YAHYA_APP_CATALOG = [
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com.yahya.android.doctor-v1.2.apk",
-    sha256: "350d16550762fdaa6852c0098004ac37de79060c36837334cf5ec65f6d619ee6",
+    sha256: "d2a7466fbf7ca1a191e56003d913a040ebfd3ddfef2b864f26d03bc0bab574d6",
     type: "APK"
   }
 ];
