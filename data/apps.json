@@ -1458,7 +1458,7 @@
       ],
       "updatedAt": "2026-12-24",
       "size": "3.9 MB",
-      "sizeBytes": 4055268,
+      "sizeBytes": 4059524,
       "platform": "Android 5.0+",
       "languages": "عربي\/English",
       "price": "مجاني",
@@ -1467,7 +1467,7 @@
         "تطبيق أُضيف حديثاً إلى مرفع يحيى."
       ],
       "download": "apps\/com.yahya.android.doctor-v1.2.apk",
-      "sha256": "d2a7466fbf7ca1a191e56003d913a040ebfd3ddfef2b864f26d03bc0bab574d6",
+      "sha256": "09ef9be4a4dc5aef4cd5a331c5920c4e4e026f95da15a5614f61ee41db68cd45",
       "external": "",
       "type": "APK",
       "activation": null,
@@ -1478,7 +1478,7 @@
           "size": "3.9 MB",
           "file": "com.yahya.android.doctor-v1.2.apk",
           "url": "apps\/com.yahya.android.doctor-v1.2.apk",
-          "sha256": "d2a7466fbf7ca1a191e56003d913a040ebfd3ddfef2b864f26d03bc0bab574d6"
+          "sha256": "09ef9be4a4dc5aef4cd5a331c5920c4e4e026f95da15a5614f61ee41db68cd45"
         }
       ],
       "featured": "assets\/uploads\/com.yahya.android.doctor-1797514791675.jpg"

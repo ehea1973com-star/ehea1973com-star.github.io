@@ -562,7 +562,7 @@ window.YAHYA_APP_CATALOG = [
     iconClass: "icon-cyan",
     description: "تطبيق أُضيف حديثاً إلى مرفع يحيى.",
     download: "apps/com.yahya.android.doctor-v1.2.apk",
-    sha256: "d2a7466fbf7ca1a191e56003d913a040ebfd3ddfef2b864f26d03bc0bab574d6",
+    sha256: "09ef9be4a4dc5aef4cd5a331c5920c4e4e026f95da15a5614f61ee41db68cd45",
     type: "APK"
   }
 ,
