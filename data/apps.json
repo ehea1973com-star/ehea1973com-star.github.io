@@ -18,8 +18,8 @@
       "category": "tools",
       "categoryLabel": "أدوات",
       "version": "7.0",
-      "size": "9.1 MB",
-      "sizeBytes": 9594088,
+      "size": "9.3 MB",
+      "sizeBytes": 9789551,
       "platform": "Android 5.0+",
       "languages": "عربي\/English",
       "price": "مجاني",
@@ -34,7 +34,7 @@
         "فتح ملفات خارجية"
       ],
       "download": "apps\/com.ehyaalhmza.pro_apk-v7.0.apk",
-      "sha256": "7ab189f3c5ed15c258134161c872c84945991498c4cde827cedbaa20ac9f81b0",
+      "sha256": "a43aad622649f42dd00d19184b4eae62297a3969fd46af98573f2196c27f43a7",
       "screenshots": [
         "assets\/uploads\/screens\/com.ehyaalhmza.pro_apk-1797705503012-1.jpg",
         "assets\/uploads\/screens\/com.ehyaalhmza.pro_apk-1797705505962-2.jpg",
@@ -42,7 +42,7 @@
         "assets\/uploads\/screens\/com.ehyaalhmza.pro_apk-1797705512387-4.jpg",
         "assets\/uploads\/screens\/com.ehyaalhmza.pro_apk-1797705515286-5.jpg"
       ],
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-24",
       "external": "",
       "type": "APK",
       "activation": null,
@@ -50,10 +50,10 @@
         {
           "version": "7.0",
           "date": "2026-12-19",
-          "size": "9.1 MB",
+          "size": "9.3 MB",
           "file": "com.ehyaalhmza.pro_apk-v7.0.apk",
           "url": "apps\/com.ehyaalhmza.pro_apk-v7.0.apk",
-          "sha256": "7ab189f3c5ed15c258134161c872c84945991498c4cde827cedbaa20ac9f81b0"
+          "sha256": "a43aad622649f42dd00d19184b4eae62297a3969fd46af98573f2196c27f43a7"
         },
         {
           "version": "1.4",
