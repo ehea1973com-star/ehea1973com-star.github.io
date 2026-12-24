@@ -1,5 +1,19 @@
 [
   {
+    "id": "ad-1798137245498-37800",
+    "title": "دكتور اندرويد يحيى",
+    "description": "صديق الهاتف والحماية",
+    "type": "video",
+    "mediaUrl": "https://youtu.be/UIBY8KaSZ5s?si=huQ5eysdq0GweAXP",
+    "linkUrl": "https://youtu.be/UIBY8KaSZ5s?si=huQ5eysdq0GweAXP",
+    "active": true,
+    "size": "wide",
+    "startAt": "2026-12-24T21:33",
+    "endAt": "2027-01-01T21:33",
+    "durationSeconds": 25,
+    "createdAt": "2026-12-24T18:34:05.498Z"
+  },
+  {
     "id": "ad-1797014522737-70817",
     "title": "تطبيقاتي",
     "description": "اهلا بكم في موقعي المتواضع",
